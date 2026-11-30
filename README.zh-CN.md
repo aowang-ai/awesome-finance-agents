@@ -129,6 +129,7 @@ flowchart TB
 - [lava-mcp](https://github.com/dustinliang666-blip/lava-mcp) - 🇨🇳 A 股股票与概念板块消息面热度监测的托管远程 MCP 与 Agent Skill：按时间返回结构化的概念、标的与摘要要点，可通过 Streamable HTTP 调用。需 API Key 或 OAuth。
 - [eu-nordic-open-data-mcp](https://github.com/itulo/eu-nordic-open-data-mcp) - 面向 agent 的欧盟与北欧官方开放数据 MCP，可用于 KYB、增值税、制裁名单、招标与欧洲央行汇率，每条回答均标注数据许可。
 - [SiftingIO Market Data MCP](https://github.com/SiftingIO/siftingio-mcp) - MIT 许可的只读 MCP 服务器，通过 SiftingIO API 提供行情价格、历史 OHLCV、公司基本面、SEC 文件和市场日历。需 SiftingIO API Key。
+- [Edgrapi](https://github.com/paperandbeyond23-gif/edgrapi-skills) - 托管远程 MCP 与 agent skills，提供只读的美国政府与 SEC 数据（SEC EDGAR 内部人交易、13F、8-K 与 XBRL 财务数据，众议院 STOCK Act 交易，SAM.gov 合同、USAspending 与 Grants.gov），含免费额度。
 
 ### 官方券商与交易所 agent 工具包
 
