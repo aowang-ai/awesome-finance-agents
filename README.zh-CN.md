@@ -129,6 +129,7 @@ flowchart TB
 - [lava-mcp](https://github.com/dustinliang666-blip/lava-mcp) - 🇨🇳 A 股股票与概念板块消息面热度监测的托管远程 MCP 与 Agent Skill：按时间返回结构化的概念、标的与摘要要点，可通过 Streamable HTTP 调用。需 API Key 或 OAuth。
 - [eu-nordic-open-data-mcp](https://github.com/itulo/eu-nordic-open-data-mcp) - 面向 agent 的欧盟与北欧官方开放数据 MCP，可用于 KYB、增值税、制裁名单、招标与欧洲央行汇率，每条回答均标注数据许可。
 - [SiftingIO Market Data MCP](https://github.com/SiftingIO/siftingio-mcp) - MIT 许可的只读 MCP 服务器，通过 SiftingIO API 提供行情价格、历史 OHLCV、公司基本面、SEC 文件和市场日历。需 SiftingIO API Key。
+- [Spy2Money](https://github.com/KonstantinRogozhkin/awesome-spy2money) - 托管只读 OAuth MCP：美股期权流、暗池成交、做市商 Gamma（GEX）水平、IV 期限结构与 BTC/ETH 期权，每个结果附带 `as_of` 与数据质量标记。
 - [Edgrapi](https://github.com/paperandbeyond23-gif/edgrapi-skills) - 托管远程 MCP 与 agent skills，提供只读的美国政府与 SEC 数据（SEC EDGAR 内部人交易、13F、8-K 与 XBRL 财务数据，众议院 STOCK Act 交易，SAM.gov 合同、USAspending 与 Grants.gov），含免费额度。
 
 ### 官方券商与交易所 agent 工具包
@@ -238,6 +239,7 @@ flowchart TB
 - [AlpacaTradingAgent](https://github.com/huygiatrng/AlpacaTradingAgent) - TradingAgents 式多 agent 框架，接 Alpaca 模拟/实盘下单。(sim/live)
 - [FinCon](https://github.com/The-FinAI/FinCon) - 经理-分析师多 agent 结构与概念化语言强化（NeurIPS 2024）。(paper)
 - [BetterTradingAgents](https://github.com/kingabzpro/BetterTradingAgents) - 多 agent 股票研究，支持分析师辩论、回测、风险控制和模拟交易。(sim)
+- [kavzi-trader](https://github.com/DoctorMozg/kavzi-trader) - Binance 合约研究项目（GPL-3.0）：规则型 Scout 先过滤 K 线，再由分析师 LLM 与交易员 LLM 决策，风控为确定性代码，每个决策写入 Redis Streams 审计记录。(sim)
 
 ### 踩坑提示
 
@@ -533,6 +535,7 @@ AML/KYC、反欺诈分诊、尽调、ESG 审查，以及挡在不可逆动作（
 - [Finance-LLMs](https://github.com/kennethleungty/Finance-LLMs) - 金融服务中真实 LLM 与 agent 用例汇编。
 - [Awesome-FinLLMs](https://github.com/DataArcTech/Awesome-FinLLMs) - 金融大模型论文、模型与数据集清单。
 - [awesome-finance-ai-tools](https://github.com/tradingaihub/awesome-finance-ai-tools) - 每周复核的金融 MCP 服务器、agent skills 与 API 清单。
+- [awesome-quant-competitions](https://github.com/KonstantinRogozhkin/awesome-quant-competitions) - 官方来源的量化交易竞赛、金融机器学习基准、预测锦标赛、学生 Fellowship、面试备考与量化岗位目录。
 
 ## 贡献
 
