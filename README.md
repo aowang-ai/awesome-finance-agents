@@ -134,6 +134,7 @@ A finance agent is only as good as the data and tools it can call. This chapter 
 - [SiftingIO Market Data MCP](https://github.com/SiftingIO/siftingio-mcp) - MIT-licensed read-only MCP server for market prices, historical OHLCV, company fundamentals, SEC filings and market calendars, backed by the SiftingIO API. Requires a SiftingIO API key.
 - [Spy2Money](https://github.com/KonstantinRogozhkin/awesome-spy2money) - Hosted read-only MCP for US options flow, darkpool prints, dealer gamma (GEX) levels, IV term structure, and BTC/ETH options. Connect with a Spy2Money login over OAuth; the free tier is delayed.
 - [Edgrapi](https://github.com/paperandbeyond23-gif/edgrapi-skills) - Hosted commercial MCP and MIT-0 agent skills for US federal procurement and grants (SAM.gov, USAspending, Grants.gov), lobbying, House-only congressional trades, and SEC EDGAR filings. Requires an API key or account; 50-credit free tier.
+- [Fair Value Calculator](https://github.com/petz00711/fair-value-calculator-mcp) - Hosted MCP and CC BY 4.0 agent skills that return the model fair value per share, valuation verdict and quality score of listed stocks worldwide, with portfolio checks, a screener and watchlist tools. Sign in with a free account over OAuth (monthly limits); exact values for all stocks need a paid plan.
 
 ### Official broker and exchange agent kits
 
