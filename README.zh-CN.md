@@ -130,6 +130,7 @@ flowchart TB
 - [eu-nordic-open-data-mcp](https://github.com/itulo/eu-nordic-open-data-mcp) - 面向 agent 的欧盟与北欧官方开放数据 MCP，可用于 KYB、增值税、制裁名单、招标与欧洲央行汇率，每条回答均标注数据许可。
 - [SiftingIO Market Data MCP](https://github.com/SiftingIO/siftingio-mcp) - MIT 许可的只读 MCP 服务器，通过 SiftingIO API 提供行情价格、历史 OHLCV、公司基本面、SEC 文件和市场日历。需 SiftingIO API Key。
 - [Spy2Money](https://github.com/KonstantinRogozhkin/awesome-spy2money) - 托管只读 OAuth MCP：美股期权流、暗池成交、做市商 Gamma（GEX）水平、IV 期限结构与 BTC/ETH 期权，每个结果附带 `as_of` 与数据质量标记。
+- [Edgrapi](https://github.com/paperandbeyond23-gif/edgrapi-skills) - 托管远程 MCP 与 agent skills，提供只读的美国政府与 SEC 数据（SEC EDGAR 内部人交易、13F、8-K 与 XBRL 财务数据，众议院 STOCK Act 交易，SAM.gov 合同、USAspending 与 Grants.gov），含免费额度。
 
 ### 官方券商与交易所 agent 工具包
 
