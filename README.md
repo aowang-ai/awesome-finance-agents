@@ -132,8 +132,8 @@ A finance agent is only as good as the data and tools it can call. This chapter 
 - [lava-mcp](https://github.com/dustinliang666-blip/lava-mcp) - 🇨🇳 Hosted remote MCP and agent skill for A-share stock and concept-sector news-heat monitoring: structured, timestamped concepts, tickers, and summary points over Streamable HTTP. Requires an API key or OAuth.
 - [eu-nordic-open-data-mcp](https://github.com/itulo/eu-nordic-open-data-mcp) - MCP server for official EU and Nordic open data that agents can use for KYB, VAT, sanctions, procurement, and ECB rates, with a licence cited on every answer.
 - [SiftingIO Market Data MCP](https://github.com/SiftingIO/siftingio-mcp) - MIT-licensed read-only MCP server for market prices, historical OHLCV, company fundamentals, SEC filings and market calendars, backed by the SiftingIO API. Requires a SiftingIO API key.
-- [Spy2Money](https://github.com/KonstantinRogozhkin/awesome-spy2money) - Hosted read-only OAuth MCP for US options flow, darkpool prints, dealer gamma (GEX) levels, IV term structure and BTC/ETH options, with `as_of` and data-quality flags on every result.
-- [Edgrapi](https://github.com/paperandbeyond23-gif/edgrapi-skills) - Hosted remote MCP and agent skills for read-only US government and SEC data (SEC EDGAR insider trades, 13F, 8-K and XBRL fundamentals, House STOCK Act trades, SAM.gov contracts, USAspending and Grants.gov), with a free tier.
+- [Spy2Money](https://github.com/KonstantinRogozhkin/awesome-spy2money) - Hosted read-only MCP for US options flow, darkpool prints, dealer gamma (GEX) levels, IV term structure, and BTC/ETH options. Connect with a Spy2Money login over OAuth; the free tier is delayed.
+- [Edgrapi](https://github.com/paperandbeyond23-gif/edgrapi-skills) - Hosted commercial MCP and MIT-0 agent skills for US federal procurement and grants (SAM.gov, USAspending, Grants.gov), lobbying, House-only congressional trades, and SEC EDGAR filings. Requires an API key or account; 50-credit free tier.
 
 ### Official broker and exchange agent kits
 
@@ -242,7 +242,7 @@ These systems simulate an analyst team: specialized agents debate, hand off, and
 - [AlpacaTradingAgent](https://github.com/huygiatrng/AlpacaTradingAgent) - TradingAgents-style multi-agent framework wired to Alpaca for paper/live orders. (sim/live)
 - [FinCon](https://github.com/The-FinAI/FinCon) - Manager-analyst multi-agent system with conceptual verbal reinforcement (NeurIPS 2024). (paper)
 - [BetterTradingAgents](https://github.com/kingabzpro/BetterTradingAgents) - Multi-agent stock research with analyst debate, backtesting, risk controls, and paper trading. (sim)
-- [kavzi-trader](https://github.com/DoctorMozg/kavzi-trader) - Binance Futures research rig (GPL-3.0) where a rule-based scout filters candles before an analyst LLM and a trader LLM decide, with deterministic risk checks and a Redis Streams audit trail. (sim)
+- [kavzi-trader](https://github.com/DoctorMozg/kavzi-trader) - GPL-3.0 Binance USDT-M futures system (Python 3.14+) with a default rule-based `trend_following` strategy and an optional Scout/Analyst/Trader LLM pipeline, supporting paper and live trading. The author's July 2026 replay reported the LLM pipeline at -4.0% NAV versus +7.8% for equal-weight buy-and-hold. (sim/live)
 
 ### Pitfall Tip
 
