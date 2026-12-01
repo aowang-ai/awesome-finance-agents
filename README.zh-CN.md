@@ -237,6 +237,7 @@ flowchart TB
 - [AlpacaTradingAgent](https://github.com/huygiatrng/AlpacaTradingAgent) - TradingAgents 式多 agent 框架，接 Alpaca 模拟/实盘下单。(sim/live)
 - [FinCon](https://github.com/The-FinAI/FinCon) - 经理-分析师多 agent 结构与概念化语言强化（NeurIPS 2024）。(paper)
 - [BetterTradingAgents](https://github.com/kingabzpro/BetterTradingAgents) - 多 agent 股票研究，支持分析师辩论、回测、风险控制和模拟交易。(sim)
+- [kavzi-trader](https://github.com/DoctorMozg/kavzi-trader) - Binance 合约研究项目（GPL-3.0）：规则型 Scout 先过滤 K 线，再由分析师 LLM 与交易员 LLM 决策，风控为确定性代码，每个决策写入 Redis Streams 审计记录。(sim)
 
 ### 踩坑提示
 

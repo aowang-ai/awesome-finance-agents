@@ -240,6 +240,7 @@ These systems simulate an analyst team: specialized agents debate, hand off, and
 - [AlpacaTradingAgent](https://github.com/huygiatrng/AlpacaTradingAgent) - TradingAgents-style multi-agent framework wired to Alpaca for paper/live orders. (sim/live)
 - [FinCon](https://github.com/The-FinAI/FinCon) - Manager-analyst multi-agent system with conceptual verbal reinforcement (NeurIPS 2024). (paper)
 - [BetterTradingAgents](https://github.com/kingabzpro/BetterTradingAgents) - Multi-agent stock research with analyst debate, backtesting, risk controls, and paper trading. (sim)
+- [kavzi-trader](https://github.com/DoctorMozg/kavzi-trader) - Binance Futures research rig (GPL-3.0) where a rule-based scout filters candles before an analyst LLM and a trader LLM decide, with deterministic risk checks and a Redis Streams audit trail. (sim)
 
 ### Pitfall Tip
 
