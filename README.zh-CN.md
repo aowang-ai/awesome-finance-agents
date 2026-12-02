@@ -131,6 +131,7 @@ flowchart TB
 - [SiftingIO Market Data MCP](https://github.com/SiftingIO/siftingio-mcp) - MIT 许可的只读 MCP 服务器，通过 SiftingIO API 提供行情价格、历史 OHLCV、公司基本面、SEC 文件和市场日历。需 SiftingIO API Key。
 - [Spy2Money](https://github.com/KonstantinRogozhkin/awesome-spy2money) - 托管只读 MCP，提供美股期权流、暗池成交、做市商 Gamma（GEX）水平、IV 期限结构与 BTC/ETH 期权。需 Spy2Money 账号并通过 OAuth 登录；免费档为延时数据。
 - [Edgrapi](https://github.com/paperandbeyond23-gif/edgrapi-skills) - 托管的商业 MCP 与 MIT-0 agent skills，覆盖美国联邦采购与拨款（SAM.gov、USAspending、Grants.gov）、游说披露、仅限众议院的国会议员交易，以及 SEC EDGAR 文件。需 API Key 或账号；免费档提供 50 积分。
+- [FinHot](https://github.com/wangdada8208/finhot-mcp) - 🇨🇳 免费、只读的远程 MCP，提供中英双语中国与全球金融新闻情报：聚合热榜、精选条目、日报/周报/月报与事件时间线，无需 API key。
 
 ### 官方券商与交易所 agent 工具包
 
