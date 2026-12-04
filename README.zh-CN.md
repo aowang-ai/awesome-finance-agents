@@ -122,6 +122,7 @@ flowchart TB
 - [fred-mcp-server](https://github.com/stefanoamorelli/fred-mcp-server) - FRED（美联储经济数据）宏观序列的 MCP 服务。
 - [Financial Evidence](https://github.com/beepboop2025/financial-evidence-skills) - 免费只读的 MCP 服务与 Python SDK，提供货币市场、银行与 BTC 流动性数据，每条数据附带来源链接、日期和单位。
 - [Finance MCP](https://finance-mcp.com) - 托管 MCP 服务，提供 13 个金融数据工具，覆盖美股、美国宏观、加密现货、期权、SEC 文件与财务数据和预测市场，数据来自 OKX、Deribit、SEC EDGAR、FMP、FRED、Polymarket、Tiingo 和 Finnhub。支持 OAuth 或 API key 接入。从不收费，每个账号送 1,000 免费积分。
+- [fdic-bank-health-financials-mcp](https://github.com/theluckystrike/fdic-bank-health-financials-mcp) - 免费、免密钥的开源 Streamable HTTP MCP 服务，接入美国联邦存款保险公司（FDIC BankFind）官方银行财报、资本充足率、存款与倒闭银行记录（[文档](https://www.mcpstamp.com/free-servers/fdic-bank-health-financials-mcp/)）。
 - [Firecrawl](https://github.com/firecrawl/firecrawl-mcp-server) - 官方 MCP 服务，支持网页搜索、抓取与爬取，还可通过 Firecrawl Alexandria 查询 SEC EDGAR 文件和按 Item 拆分的 10-K/10-Q 正文。
 - [Redstone Markets](https://github.com/mihaitv/redstone-mcp) - 公开只读的 MCP 服务，提供美股与 ETF 的收益和风险分析。
 - [Tapetide Indian Stock Market MCP](https://github.com/Tapetide-hq/nse-bse-indian-stock-market-data-mcp) - 🇮🇳 官方 MCP 服务，覆盖 NSE 与 BSE 上市股票：财报、比率选股、技术指标、FII/DII 资金流、日终期权链、公司文件，以及用于回测的时点（point-in-time）数据。
