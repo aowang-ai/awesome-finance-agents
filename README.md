@@ -451,6 +451,7 @@ Measure research QA, trading decisions, safety, and live arena performance. With
 - [finchain](https://github.com/mbzuai-nlp/finchain) - Symbolic benchmark for verifiable chain-of-thought financial reasoning.
 - [big-finance-benchmark](https://github.com/Rogo-Technologies/big-finance-benchmark) - Reference harness for BigFinanceBench, a workflow-grounded financial research benchmark.
 - [CNFinBench](https://github.com/open-compass/CNFinBench) - 🇨🇳 OpenCompass benchmark for high-stakes financial agent tasks.
+- [LevelBench-100](https://github.com/levelcfo/levelbench-100) - Real-world SMB month-end accounting close benchmark (40 public multi-tab Excel close packages, 60-company core suite with 924 binary checks across 74 live model runs, non-commercial evaluation license; [benchmark hub](https://levelcfo.com/benchmarks/agentic-accounting/)).
 - [FinanceBenchmark](https://github.com/microsoft/FinanceBenchmark) - Microsoft benchmark for finance agents in M365 Copilot (~300 tasks with ERP and web tools).
 
 ### Decision and trading benchmarks
