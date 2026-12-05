@@ -282,6 +282,7 @@ flowchart TB
 - [Polyseer](https://github.com/yorkeccak/Polyseer) - 针对 Polymarket/Kalshi 问题的多 agent 深度研究，证据加权并输出带引用报告。
 - [kalshi-ai-trading-bot](https://github.com/ryanfrigo/kalshi-ai-trading-bot) - Kalshi 预测市场 AI 策略工具包。(sim/live)
 - [kalshi-trading-bot-cli](https://github.com/OctagonAI/kalshi-trading-bot-cli) - Kalshi 交易 CLI：研究市场、估算概率并下单。(sim/live)
+- [rizonmarkets/claude-trading-bot](https://github.com/rizonmarkets/claude-trading-bot) - 面向 Claude Code 的入门机器人，在 Rizon 预测交易所 50/50 的订单簿上双边报价，用 $1,000 模拟资金、无需注册；另有 Rizon 远程 MCP server 供 agent 使用。(sim)
 
 ### 券商桥与执行底座
 

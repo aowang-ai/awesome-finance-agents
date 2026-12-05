@@ -285,6 +285,7 @@ From signal to order: position sizing, risk budgets, broker/exchange connectors,
 - [Polyseer](https://github.com/yorkeccak/Polyseer) - Multi-agent deep research for Polymarket/Kalshi questions with evidence weighting and cited reports.
 - [kalshi-ai-trading-bot](https://github.com/ryanfrigo/kalshi-ai-trading-bot) - Toolkit for AI-driven strategies on Kalshi prediction markets. (sim/live)
 - [kalshi-trading-bot-cli](https://github.com/OctagonAI/kalshi-trading-bot-cli) - CLI that researches Kalshi markets, estimates probabilities, and places trades. (sim/live)
+- [rizonmarkets/claude-trading-bot](https://github.com/rizonmarkets/claude-trading-bot) - Starter bot for Claude Code that quotes Rizon's 50/50 prediction-exchange books with $1,000 of paper money and no sign-up, plus Rizon's remote MCP server for agents. (sim)
 
 ### Broker bridges and execution substrates
 
