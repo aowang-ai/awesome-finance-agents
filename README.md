@@ -125,6 +125,7 @@ A finance agent is only as good as the data and tools it can call. This chapter 
 - [fred-mcp-server](https://github.com/stefanoamorelli/fred-mcp-server) - MCP server for FRED (Federal Reserve Economic Data) macro series.
 - [Financial Evidence](https://github.com/beepboop2025/financial-evidence-skills) - Free, read-only MCP server and Python SDK for money-market, bank and BTC liquidity data, with source links, dates and units on every row.
 - [Finance MCP](https://finance-mcp.com) - Hosted MCP server with 13 finance data tools for US stocks, US macro, crypto spot, options, SEC filings and fundamentals, and prediction markets, from OKX, Deribit, SEC EDGAR, FMP, FRED, Polymarket, Tiingo, and Finnhub. Connect over OAuth or an API key. Never charges money; each account gets 1,000 free credits.
+- [fdic-bank-health-financials-mcp](https://github.com/theluckystrike/fdic-bank-health-financials-mcp) - Free, keyless open-source Streamable HTTP MCP server for official US FDIC BankFind financial statements, capital ratios, deposits, and failed bank histories ([docs](https://www.mcpstamp.com/free-servers/fdic-bank-health-financials-mcp/)).
 - [Firecrawl](https://github.com/firecrawl/firecrawl-mcp-server) - Official MCP server for web search, scraping, and crawling, with SEC EDGAR filings and 10-K/10-Q item sections through Firecrawl Alexandria.
 - [Redstone Markets](https://github.com/mihaitv/redstone-mcp) - Public read-only MCP for return and risk analytics on US stocks and ETFs.
 - [Tapetide Indian Stock Market MCP](https://github.com/Tapetide-hq/nse-bse-indian-stock-market-data-mcp) - 🇮🇳 Official MCP server for NSE and BSE stocks: financials, a ratio screener, technicals, FII/DII flows, end-of-day option chains, filings, and point-in-time data for backtests.
@@ -134,6 +135,7 @@ A finance agent is only as good as the data and tools it can call. This chapter 
 - [SiftingIO Market Data MCP](https://github.com/SiftingIO/siftingio-mcp) - MIT-licensed read-only MCP server for market prices, historical OHLCV, company fundamentals, SEC filings and market calendars, backed by the SiftingIO API. Requires a SiftingIO API key.
 - [Spy2Money](https://github.com/KonstantinRogozhkin/awesome-spy2money) - Hosted read-only MCP for US options flow, darkpool prints, dealer gamma (GEX) levels, IV term structure, and BTC/ETH options. Connect with a Spy2Money login over OAuth; the free tier is delayed.
 - [Edgrapi](https://github.com/paperandbeyond23-gif/edgrapi-skills) - Hosted commercial MCP and MIT-0 agent skills for US federal procurement and grants (SAM.gov, USAspending, Grants.gov), lobbying, House-only congressional trades, and SEC EDGAR filings. Requires an API key or account; 50-credit free tier.
+- [FinHot](https://github.com/wangdada8208/finhot-mcp) - 🇨🇳 Free, read-only remote MCP for bilingual China and global financial news intelligence: clustered hot stories, curated items, daily/weekly/monthly briefs, and event timelines, with no API key.
 - [Fair Value Calculator](https://github.com/petz00711/fair-value-calculator-mcp) - Hosted MCP and CC BY 4.0 agent skills that return the model fair value per share, valuation verdict and quality score of listed stocks worldwide, with portfolio checks, a screener and watchlist tools. Sign in with a free account over OAuth (monthly limits); exact values for all stocks need a paid plan.
 
 ### Official broker and exchange agent kits
@@ -285,6 +287,7 @@ From signal to order: position sizing, risk budgets, broker/exchange connectors,
 - [Polyseer](https://github.com/yorkeccak/Polyseer) - Multi-agent deep research for Polymarket/Kalshi questions with evidence weighting and cited reports.
 - [kalshi-ai-trading-bot](https://github.com/ryanfrigo/kalshi-ai-trading-bot) - Toolkit for AI-driven strategies on Kalshi prediction markets. (sim/live)
 - [kalshi-trading-bot-cli](https://github.com/OctagonAI/kalshi-trading-bot-cli) - CLI that researches Kalshi markets, estimates probabilities, and places trades. (sim/live)
+- [rizonmarkets/claude-trading-bot](https://github.com/rizonmarkets/claude-trading-bot) - Starter bot for Claude Code that quotes Rizon's 50/50 prediction-exchange books with $1,000 of paper money and no sign-up, plus Rizon's remote MCP server for agents. (sim)
 
 ### Broker bridges and execution substrates
 
@@ -393,6 +396,7 @@ AML/KYC, fraud triage, due diligence, ESG review, and action firewalls that sit 
 - [cre-acquisition-orchestrator](https://github.com/ahacker-1/cre-acquisition-orchestrator) - Agent framework for commercial real estate acquisitions: diligence, underwriting, and financing.
 - [MexCheck](https://github.com/acrogenesis/mexcheck-mcp) - Hosted remote MCP for Mexican KYC/KYB checks against official sources (RFC and SAT 69/69-B lists, CFDI status, CURP via RENAPO, INE). Requires OAuth and is billed per request; the repo has MIT-licensed client configs and docs.
 - [synthetic cfo](https://github.com/syntheticcfo/syntheticcfo) - MCP server and Python client for testing fraud detectors on synthetic SAP ECC, S/4HANA and Oracle ledgers that come with a ground-truth answer key and innocent look-alikes. The client is MIT; the hosted engine is proprietary and needs an API key (free plan available).
+- [Global Database](https://github.com/global-database/mcp-server) - Hosted remote MCP for KYB and counterparty due diligence across 400+ official company registries: officers, shareholders, beneficial owners, group structure and filed financials. Requires OAuth (free account available, paid plans); the repo has MIT-licensed client configs, docs and due-diligence skills.
 
 ### Pitfall Tip
 
@@ -450,6 +454,7 @@ Measure research QA, trading decisions, safety, and live arena performance. With
 - [finchain](https://github.com/mbzuai-nlp/finchain) - Symbolic benchmark for verifiable chain-of-thought financial reasoning.
 - [big-finance-benchmark](https://github.com/Rogo-Technologies/big-finance-benchmark) - Reference harness for BigFinanceBench, a workflow-grounded financial research benchmark.
 - [CNFinBench](https://github.com/open-compass/CNFinBench) - 🇨🇳 OpenCompass benchmark for high-stakes financial agent tasks.
+- [LevelBench-100](https://github.com/levelcfo/levelbench-100) - Real-world SMB month-end accounting close benchmark (40 public multi-tab Excel close packages, 60-company core suite with 924 binary checks across 74 live model runs, non-commercial evaluation license; [benchmark hub](https://levelcfo.com/benchmarks/agentic-accounting/)).
 - [FinanceBenchmark](https://github.com/microsoft/FinanceBenchmark) - Microsoft benchmark for finance agents in M365 Copilot (~300 tasks with ERP and web tools).
 
 ### Decision and trading benchmarks

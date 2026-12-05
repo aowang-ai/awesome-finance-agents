@@ -122,6 +122,7 @@ flowchart TB
 - [fred-mcp-server](https://github.com/stefanoamorelli/fred-mcp-server) - FRED（美联储经济数据）宏观序列的 MCP 服务。
 - [Financial Evidence](https://github.com/beepboop2025/financial-evidence-skills) - 免费只读的 MCP 服务与 Python SDK，提供货币市场、银行与 BTC 流动性数据，每条数据附带来源链接、日期和单位。
 - [Finance MCP](https://finance-mcp.com) - 托管 MCP 服务，提供 13 个金融数据工具，覆盖美股、美国宏观、加密现货、期权、SEC 文件与财务数据和预测市场，数据来自 OKX、Deribit、SEC EDGAR、FMP、FRED、Polymarket、Tiingo 和 Finnhub。支持 OAuth 或 API key 接入。从不收费，每个账号送 1,000 免费积分。
+- [fdic-bank-health-financials-mcp](https://github.com/theluckystrike/fdic-bank-health-financials-mcp) - 免费、免密钥的开源 Streamable HTTP MCP 服务，接入美国联邦存款保险公司（FDIC BankFind）官方银行财报、资本充足率、存款与倒闭银行记录（[文档](https://www.mcpstamp.com/free-servers/fdic-bank-health-financials-mcp/)）。
 - [Firecrawl](https://github.com/firecrawl/firecrawl-mcp-server) - 官方 MCP 服务，支持网页搜索、抓取与爬取，还可通过 Firecrawl Alexandria 查询 SEC EDGAR 文件和按 Item 拆分的 10-K/10-Q 正文。
 - [Redstone Markets](https://github.com/mihaitv/redstone-mcp) - 公开只读的 MCP 服务，提供美股与 ETF 的收益和风险分析。
 - [Tapetide Indian Stock Market MCP](https://github.com/Tapetide-hq/nse-bse-indian-stock-market-data-mcp) - 🇮🇳 官方 MCP 服务，覆盖 NSE 与 BSE 上市股票：财报、比率选股、技术指标、FII/DII 资金流、日终期权链、公司文件，以及用于回测的时点（point-in-time）数据。
@@ -131,6 +132,7 @@ flowchart TB
 - [SiftingIO Market Data MCP](https://github.com/SiftingIO/siftingio-mcp) - MIT 许可的只读 MCP 服务器，通过 SiftingIO API 提供行情价格、历史 OHLCV、公司基本面、SEC 文件和市场日历。需 SiftingIO API Key。
 - [Spy2Money](https://github.com/KonstantinRogozhkin/awesome-spy2money) - 托管只读 MCP，提供美股期权流、暗池成交、做市商 Gamma（GEX）水平、IV 期限结构与 BTC/ETH 期权。需 Spy2Money 账号并通过 OAuth 登录；免费档为延时数据。
 - [Edgrapi](https://github.com/paperandbeyond23-gif/edgrapi-skills) - 托管的商业 MCP 与 MIT-0 agent skills，覆盖美国联邦采购与拨款（SAM.gov、USAspending、Grants.gov）、游说披露、仅限众议院的国会议员交易，以及 SEC EDGAR 文件。需 API Key 或账号；免费档提供 50 积分。
+- [FinHot](https://github.com/wangdada8208/finhot-mcp) - 🇨🇳 免费、只读的远程 MCP，提供中英双语中国与全球金融新闻情报：聚合热榜、精选条目、日报/周报/月报与事件时间线，无需 API key。
 - [Fair Value Calculator](https://github.com/petz00711/fair-value-calculator-mcp) - 托管 MCP 与 CC BY 4.0 agent skills，返回全球上市股票的模型每股公允价值、估值结论和质量评分，并提供组合检查、选股筛选与自选股工具。通过 OAuth 用免费账号登录（每月有限额）；所有股票的精确数值需付费版。
 
 ### 官方券商与交易所 agent 工具包
@@ -282,6 +284,7 @@ flowchart TB
 - [Polyseer](https://github.com/yorkeccak/Polyseer) - 针对 Polymarket/Kalshi 问题的多 agent 深度研究，证据加权并输出带引用报告。
 - [kalshi-ai-trading-bot](https://github.com/ryanfrigo/kalshi-ai-trading-bot) - Kalshi 预测市场 AI 策略工具包。(sim/live)
 - [kalshi-trading-bot-cli](https://github.com/OctagonAI/kalshi-trading-bot-cli) - Kalshi 交易 CLI：研究市场、估算概率并下单。(sim/live)
+- [rizonmarkets/claude-trading-bot](https://github.com/rizonmarkets/claude-trading-bot) - 面向 Claude Code 的入门机器人，在 Rizon 预测交易所 50/50 的订单簿上双边报价，用 $1,000 模拟资金、无需注册；另有 Rizon 远程 MCP server 供 agent 使用。(sim)
 
 ### 券商桥与执行底座
 
@@ -390,6 +393,7 @@ AML/KYC、反欺诈分诊、尽调、ESG 审查，以及挡在不可逆动作（
 - [cre-acquisition-orchestrator](https://github.com/ahacker-1/cre-acquisition-orchestrator) - 商业地产收购 agent 框架：尽调、承销与融资。
 - [MexCheck](https://github.com/acrogenesis/mexcheck-mcp) - 托管的远程 MCP，基于官方来源做墨西哥 KYC/KYB 核验（RFC 与 SAT 69/69-B 名单、CFDI 状态、RENAPO 的 CURP、INE）。需 OAuth 登录，按次计费；仓库提供 MIT 许可的客户端配置与文档。
 - [synthetic cfo](https://github.com/syntheticcfo/syntheticcfo) - MCP 服务器与 Python 客户端，用于在合成的 SAP ECC、S/4HANA 和 Oracle 账套上测试舞弊检测器，数据附带标准答案（ground-truth answer key）和无害的相似记录。客户端为 MIT 许可；托管引擎为专有，需要 API key（提供免费方案）。
+- [Global Database](https://github.com/global-database/mcp-server) - 托管的远程 MCP，基于 400+ 个官方公司登记机构做 KYB 与交易对手尽调：董事高管、股东、最终受益人（UBO）、集团结构与已申报财务报表。需 OAuth 登录（可用免费账户，另有付费方案）；仓库提供 MIT 许可的客户端配置、文档与尽调 skills。
 
 ### 踩坑提示
 
