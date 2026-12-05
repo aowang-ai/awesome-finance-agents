@@ -138,6 +138,8 @@ A finance agent is only as good as the data and tools it can call. This chapter 
 - [FinHot](https://github.com/wangdada8208/finhot-mcp) - 🇨🇳 Free, read-only remote MCP for bilingual China and global financial news intelligence: clustered hot stories, curated items, daily/weekly/monthly briefs, and event timelines, with no API key.
 - [Fair Value Calculator](https://github.com/petz00711/fair-value-calculator-mcp) - Hosted MCP and CC BY 4.0 agent skills that return the model fair value per share, valuation verdict and quality score of listed stocks worldwide, with portfolio checks, a screener and watchlist tools. Sign in with a free account over OAuth (monthly limits); exact values for all stocks need a paid plan.
 - [Kandle](https://github.com/Kernel-Hunter/kandle) - Browser charting app with an MCP server that lets an agent read candles and indicators, draw levels and run scripts.
+- [DexPaprika MCP](https://github.com/coinpaprika/dexpaprika-mcp) - Official DexPaprika MCP server for on-chain DEX data on 35 chains: pools, swaps, token prices and OHLCV; runs locally or hosted, no key needed to start.
+- [CoinPaprika MCP](https://github.com/coinpaprika/coinpaprika-mcp) - Official CoinPaprika MCP server for crypto market data: prices, tickers, exchanges and OHLCV history for 12,000+ coins; runs locally or hosted.
 
 ### Official broker and exchange agent kits
 
