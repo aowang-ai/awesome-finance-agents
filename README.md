@@ -140,6 +140,7 @@ A finance agent is only as good as the data and tools it can call. This chapter 
 - [Kandle](https://github.com/Kernel-Hunter/kandle) - MIT open-source browser charting app for crypto, stocks and FX with a local stdio MCP bridge (not a hosted market-data API): agents can read candles and indicators, draw levels and run scripts over a local WebSocket to the in-browser chart. Stock and FX data may need a data-source API key.
 - [DexPaprika MCP](https://github.com/coinpaprika/dexpaprika-mcp) - Official MIT DexPaprika MCP for on-chain DEX data (pools, swaps, token prices and OHLCV); runs locally from source or as a hosted endpoint. Free tier can start without a key; some tools need a free API key.
 - [CoinPaprika MCP](https://github.com/coinpaprika/coinpaprika-mcp) - Official MIT CoinPaprika MCP for crypto market data (prices, tickers, exchanges and OHLCV history); runs locally from source or as a hosted endpoint. Free tier can start without a key; some tools need a free API key.
+- [Tivrin MCP Server](https://github.com/Tivrin/tivrin-mcp-server) - Zero-auth read-only Streamable HTTP MCP server (`https://tivrin.com/mcp/public`) providing live direct-employer job search across finance, banking, audit, and consulting roles alongside employer-stated salary medians (`USD`, `GBP`, `EUR`, `AED`, `INR`) and CC-BY-4.0 benchmark exports.
 
 ### Official broker and exchange agent kits
 
