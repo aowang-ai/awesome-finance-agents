@@ -133,6 +133,7 @@ flowchart TB
 - [Spy2Money](https://github.com/KonstantinRogozhkin/awesome-spy2money) - 托管只读 MCP，提供美股期权流、暗池成交、做市商 Gamma（GEX）水平、IV 期限结构与 BTC/ETH 期权。需 Spy2Money 账号并通过 OAuth 登录；免费档为延时数据。
 - [Edgrapi](https://github.com/paperandbeyond23-gif/edgrapi-skills) - 托管的商业 MCP 与 MIT-0 agent skills，覆盖美国联邦采购与拨款（SAM.gov、USAspending、Grants.gov）、游说披露、仅限众议院的国会议员交易，以及 SEC EDGAR 文件。需 API Key 或账号；免费档提供 50 积分。
 - [FinHot](https://github.com/wangdada8208/finhot-mcp) - 🇨🇳 免费、只读的远程 MCP，提供中英双语中国与全球金融新闻情报：聚合热榜、精选条目、日报/周报/月报与事件时间线，无需 API key。
+- [Fair Value Calculator](https://github.com/petz00711/fair-value-calculator-mcp) - 托管 MCP 与 CC BY 4.0 agent skills，返回全球上市股票的模型每股公允价值、估值结论和质量评分，并提供组合检查、选股筛选与自选股工具。通过 OAuth 用免费账号登录（每月有限额）；所有股票的精确数值需付费版。
 
 ### 官方券商与交易所 agent 工具包
 
