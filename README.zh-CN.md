@@ -132,6 +132,8 @@ flowchart TB
 - [SiftingIO Market Data MCP](https://github.com/SiftingIO/siftingio-mcp) - MIT 许可的只读 MCP 服务器，通过 SiftingIO API 提供行情价格、历史 OHLCV、公司基本面、SEC 文件和市场日历。需 SiftingIO API Key。
 - [Spy2Money](https://github.com/KonstantinRogozhkin/awesome-spy2money) - 托管只读 MCP，提供美股期权流、暗池成交、做市商 Gamma（GEX）水平、IV 期限结构与 BTC/ETH 期权。需 Spy2Money 账号并通过 OAuth 登录；免费档为延时数据。
 - [Edgrapi](https://github.com/paperandbeyond23-gif/edgrapi-skills) - 托管的商业 MCP 与 MIT-0 agent skills，覆盖美国联邦采购与拨款（SAM.gov、USAspending、Grants.gov）、游说披露、仅限众议院的国会议员交易，以及 SEC EDGAR 文件。需 API Key 或账号；免费档提供 50 积分。
+- [FinHot](https://github.com/wangdada8208/finhot-mcp) - 🇨🇳 免费、只读的远程 MCP，提供中英双语中国与全球金融新闻情报：聚合热榜、精选条目、日报/周报/月报与事件时间线，无需 API key。
+- [Fair Value Calculator](https://github.com/petz00711/fair-value-calculator-mcp) - 托管 MCP 与 CC BY 4.0 agent skills，返回全球上市股票的模型每股公允价值、估值结论和质量评分，并提供组合检查、选股筛选与自选股工具。通过 OAuth 用免费账号登录（每月有限额）；所有股票的精确数值需付费版。
 - [Kandle](https://github.com/Kernel-Hunter/kandle) - 浏览器内的开源图表应用，自带 MCP 服务，智能体可以读取 K 线和指标、画价位线并运行脚本。
 
 ### 官方券商与交易所 agent 工具包
@@ -283,6 +285,7 @@ flowchart TB
 - [Polyseer](https://github.com/yorkeccak/Polyseer) - 针对 Polymarket/Kalshi 问题的多 agent 深度研究，证据加权并输出带引用报告。
 - [kalshi-ai-trading-bot](https://github.com/ryanfrigo/kalshi-ai-trading-bot) - Kalshi 预测市场 AI 策略工具包。(sim/live)
 - [kalshi-trading-bot-cli](https://github.com/OctagonAI/kalshi-trading-bot-cli) - Kalshi 交易 CLI：研究市场、估算概率并下单。(sim/live)
+- [rizonmarkets/claude-trading-bot](https://github.com/rizonmarkets/claude-trading-bot) - 面向 Claude Code 的入门机器人，在 Rizon 预测交易所 50/50 的订单簿上双边报价，用 $1,000 模拟资金、无需注册；另有 Rizon 远程 MCP server 供 agent 使用。(sim)
 
 ### 券商桥与执行底座
 
