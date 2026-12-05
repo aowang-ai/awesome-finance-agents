@@ -132,11 +132,11 @@ flowchart TB
 - [SiftingIO Market Data MCP](https://github.com/SiftingIO/siftingio-mcp) - MIT 许可的只读 MCP 服务器，通过 SiftingIO API 提供行情价格、历史 OHLCV、公司基本面、SEC 文件和市场日历。需 SiftingIO API Key。
 - [Spy2Money](https://github.com/KonstantinRogozhkin/awesome-spy2money) - 托管只读 MCP，提供美股期权流、暗池成交、做市商 Gamma（GEX）水平、IV 期限结构与 BTC/ETH 期权。需 Spy2Money 账号并通过 OAuth 登录；免费档为延时数据。
 - [Edgrapi](https://github.com/paperandbeyond23-gif/edgrapi-skills) - 托管的商业 MCP 与 MIT-0 agent skills，覆盖美国联邦采购与拨款（SAM.gov、USAspending、Grants.gov）、游说披露、仅限众议院的国会议员交易，以及 SEC EDGAR 文件。需 API Key 或账号；免费档提供 50 积分。
-- [FinHot](https://github.com/wangdada8208/finhot-mcp) - 🇨🇳 免费、只读的远程 MCP，提供中英双语中国与全球金融新闻情报：聚合热榜、精选条目、日报/周报/月报与事件时间线，无需 API key。
-- [Fair Value Calculator](https://github.com/petz00711/fair-value-calculator-mcp) - 托管 MCP 与 CC BY 4.0 agent skills，返回全球上市股票的模型每股公允价值、估值结论和质量评分，并提供组合检查、选股筛选与自选股工具。通过 OAuth 用免费账号登录（每月有限额）；所有股票的精确数值需付费版。
-- [Kandle](https://github.com/Kernel-Hunter/kandle) - 浏览器内的开源图表应用，自带 MCP 服务，智能体可以读取 K 线和指标、画价位线并运行脚本。
-- [DexPaprika MCP](https://github.com/coinpaprika/dexpaprika-mcp) - DexPaprika 官方 MCP 服务器，提供 35 条链的链上 DEX 数据：流动性池、成交、代币价格和 OHLCV；可本地运行或使用托管版，无需 Key 即可开始。
-- [CoinPaprika MCP](https://github.com/coinpaprika/coinpaprika-mcp) - CoinPaprika 官方 MCP 服务器，提供加密市场数据：12,000+ 币种的价格、行情、交易所和历史 OHLCV；可本地运行或使用托管版。
+- [FinHot](https://github.com/wangdada8208/finhot-mcp) - 🇨🇳 免费、只读的托管 MCP，提供中英双语中国与全球金融新闻热榜、日报/周报/月报与事件时间线，无需 API key。
+- [Fair Value Calculator](https://github.com/petz00711/fair-value-calculator-mcp) - 托管的专有 MCP 与 CC BY 4.0 skills/文档，返回该产品自有模型对全球上市股票的估值、结论与质量评分，并提供组合检查、选股筛选与可写入账号的自选股工具。通过 OAuth 用免费账号登录（每月有限额）；全部股票的精确估值需付费版。
+- [Kandle](https://github.com/Kernel-Hunter/kandle) - MIT 开源的浏览器图表应用（加密、股票与外汇），自带本地 stdio MCP 桥接（不是托管行情 API）：智能体可通过本地 WebSocket 读取 K 线与指标、画价位线并运行脚本。股票与外汇数据可能需要数据源 API key。
+- [DexPaprika MCP](https://github.com/coinpaprika/dexpaprika-mcp) - DexPaprika 官方 MIT MCP，提供链上 DEX 数据（流动性池、成交、代币价格和 OHLCV）；可本地运行源码或使用托管端点。免费档无需 Key 即可开始，部分工具需免费 API Key。
+- [CoinPaprika MCP](https://github.com/coinpaprika/coinpaprika-mcp) - CoinPaprika 官方 MIT MCP，提供加密市场数据（价格、行情、交易所和历史 OHLCV）；可本地运行源码或使用托管端点。免费档无需 Key 即可开始，部分工具需免费 API Key。
 
 ### 官方券商与交易所 agent 工具包
 
@@ -287,7 +287,7 @@ flowchart TB
 - [Polyseer](https://github.com/yorkeccak/Polyseer) - 针对 Polymarket/Kalshi 问题的多 agent 深度研究，证据加权并输出带引用报告。
 - [kalshi-ai-trading-bot](https://github.com/ryanfrigo/kalshi-ai-trading-bot) - Kalshi 预测市场 AI 策略工具包。(sim/live)
 - [kalshi-trading-bot-cli](https://github.com/OctagonAI/kalshi-trading-bot-cli) - Kalshi 交易 CLI：研究市场、估算概率并下单。(sim/live)
-- [rizonmarkets/claude-trading-bot](https://github.com/rizonmarkets/claude-trading-bot) - 面向 Claude Code 的入门机器人，在 Rizon 预测交易所 50/50 的订单簿上双边报价，用 $1,000 模拟资金、无需注册；另有 Rizon 远程 MCP server 供 agent 使用。(sim)
+- [rizonmarkets/claude-trading-bot](https://github.com/rizonmarkets/claude-trading-bot) - 面向 Claude Code 的 MIT 纸面做市入门项目，自动开通 Rizon 预测交易所模拟账户、无需注册，并在 50/50 订单簿上双边报价；远程 MCP 位于 rizon.markets。(sim)
 
 ### 券商桥与执行底座
 
@@ -454,6 +454,7 @@ AML/KYC、反欺诈分诊、尽调、ESG 审查，以及挡在不可逆动作（
 - [finchain](https://github.com/mbzuai-nlp/finchain) - 可验证思维链金融推理的符号化基准。
 - [big-finance-benchmark](https://github.com/Rogo-Technologies/big-finance-benchmark) - BigFinanceBench 参考评测框架，基于真实工作流的金融研究基准。
 - [CNFinBench](https://github.com/open-compass/CNFinBench) - 🇨🇳 OpenCompass 出品的高风险金融 agent 任务基准。
+- [LevelBench-100](https://github.com/levelcfo/levelbench-100) - 面向中小企业月末结账的实操会计基准，采用非商业评估许可（商用需另获许可；[benchmark hub](https://levelcfo.com/benchmarks/agentic-accounting/))。
 - [FinanceBenchmark](https://github.com/microsoft/FinanceBenchmark) - 微软 M365 Copilot 财务 agent 基准（约 300 个任务，含 ERP 与网页工具）。
 
 ### 决策与交易基准
