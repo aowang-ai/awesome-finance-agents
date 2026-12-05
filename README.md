@@ -135,6 +135,9 @@ A finance agent is only as good as the data and tools it can call. This chapter 
 - [SiftingIO Market Data MCP](https://github.com/SiftingIO/siftingio-mcp) - MIT-licensed read-only MCP server for market prices, historical OHLCV, company fundamentals, SEC filings and market calendars, backed by the SiftingIO API. Requires a SiftingIO API key.
 - [Spy2Money](https://github.com/KonstantinRogozhkin/awesome-spy2money) - Hosted read-only MCP for US options flow, darkpool prints, dealer gamma (GEX) levels, IV term structure, and BTC/ETH options. Connect with a Spy2Money login over OAuth; the free tier is delayed.
 - [Edgrapi](https://github.com/paperandbeyond23-gif/edgrapi-skills) - Hosted commercial MCP and MIT-0 agent skills for US federal procurement and grants (SAM.gov, USAspending, Grants.gov), lobbying, House-only congressional trades, and SEC EDGAR filings. Requires an API key or account; 50-credit free tier.
+- [FinHot](https://github.com/wangdada8208/finhot-mcp) - 🇨🇳 Free, read-only remote MCP for bilingual China and global financial news intelligence: clustered hot stories, curated items, daily/weekly/monthly briefs, and event timelines, with no API key.
+- [Fair Value Calculator](https://github.com/petz00711/fair-value-calculator-mcp) - Hosted MCP and CC BY 4.0 agent skills that return the model fair value per share, valuation verdict and quality score of listed stocks worldwide, with portfolio checks, a screener and watchlist tools. Sign in with a free account over OAuth (monthly limits); exact values for all stocks need a paid plan.
+- [Kandle](https://github.com/Kernel-Hunter/kandle) - Browser charting app with an MCP server that lets an agent read candles and indicators, draw levels and run scripts.
 - [DexPaprika MCP](https://github.com/coinpaprika/dexpaprika-mcp) - Official DexPaprika MCP server for on-chain DEX data on 35 chains: pools, swaps, token prices and OHLCV; runs locally or hosted, no key needed to start.
 - [CoinPaprika MCP](https://github.com/coinpaprika/coinpaprika-mcp) - Official CoinPaprika MCP server for crypto market data: prices, tickers, exchanges and OHLCV history for 12,000+ coins; runs locally or hosted.
 
@@ -287,6 +290,7 @@ From signal to order: position sizing, risk budgets, broker/exchange connectors,
 - [Polyseer](https://github.com/yorkeccak/Polyseer) - Multi-agent deep research for Polymarket/Kalshi questions with evidence weighting and cited reports.
 - [kalshi-ai-trading-bot](https://github.com/ryanfrigo/kalshi-ai-trading-bot) - Toolkit for AI-driven strategies on Kalshi prediction markets. (sim/live)
 - [kalshi-trading-bot-cli](https://github.com/OctagonAI/kalshi-trading-bot-cli) - CLI that researches Kalshi markets, estimates probabilities, and places trades. (sim/live)
+- [rizonmarkets/claude-trading-bot](https://github.com/rizonmarkets/claude-trading-bot) - Starter bot for Claude Code that quotes Rizon's 50/50 prediction-exchange books with $1,000 of paper money and no sign-up, plus Rizon's remote MCP server for agents. (sim)
 
 ### Broker bridges and execution substrates
 
@@ -453,6 +457,7 @@ Measure research QA, trading decisions, safety, and live arena performance. With
 - [finchain](https://github.com/mbzuai-nlp/finchain) - Symbolic benchmark for verifiable chain-of-thought financial reasoning.
 - [big-finance-benchmark](https://github.com/Rogo-Technologies/big-finance-benchmark) - Reference harness for BigFinanceBench, a workflow-grounded financial research benchmark.
 - [CNFinBench](https://github.com/open-compass/CNFinBench) - 🇨🇳 OpenCompass benchmark for high-stakes financial agent tasks.
+- [LevelBench-100](https://github.com/levelcfo/levelbench-100) - Real-world SMB month-end accounting close benchmark (40 public multi-tab Excel close packages, 60-company core suite with 924 binary checks across 74 live model runs, non-commercial evaluation license; [benchmark hub](https://levelcfo.com/benchmarks/agentic-accounting/)).
 - [FinanceBenchmark](https://github.com/microsoft/FinanceBenchmark) - Microsoft benchmark for finance agents in M365 Copilot (~300 tasks with ERP and web tools).
 
 ### Decision and trading benchmarks
