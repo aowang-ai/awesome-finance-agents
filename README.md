@@ -216,6 +216,7 @@ Research agents read filings, transcripts, news, and data rooms, then produce so
 - [hunter-community](https://github.com/agentpit-io/hunter-community) - 🇨🇳 Self-hosted multi-agent research terminal for A/HK/US equities: screener, stock deep dives, watchlists, and holdings, with your own model key.
 - [folio](https://github.com/helsome/folio) - Local-first AI investment research workbench with evidence-backed theses, portfolio risk, and a Pi agent copilot.
 - [OpenAlpha](https://github.com/alex2loop/openalpha) - Self-hosted AI investment research assistant for US and Vietnam stocks, ETFs, gold, and crypto: a bull/bear council debates each suggestion, every figure cites its source, a forward track record grades past calls, and nothing trades without approval.
+- [SpecStream](https://specstream.ai) - Live web search and structured data engine with SEC filings, global company registers, sanctions screening, and MCP/REST APIs.
 
 ### Pitfall Tip
 
