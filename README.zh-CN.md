@@ -397,6 +397,7 @@ AML/KYC、反欺诈分诊、尽调、ESG 审查，以及挡在不可逆动作（
 - [MexCheck](https://github.com/acrogenesis/mexcheck-mcp) - 托管的远程 MCP，基于官方来源做墨西哥 KYC/KYB 核验（RFC 与 SAT 69/69-B 名单、CFDI 状态、RENAPO 的 CURP、INE）。需 OAuth 登录，按次计费；仓库提供 MIT 许可的客户端配置与文档。
 - [synthetic cfo](https://github.com/syntheticcfo/syntheticcfo) - MCP 服务器与 Python 客户端，用于在合成的 SAP ECC、S/4HANA 和 Oracle 账套上测试舞弊检测器，数据附带标准答案（ground-truth answer key）和无害的相似记录。客户端为 MIT 许可；托管引擎为专有，需要 API key（提供免费方案）。
 - [Global Database](https://github.com/global-database/mcp-server) - 托管的远程 MCP，基于 400+ 个官方公司登记机构做 KYB 与交易对手尽调：董事高管、股东、最终受益人（UBO）、集团结构与已申报财务报表。需 OAuth 登录（可用免费账户，另有付费方案）；仓库提供 MIT 许可的客户端配置、文档与尽调 skills。
+- [DrDebits](https://github.com/ryanduguid/DrDebits) - 面向 LLM 辅助澳大利亚税务与 BAS 工作的、附来源链接的提示指南：用硬性停止把被禁止的结论交给注册从业人员，并提供 gate 命令，按输出约定检查草稿并重算文中写出的计算。
 
 ### 踩坑提示
 
