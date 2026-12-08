@@ -137,6 +137,7 @@ flowchart TB
 - [Kandle](https://github.com/Kernel-Hunter/kandle) - MIT 开源的浏览器图表应用（加密、股票与外汇），自带本地 stdio MCP 桥接（不是托管行情 API）：智能体可通过本地 WebSocket 读取 K 线与指标、画价位线并运行脚本。股票与外汇数据可能需要数据源 API key。
 - [DexPaprika MCP](https://github.com/coinpaprika/dexpaprika-mcp) - DexPaprika 官方 MIT MCP，提供链上 DEX 数据（流动性池、成交、代币价格和 OHLCV）；可本地运行源码或使用托管端点。免费档无需 Key 即可开始，部分工具需免费 API Key。
 - [CoinPaprika MCP](https://github.com/coinpaprika/coinpaprika-mcp) - CoinPaprika 官方 MIT MCP，提供加密市场数据（价格、行情、交易所和历史 OHLCV）；可本地运行源码或使用托管端点。免费档无需 Key 即可开始，部分工具需免费 API Key。
+- [OursMeme MCP](https://github.com/muranwirebaugh-cmyk/ours-mcp) - OursMeme 在 BNB Chain 测试网上的开源 MIT Node.js stdio 桥接与托管 Streamable HTTP MCP 服务，支持 BTC、ETH 与 24×7 黄金永续合约，市场创建者开盘或挂接代币时可在 0 手续费模式与低手续费模式之间自由选择。行情、资金费率、持仓量与未签名 EVM calldata 查询无需 API Key，可选本地会话配对用于非托管测试网下单。
 
 ### 官方券商与交易所 agent 工具包
 
