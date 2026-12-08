@@ -360,6 +360,7 @@ Agents for bookkeeping, reconciliation, invoices, tax, and reporting, plus MCP a
 - [accounted](https://github.com/erp-mafia/accounted) - Open-source ERP designed to be operated by agents.
 - [cfo-stack](https://github.com/MikeChongCan/cfo-stack) - Beancount-based AI CFO workflow: import, classification, reconciliation, reports, and tax skills.
 - [tracemodel](https://github.com/datayoga-io/tracemodel) - Model layer that agents fill from filings and reports: values are validated, sourced, kept in a versioned log, and gated by tie-out checks and review.
+- [OzFPA](https://github.com/ryanduguid/OzFPA) - Australian cash and three-way forecasting pack (30 June years, GST and BAS timing, payroll on-costs) with a local stdio MCP server that builds 13-week cash forecast workbooks and summarises budget variances.
 
 ### Tax, invoicing, and payables
 
@@ -370,6 +371,8 @@ Agents for bookkeeping, reconciliation, invoices, tax, and reporting, plus MCP a
 - [opentax](https://github.com/filedcom/opentax) - Open-source US federal tax engine shipped as a single CLI with agent skills.
 - [Agent Payment Node](https://github.com/nuanu-ai/agent-payment-node) - Local-first CLI and stdio MCP payment runtime for agents, with transfers, x402, receipts, and owner-set limits. macOS Apple Silicon with Node 24 only; it is a payment-execution layer, not a bookkeeping ledger.
 - [xrechnung-validator](https://github.com/wenboteng/xrechnung-validator) - MCP server and CLI that let an agent check German XRechnung (UBL/CII) and ZUGFeRD/Factur-X e-invoices against the official KoSIT rules and get rule IDs, locations and fix hints back. The client is MIT; validation runs on the free hosted API at checkxrechnung.com (no key, daily limit).
+- [australian-accounting](https://github.com/ryanduguid/australian-accounting) - Local MCP server and calculation engines for Australian tax and payroll work: ATO small business benchmarks, Payday Super timing, Division 7A loan review, GST and BAS checks and tax worksheets, with unknown and refused results left visible. Runs over stdio with no API key. Licensed AGPL-3.0, with section 7(b) attribution terms in its NOTICE.
+- [australian-accounting-skills](https://github.com/ryanduguid/australian-accounting-skills) - Agent skills for Australian BAS, month-end close, payroll, FBT, Division 7A, trusts and tax returns, each ending in a workpaper for an authorised human to review.
 
 ### Accounting-system MCP servers
 

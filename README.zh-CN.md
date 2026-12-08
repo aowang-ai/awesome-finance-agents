@@ -357,6 +357,7 @@ flowchart TB
 - [accounted](https://github.com/erp-mafia/accounted) - 为 agent 操作而设计的开源 ERP。
 - [cfo-stack](https://github.com/MikeChongCan/cfo-stack) - 基于 Beancount 的 AI CFO 流程：导入、分类、对账、报表与税务 Skill。
 - [tracemodel](https://github.com/datayoga-io/tracemodel) - 供 agent 从财报和报告中填数的模型层：数值经校验并保留来源，记入版本化日志，并由勾稽检查与审阅把关。
+- [OzFPA](https://github.com/ryanduguid/OzFPA) - 澳大利亚现金流与三表联动预测包（6 月 30 日财年、GST 与 BAS 的现金时点、薪资附加成本），带本地 stdio MCP 服务器，可生成 13 周现金预测工作簿并汇总预算差异。
 
 ### 税务、发票与应付
 
@@ -367,6 +368,8 @@ flowchart TB
 - [opentax](https://github.com/filedcom/opentax) - 开源美国联邦税计算引擎，单个 CLI 附 agent skills。
 - [Agent Payment Node](https://github.com/nuanu-ai/agent-payment-node) - 本地优先的 agent 支付运行时，提供 CLI 与 stdio MCP，支持转账、x402、收据和所有者设定的限额。仅支持 macOS Apple Silicon 与 Node 24；这是支付执行层，不是记账软件。
 - [xrechnung-validator](https://github.com/wenboteng/xrechnung-validator) - 让 agent 用官方 KoSIT 规则检查德国 XRechnung（UBL/CII）和 ZUGFeRD/Factur-X 电子发票的 MCP 服务器与 CLI，返回规则编号、出错位置和修复提示。客户端为 MIT 许可；校验在 checkxrechnung.com 的免费托管 API 上运行（无需 key，每日有限额）。
+- [australian-accounting](https://github.com/ryanduguid/australian-accounting) - 面向澳大利亚税务与薪资工作的本地 MCP 服务器和计算引擎：ATO 小企业基准、Payday Super 时效、Division 7A 贷款复核、GST 与 BAS 核对和税务工作表，未知和被拒绝的结果会如实保留。通过 stdio 运行，无需 API 密钥。采用 AGPL-3.0 许可，其 NOTICE 文件附有第 7(b) 条署名条款。
+- [australian-accounting-skills](https://github.com/ryanduguid/australian-accounting-skills) - 面向澳大利亚 BAS、月末结账、薪资、FBT、Division 7A、信托和个人税务申报的 agent skills，每项都以供授权人员审阅的工作底稿收尾。
 
 ### 会计系统 MCP
 
