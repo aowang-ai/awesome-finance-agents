@@ -291,6 +291,7 @@ From signal to order: position sizing, risk budgets, broker/exchange connectors,
 - [kalshi-ai-trading-bot](https://github.com/ryanfrigo/kalshi-ai-trading-bot) - Toolkit for AI-driven strategies on Kalshi prediction markets. (sim/live)
 - [kalshi-trading-bot-cli](https://github.com/OctagonAI/kalshi-trading-bot-cli) - CLI that researches Kalshi markets, estimates probabilities, and places trades. (sim/live)
 - [rizonmarkets/claude-trading-bot](https://github.com/rizonmarkets/claude-trading-bot) - MIT paper market-making starter for Claude Code that auto-opens a simulated Rizon prediction-exchange account with no signup and quotes 50/50 books; the remote MCP lives at rizon.markets. (sim)
+- [vutantai95/polyedge-cli](https://github.com/vutantai95/polyedge-cli) - Zero-dependency Python CLI and Agent Skill (`SKILL.md`) for Polymarket/Kalshi binary EV, slippage-adjusted fractional Kelly sizing, multi-outcome Dutch-Book arbitrage, and cross-venue spread analysis. (sim)
 
 ### Broker bridges and execution substrates
 
