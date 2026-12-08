@@ -377,6 +377,7 @@ flowchart TB
 - [quickbooks-online-mcp-server](https://github.com/intuit/quickbooks-online-mcp-server) - Intuit 官方 MCP，让 AI 助手访问 QuickBooks Online 账务数据。
 - [xero-mcp-server](https://github.com/XeroAPI/xero-mcp-server) - Xero 官方 MCP，覆盖联系人、发票、科目与报表。
 - [stripe/ai](https://github.com/stripe/ai) - Stripe 官方 agent 工具包与 MCP，覆盖支付、账单与按量计费。
+- [tallycrisp-csv-mcp-kit](https://github.com/bianhai-111/tallycrisp-csv-mcp-kit) - MIT 开源银行 CSV 清洗脚本与 MCP 配置包，配套 TallyCrisp 托管式 OAuth 2.1 Streamable HTTP 记账服务器（支持 ChatGPT、Gemini Web 与 Claude；离线优先多账本 PWA，导出免费，可选一次性买断）。
 
 ### 踩坑提示
 
