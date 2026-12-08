@@ -140,7 +140,7 @@ A finance agent is only as good as the data and tools it can call. This chapter 
 - [Kandle](https://github.com/Kernel-Hunter/kandle) - MIT open-source browser charting app for crypto, stocks and FX with a local stdio MCP bridge (not a hosted market-data API): agents can read candles and indicators, draw levels and run scripts over a local WebSocket to the in-browser chart. Stock and FX data may need a data-source API key.
 - [DexPaprika MCP](https://github.com/coinpaprika/dexpaprika-mcp) - Official MIT DexPaprika MCP for on-chain DEX data (pools, swaps, token prices and OHLCV); runs locally from source or as a hosted endpoint. Free tier can start without a key; some tools need a free API key.
 - [CoinPaprika MCP](https://github.com/coinpaprika/coinpaprika-mcp) - Official MIT CoinPaprika MCP for crypto market data (prices, tickers, exchanges and OHLCV history); runs locally from source or as a hosted endpoint. Free tier can start without a key; some tools need a free API key.
-- [OursMeme MCP](https://github.com/muranwirebaugh-cmyk/ours-mcp) - Official MIT Node.js stdio bridge and hosted Streamable HTTP MCP server for OursMeme perpetual futures on BNB Chain Testnet covering BTC, ETH, and 24/7 Pyth Gold markets with creator-chosen 0-Fee or Low-Fee modes. Read-only quotes, funding rates, open interest, and unsigned EVM calldata work without an API key; optional local session pairing handles non-custodial testnet orders.
+- [OursMeme MCP](https://github.com/muranwirebaugh-cmyk/ours-mcp) - MIT MCP for OursMeme perpetual futures on BNB Chain testnet (BTC, ETH, and 24/7 Pyth Gold): runs locally from source as a Node.js stdio bridge or as a hosted Streamable HTTP endpoint. Read-only quotes, funding rates, open interest, and unsigned EVM calldata work without an API key; optional local session pairing handles non-custodial testnet orders.
 
 ### Official broker and exchange agent kits
 
@@ -292,7 +292,7 @@ From signal to order: position sizing, risk budgets, broker/exchange connectors,
 - [kalshi-ai-trading-bot](https://github.com/ryanfrigo/kalshi-ai-trading-bot) - Toolkit for AI-driven strategies on Kalshi prediction markets. (sim/live)
 - [kalshi-trading-bot-cli](https://github.com/OctagonAI/kalshi-trading-bot-cli) - CLI that researches Kalshi markets, estimates probabilities, and places trades. (sim/live)
 - [rizonmarkets/claude-trading-bot](https://github.com/rizonmarkets/claude-trading-bot) - MIT paper market-making starter for Claude Code that auto-opens a simulated Rizon prediction-exchange account with no signup and quotes 50/50 books; the remote MCP lives at rizon.markets. (sim)
-- [vutantai95/polyedge-cli](https://github.com/vutantai95/polyedge-cli) - Zero-dependency Python CLI and Agent Skill (`SKILL.md`) for Polymarket/Kalshi binary EV, slippage-adjusted fractional Kelly sizing, multi-outcome Dutch-Book arbitrage, and cross-venue spread analysis. (sim)
+- [vutantai95/polyedge-cli](https://github.com/vutantai95/polyedge-cli) - Zero-dependency Python CLI and Agent Skill for Polymarket/Kalshi binary EV, slippage-adjusted fractional Kelly sizing, multi-outcome Dutch-book checks, and cross-venue spread analysis. (sim)
 
 ### Broker bridges and execution substrates
 
@@ -371,7 +371,7 @@ Agents for bookkeeping, reconciliation, invoices, tax, and reporting, plus MCP a
 - [opentax](https://github.com/filedcom/opentax) - Open-source US federal tax engine shipped as a single CLI with agent skills.
 - [Agent Payment Node](https://github.com/nuanu-ai/agent-payment-node) - Local-first CLI and stdio MCP payment runtime for agents, with transfers, x402, receipts, and owner-set limits. macOS Apple Silicon with Node 24 only; it is a payment-execution layer, not a bookkeeping ledger.
 - [xrechnung-validator](https://github.com/wenboteng/xrechnung-validator) - MCP server and CLI that let an agent check German XRechnung (UBL/CII) and ZUGFeRD/Factur-X e-invoices against the official KoSIT rules and get rule IDs, locations and fix hints back. The client is MIT; validation runs on the free hosted API at checkxrechnung.com (no key, daily limit).
-- [australian-accounting](https://github.com/ryanduguid/australian-accounting) - Local MCP server and calculation engines for Australian tax and payroll work: ATO small business benchmarks, Payday Super timing, Division 7A loan review, GST and BAS checks and tax worksheets, with unknown and refused results left visible. Runs over stdio with no API key. Licensed AGPL-3.0, with section 7(b) attribution terms in its NOTICE.
+- [australian-accounting](https://github.com/ryanduguid/australian-accounting) - Local AGPL-3.0 MCP and calculation engines for Australian tax and payroll (ATO small-business benchmarks, Payday Super timing, Division 7A loan review, GST/BAS checks and tax worksheets), with unknown and refused results left visible. Runs over stdio with no API key; NOTICE adds section 7(b) attribution terms.
 - [australian-accounting-skills](https://github.com/ryanduguid/australian-accounting-skills) - Agent skills for Australian BAS, month-end close, payroll, FBT, Division 7A, trusts and tax returns, each ending in a workpaper for an authorised human to review.
 
 ### Accounting-system MCP servers
@@ -405,7 +405,7 @@ AML/KYC, fraud triage, due diligence, ESG review, and action firewalls that sit 
 - [MexCheck](https://github.com/acrogenesis/mexcheck-mcp) - Hosted remote MCP for Mexican KYC/KYB checks against official sources (RFC and SAT 69/69-B lists, CFDI status, CURP via RENAPO, INE). Requires OAuth and is billed per request; the repo has MIT-licensed client configs and docs.
 - [synthetic cfo](https://github.com/syntheticcfo/syntheticcfo) - MCP server and Python client for testing fraud detectors on synthetic SAP ECC, S/4HANA and Oracle ledgers that come with a ground-truth answer key and innocent look-alikes. The client is MIT; the hosted engine is proprietary and needs an API key (free plan available).
 - [Global Database](https://github.com/global-database/mcp-server) - Hosted remote MCP for KYB and counterparty due diligence across 400+ official company registries: officers, shareholders, beneficial owners, group structure and filed financials. Requires OAuth (free account available, paid plans); the repo has MIT-licensed client configs, docs and due-diligence skills.
-- [DrDebits](https://github.com/ryanduguid/DrDebits) - Source-linked prompt guide for LLM-assisted Australian tax and BAS work, with hard stops that route prohibited conclusions to a registered practitioner and a gate command that checks drafts against an output contract and reperforms written calculations.
+- [DrDebits](https://github.com/ryanduguid/DrDebits) - Source-linked prompt guide for LLM-assisted Australian tax and BAS work, with hard stops that route prohibited conclusions to a registered practitioner and a gate command that checks drafts against an output contract and reperforms written calculations. Author notes 0 of 129 current cases are confirmed on the current revision.
 
 ### Pitfall Tip
 
@@ -484,7 +484,7 @@ Measure research QA, trading decisions, safety, and live arena performance. With
 - [nof0](https://github.com/wquguru/nof0) - 🇨🇳 Open-source AI trading arena in the style of nof1 Alpha Arena.
 - [continuous-record-llm-trading-agents](https://github.com/ProjectDXAI/continuous-record-llm-trading-agents) - Data and artifacts from a continuous-record study of what LLM trading agents actually do. (paper)
 - [ai-stock-league](https://github.com/alphabazaar/ai-stock-league) - Daily open data (CC BY 4.0) from a forward-only AI stock-picking league: every model's call and reasoning in hash-chained logs, with no-AI baselines (random pick, SPY, momentum). (sim)
-- [experiment-proofs](https://github.com/neuportalai-ui/experiment-proofs) - Public archive of AI forecasts on prediction-market and crypto questions, each timestamped in Bitcoin via OpenTimestamps and scored against the market price, with a script that verifies every proof (CC BY 4.0).
+- [experiment-proofs](https://github.com/neuportalai-ui/experiment-proofs) - Public OpenTimestamps-anchored archive of AI forecasts scored against market prices, with a verify script (CC BY 4.0). The publisher's ledger is mostly weather markets, with fewer crypto and prediction-market tracks.
 
 ### Safety and trustworthiness
 

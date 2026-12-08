@@ -137,7 +137,7 @@ flowchart TB
 - [Kandle](https://github.com/Kernel-Hunter/kandle) - MIT 开源的浏览器图表应用（加密、股票与外汇），自带本地 stdio MCP 桥接（不是托管行情 API）：智能体可通过本地 WebSocket 读取 K 线与指标、画价位线并运行脚本。股票与外汇数据可能需要数据源 API key。
 - [DexPaprika MCP](https://github.com/coinpaprika/dexpaprika-mcp) - DexPaprika 官方 MIT MCP，提供链上 DEX 数据（流动性池、成交、代币价格和 OHLCV）；可本地运行源码或使用托管端点。免费档无需 Key 即可开始，部分工具需免费 API Key。
 - [CoinPaprika MCP](https://github.com/coinpaprika/coinpaprika-mcp) - CoinPaprika 官方 MIT MCP，提供加密市场数据（价格、行情、交易所和历史 OHLCV）；可本地运行源码或使用托管端点。免费档无需 Key 即可开始，部分工具需免费 API Key。
-- [OursMeme MCP](https://github.com/muranwirebaugh-cmyk/ours-mcp) - OursMeme 在 BNB Chain 测试网上的开源 MIT Node.js stdio 桥接与托管 Streamable HTTP MCP 服务，支持 BTC、ETH 与 24×7 黄金永续合约，市场创建者开盘或挂接代币时可在 0 手续费模式与低手续费模式之间自由选择。行情、资金费率、持仓量与未签名 EVM calldata 查询无需 API Key，可选本地会话配对用于非托管测试网下单。
+- [OursMeme MCP](https://github.com/muranwirebaugh-cmyk/ours-mcp) - OursMeme 在 BNB Chain 测试网上的 MIT MCP（BTC、ETH 与 24×7 黄金永续）：可从源码本地跑 Node.js stdio 桥接，或使用托管 Streamable HTTP 端点。行情、资金费率、持仓量与未签名 EVM calldata 查询无需 API Key；可选本地会话配对用于非托管测试网下单。
 
 ### 官方券商与交易所 agent 工具包
 
@@ -289,7 +289,7 @@ flowchart TB
 - [kalshi-ai-trading-bot](https://github.com/ryanfrigo/kalshi-ai-trading-bot) - Kalshi 预测市场 AI 策略工具包。(sim/live)
 - [kalshi-trading-bot-cli](https://github.com/OctagonAI/kalshi-trading-bot-cli) - Kalshi 交易 CLI：研究市场、估算概率并下单。(sim/live)
 - [rizonmarkets/claude-trading-bot](https://github.com/rizonmarkets/claude-trading-bot) - 面向 Claude Code 的 MIT 纸面做市入门项目，自动开通 Rizon 预测交易所模拟账户、无需注册，并在 50/50 订单簿上双边报价；远程 MCP 位于 rizon.markets。(sim)
-- [vutantai95/polyedge-cli](https://github.com/vutantai95/polyedge-cli) - 零依赖 Python CLI 与 Agent Skill (`SKILL.md`)，用于 Polymarket/Kalshi 二元 EV、含滑点分数凯利仓位、多结果荷兰账本套利与跨平台价差分析。(sim)
+- [vutantai95/polyedge-cli](https://github.com/vutantai95/polyedge-cli) - 零依赖 Python CLI 与 Agent Skill，用于 Polymarket/Kalshi 二元 EV、含滑点分数凯利仓位、多结果荷兰账本核对与跨平台价差分析。(sim)
 
 ### 券商桥与执行底座
 
@@ -368,7 +368,7 @@ flowchart TB
 - [opentax](https://github.com/filedcom/opentax) - 开源美国联邦税计算引擎，单个 CLI 附 agent skills。
 - [Agent Payment Node](https://github.com/nuanu-ai/agent-payment-node) - 本地优先的 agent 支付运行时，提供 CLI 与 stdio MCP，支持转账、x402、收据和所有者设定的限额。仅支持 macOS Apple Silicon 与 Node 24；这是支付执行层，不是记账软件。
 - [xrechnung-validator](https://github.com/wenboteng/xrechnung-validator) - 让 agent 用官方 KoSIT 规则检查德国 XRechnung（UBL/CII）和 ZUGFeRD/Factur-X 电子发票的 MCP 服务器与 CLI，返回规则编号、出错位置和修复提示。客户端为 MIT 许可；校验在 checkxrechnung.com 的免费托管 API 上运行（无需 key，每日有限额）。
-- [australian-accounting](https://github.com/ryanduguid/australian-accounting) - 面向澳大利亚税务与薪资工作的本地 MCP 服务器和计算引擎：ATO 小企业基准、Payday Super 时效、Division 7A 贷款复核、GST 与 BAS 核对和税务工作表，未知和被拒绝的结果会如实保留。通过 stdio 运行，无需 API 密钥。采用 AGPL-3.0 许可，其 NOTICE 文件附有第 7(b) 条署名条款。
+- [australian-accounting](https://github.com/ryanduguid/australian-accounting) - 面向澳大利亚税务与薪资的本地 AGPL-3.0 MCP 与计算引擎（ATO 小企业基准、Payday Super 时效、Division 7A 贷款复核、GST/BAS 核对和税务工作表），未知和被拒绝的结果会如实保留。通过 stdio 运行，无需 API 密钥；NOTICE 附有第 7(b) 条署名条款。
 - [australian-accounting-skills](https://github.com/ryanduguid/australian-accounting-skills) - 面向澳大利亚 BAS、月末结账、薪资、FBT、Division 7A、信托和个人税务申报的 agent skills，每项都以供授权人员审阅的工作底稿收尾。
 
 ### 会计系统 MCP
@@ -402,7 +402,7 @@ AML/KYC、反欺诈分诊、尽调、ESG 审查，以及挡在不可逆动作（
 - [MexCheck](https://github.com/acrogenesis/mexcheck-mcp) - 托管的远程 MCP，基于官方来源做墨西哥 KYC/KYB 核验（RFC 与 SAT 69/69-B 名单、CFDI 状态、RENAPO 的 CURP、INE）。需 OAuth 登录，按次计费；仓库提供 MIT 许可的客户端配置与文档。
 - [synthetic cfo](https://github.com/syntheticcfo/syntheticcfo) - MCP 服务器与 Python 客户端，用于在合成的 SAP ECC、S/4HANA 和 Oracle 账套上测试舞弊检测器，数据附带标准答案（ground-truth answer key）和无害的相似记录。客户端为 MIT 许可；托管引擎为专有，需要 API key（提供免费方案）。
 - [Global Database](https://github.com/global-database/mcp-server) - 托管的远程 MCP，基于 400+ 个官方公司登记机构做 KYB 与交易对手尽调：董事高管、股东、最终受益人（UBO）、集团结构与已申报财务报表。需 OAuth 登录（可用免费账户，另有付费方案）；仓库提供 MIT 许可的客户端配置、文档与尽调 skills。
-- [DrDebits](https://github.com/ryanduguid/DrDebits) - 面向 LLM 辅助澳大利亚税务与 BAS 工作的、附来源链接的提示指南：用硬性停止把被禁止的结论交给注册从业人员，并提供 gate 命令，按输出约定检查草稿并重算文中写出的计算。
+- [DrDebits](https://github.com/ryanduguid/DrDebits) - 面向 LLM 辅助澳大利亚税务与 BAS 工作的、附来源链接的提示指南：用硬性停止把被禁止的结论交给注册从业人员，并提供 gate 命令，按输出约定检查草稿并重算文中写出的计算。作者写明当前修订下 129 个用例中已确认的为 0。
 
 ### 踩坑提示
 
@@ -481,6 +481,7 @@ AML/KYC、反欺诈分诊、尽调、ESG 审查，以及挡在不可逆动作（
 - [nof0](https://github.com/wquguru/nof0) - 🇨🇳 开源 AI 交易竞技场，仿 nof1 Alpha Arena。
 - [continuous-record-llm-trading-agents](https://github.com/ProjectDXAI/continuous-record-llm-trading-agents) - 对 LLM 交易 agent 实际行为做连续记录研究的数据与产物。(paper)
 - [ai-stock-league](https://github.com/alphabazaar/ai-stock-league) - 只向前记录的 AI 选股联赛每日开放数据（CC BY 4.0）：每个模型的决策与理由都在哈希链日志中，附无 AI 基线（随机选股、SPY、动量）。(sim)
+- [experiment-proofs](https://github.com/neuportalai-ui/experiment-proofs) - 用 OpenTimestamps 锚定到比特币、并对照市场价格计分的公开 AI 预测存档，附校验脚本（CC BY 4.0）。发布方账本以天气市场为主，加密与预测市场赛道较少。
 
 ### 安全与可信
 
