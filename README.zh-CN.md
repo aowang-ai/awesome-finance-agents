@@ -358,6 +358,7 @@ flowchart TB
 - [cfo-stack](https://github.com/MikeChongCan/cfo-stack) - 基于 Beancount 的 AI CFO 流程：导入、分类、对账、报表与税务 Skill。
 - [tracemodel](https://github.com/datayoga-io/tracemodel) - 供 agent 从财报和报告中填数的模型层：数值经校验并保留来源，记入版本化日志，并由勾稽检查与审阅把关。
 - [OzFPA](https://github.com/ryanduguid/OzFPA) - 澳大利亚现金流与三表联动预测包（6 月 30 日财年、GST 与 BAS 的现金时点、薪资附加成本），带本地 stdio MCP 服务器，可生成 13 周现金预测工作簿并汇总预算差异。
+- [tallycrisp-csv-mcp-kit](https://github.com/bianhai-111/tallycrisp-csv-mcp-kit) - MIT 许可的本地 Python 脚本，清洗美国银行 CSV（Chase、Bank of America、Amex、Wells Fargo）并按 IRS Schedule C 类别归类；MCP 部分只是连接 TallyCrisp 托管记账服务的客户端配置。
 
 ### 税务、发票与应付
 
@@ -377,7 +378,6 @@ flowchart TB
 - [quickbooks-online-mcp-server](https://github.com/intuit/quickbooks-online-mcp-server) - Intuit 官方 MCP，让 AI 助手访问 QuickBooks Online 账务数据。
 - [xero-mcp-server](https://github.com/XeroAPI/xero-mcp-server) - Xero 官方 MCP，覆盖联系人、发票、科目与报表。
 - [stripe/ai](https://github.com/stripe/ai) - Stripe 官方 agent 工具包与 MCP，覆盖支付、账单与按量计费。
-- [tallycrisp-csv-mcp-kit](https://github.com/bianhai-111/tallycrisp-csv-mcp-kit) - MIT 开源银行 CSV 清洗脚本与 MCP 配置包，配套 TallyCrisp 托管式 OAuth 2.1 Streamable HTTP 记账服务器（支持 ChatGPT、Gemini Web 与 Claude；离线优先多账本 PWA，导出免费，可选一次性买断）。
 
 ### 踩坑提示
 

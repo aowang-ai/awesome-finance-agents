@@ -361,6 +361,7 @@ Agents for bookkeeping, reconciliation, invoices, tax, and reporting, plus MCP a
 - [cfo-stack](https://github.com/MikeChongCan/cfo-stack) - Beancount-based AI CFO workflow: import, classification, reconciliation, reports, and tax skills.
 - [tracemodel](https://github.com/datayoga-io/tracemodel) - Model layer that agents fill from filings and reports: values are validated, sourced, kept in a versioned log, and gated by tie-out checks and review.
 - [OzFPA](https://github.com/ryanduguid/OzFPA) - Australian cash and three-way forecasting pack (30 June years, GST and BAS timing, payroll on-costs) with a local stdio MCP server that builds 13-week cash forecast workbooks and summarises budget variances.
+- [tallycrisp-csv-mcp-kit](https://github.com/bianhai-111/tallycrisp-csv-mcp-kit) - MIT local Python script that cleans US bank CSVs (Chase, Bank of America, Amex, Wells Fargo) into IRS Schedule C categories; the MCP part is only client config for the hosted TallyCrisp bookkeeping service.
 
 ### Tax, invoicing, and payables
 
@@ -380,7 +381,6 @@ Agents for bookkeeping, reconciliation, invoices, tax, and reporting, plus MCP a
 - [quickbooks-online-mcp-server](https://github.com/intuit/quickbooks-online-mcp-server) - Official Intuit MCP server giving AI assistants access to QuickBooks Online data.
 - [xero-mcp-server](https://github.com/XeroAPI/xero-mcp-server) - Official Xero MCP server for contacts, invoices, accounts, and reports.
 - [stripe/ai](https://github.com/stripe/ai) - Stripe's agent toolkit and MCP for payments, billing, and usage-based charging.
-- [tallycrisp-csv-mcp-kit](https://github.com/bianhai-111/tallycrisp-csv-mcp-kit) - MIT bank CSV normalizer and MCP config kit paired with TallyCrisp's hosted OAuth 2.1 Streamable HTTP bookkeeping server (ChatGPT, Gemini Web, and Claude; offline-first multi-ledger PWA with free exports and optional $39 lifetime unlock).
 
 ### Pitfall Tip
 
