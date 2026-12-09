@@ -405,6 +405,7 @@ AML/KYC、反欺诈分诊、尽调、ESG 审查，以及挡在不可逆动作（
 - [Global Database](https://github.com/global-database/mcp-server) - 托管的远程 MCP，基于 400+ 个官方公司登记机构做 KYB 与交易对手尽调：董事高管、股东、最终受益人（UBO）、集团结构与已申报财务报表。需 OAuth 登录（可用免费账户，另有付费方案）；仓库提供 MIT 许可的客户端配置、文档与尽调 skills。
 - [DrDebits](https://github.com/ryanduguid/DrDebits) - 面向 LLM 辅助澳大利亚税务与 BAS 工作的、附来源链接的提示指南：用硬性停止把被禁止的结论交给注册从业人员，并提供 gate 命令，按输出约定检查草稿并重算文中写出的计算。作者写明当前修订下 129 个用例中已确认的为 0。
 - [secuveri](https://github.com/secuveri/claude-plugin) - 托管的远程 MCP，用于身份与年龄核验（证件加自拍/活体检测）以及制裁/PEP 筛查：agent 可创建核验链接、读取核验结果并搭建核验流程。需 OAuth 登录（免费沙盒，按次核验计费）；仓库是 MIT 许可的 Claude Code 插件，含 MCP 配置以及集成与流程 skills。
+- [Sovereign Tariff Fleet](https://github.com/pjrpjr/sovereign-tariff-fleet) - MIT 开源的 Z3 SMT 关税倒推引擎与免鉴权 11 工具 Streamable HTTP 远程 MCP（`https://tariff.fastmesh.dev/mcp`），对接 USITC 2026HTSRev24 税则、美国人口普查局双边贸易流、SEC EDGAR 关税披露与 CBP 公报 1625(c)/美国国际贸易法院 1581(i) 判例，用于 19 U.S.C. 1313(j)(2) 退税可行性测算与合规审计。仅作工程与研究工具，正式报关退税与诉讼须由持牌报关行或执业律师执行。
 
 ### 踩坑提示
 
