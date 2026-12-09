@@ -303,6 +303,7 @@ From signal to order: position sizing, risk budgets, broker/exchange connectors,
 - [ccxt](https://github.com/ccxt/ccxt) - Unified API for 100+ crypto exchanges; a common execution layer for crypto agents. (live)
 - [easytrader](https://github.com/shidenggui/easytrader) - 🇨🇳 A-share broker automation for Tonghuashun, miniQMT, and Xueqiu; used as an agent execution layer. (live)
 - [fintool](https://github.com/second-state/fintool) - Rust CLI suite for agentic trading and market intelligence, one binary per exchange. (live)
+- [ai-trading-bot-starter](https://github.com/Nyria-LLC/ai-trading-bot-starter) - MIT rules, prompts and alert examples for building a TradingView bot with Claude Code or Cursor, tested on paper first. (sim)
 
 ### Pitfall Tip
 
