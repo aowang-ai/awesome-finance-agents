@@ -300,6 +300,7 @@ flowchart TB
 - [ccxt](https://github.com/ccxt/ccxt) - 统一 100+ 加密交易所的 API，常作为加密 agent 的执行层。(live)
 - [easytrader](https://github.com/shidenggui/easytrader) - 🇨🇳 同花顺、miniQMT、雪球的 A 股交易自动化，可作 agent 执行层。(live)
 - [fintool](https://github.com/second-state/fintool) - 面向 agent 交易与市场情报的 Rust CLI 套件，每个交易所一个二进制。(live)
+- [ai-trading-bot-starter](https://github.com/Nyria-LLC/ai-trading-bot-starter) - MIT 许可的规则、提示词和告警示例，用 Claude Code 或 Cursor 搭建 TradingView 交易机器人，先在模拟盘测试。(sim)
 
 ### 踩坑提示
 
