@@ -138,7 +138,7 @@ flowchart TB
 - [DexPaprika MCP](https://github.com/coinpaprika/dexpaprika-mcp) - DexPaprika 官方 MIT MCP，提供链上 DEX 数据（流动性池、成交、代币价格和 OHLCV）；可本地运行源码或使用托管端点。免费档无需 Key 即可开始，部分工具需免费 API Key。
 - [CoinPaprika MCP](https://github.com/coinpaprika/coinpaprika-mcp) - CoinPaprika 官方 MIT MCP，提供加密市场数据（价格、行情、交易所和历史 OHLCV）；可本地运行源码或使用托管端点。免费档无需 Key 即可开始，部分工具需免费 API Key。
 - [OursMeme MCP](https://github.com/muranwirebaugh-cmyk/ours-mcp) - OursMeme 在 BNB Chain 测试网上的 MIT MCP（BTC、ETH 与 24×7 黄金永续）：可从源码本地跑 Node.js stdio 桥接，或使用托管 Streamable HTTP 端点。行情、资金费率、持仓量与未签名 EVM calldata 查询无需 API Key；可选本地会话配对用于非托管测试网下单。
-- [Stock Expert AI Research](https://www.stockexpertai.com/mcp/research) - 只读的远程美股 MCP 服务：0-100 MoonshotScore 及五项分项评分、股票对比、排序筛选与财报日期；无需 API Key。
+- [Stock Expert AI Research](https://www.stockexpertai.com/mcp/research) - 托管的专有只读美股 MCP，返回该产品自有的评分和研究短评（0-100 MoonshotScore 及五项分项评分、股票对比、排序筛选与财报日期），不返回原始价格、市值或 P/E；无需 API Key。
 
 ### 官方券商与交易所 agent 工具包
 

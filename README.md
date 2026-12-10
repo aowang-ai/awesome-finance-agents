@@ -141,7 +141,7 @@ A finance agent is only as good as the data and tools it can call. This chapter 
 - [DexPaprika MCP](https://github.com/coinpaprika/dexpaprika-mcp) - Official MIT DexPaprika MCP for on-chain DEX data (pools, swaps, token prices and OHLCV); runs locally from source or as a hosted endpoint. Free tier can start without a key; some tools need a free API key.
 - [CoinPaprika MCP](https://github.com/coinpaprika/coinpaprika-mcp) - Official MIT CoinPaprika MCP for crypto market data (prices, tickers, exchanges and OHLCV history); runs locally from source or as a hosted endpoint. Free tier can start without a key; some tools need a free API key.
 - [OursMeme MCP](https://github.com/muranwirebaugh-cmyk/ours-mcp) - MIT MCP for OursMeme perpetual futures on BNB Chain testnet (BTC, ETH, and 24/7 Pyth Gold): runs locally from source as a Node.js stdio bridge or as a hosted Streamable HTTP endpoint. Read-only quotes, funding rates, open interest, and unsigned EVM calldata work without an API key; optional local session pairing handles non-custodial testnet orders.
-- [Stock Expert AI Research](https://www.stockexpertai.com/mcp/research) - Read-only remote MCP server for US stocks: 0-100 MoonshotScore with five pillar scores, comparisons, ranked screens and earnings dates; no API key.
+- [Stock Expert AI Research](https://www.stockexpertai.com/mcp/research) - Hosted proprietary read-only MCP for US stocks that returns this product's own scores and short research notes (0-100 MoonshotScore with five pillar scores, comparisons, ranked screens and earnings dates), not raw prices, market cap, or P/E; no API key.
 
 ### Official broker and exchange agent kits
 
