@@ -99,6 +99,8 @@ A finance agent is only as good as the data and tools it can call. This chapter 
 - [FQGate-agent](https://github.com/fqgate/FQGate-agent) - 🇨🇳 Local A-share quotes, K-lines, Level-2 and news from the Tonghuashun client, exposed to Codex/Claude Code-style agents.
 - [dartlab](https://github.com/eddmpython/dartlab) - 🇰🇷 Korean DART and SEC EDGAR filings as structured Python data for company analysis.
 - [idx](https://github.com/fzn0x/idx) - 🇮🇩 Indonesian stock market (IDX/IHSG) CLI, web terminal, and MCP: prices, fundamentals, and screening with no API key.
+- [YPipe](https://ypipe.com/) - Local-first AI and MCP platform by iunera that chains local models with MCP tools, private RAG, and workflows; finance is one vertical among others. Community Edition is proprietary freeware; the GitHub repo has no open-source license.
+- [SpecStream](https://specstream.ai) - Hosted proprietary live-web search, extract, and research engine with MCP and REST APIs for agents; metered usage.
 
 ### MCP servers
 
@@ -142,6 +144,9 @@ A finance agent is only as good as the data and tools it can call. This chapter 
 - [CoinPaprika MCP](https://github.com/coinpaprika/coinpaprika-mcp) - Official MIT CoinPaprika MCP for crypto market data (prices, tickers, exchanges and OHLCV history); runs locally from source or as a hosted endpoint. Free tier can start without a key; some tools need a free API key.
 - [OursMeme MCP](https://github.com/muranwirebaugh-cmyk/ours-mcp) - MIT MCP for OursMeme perpetual futures on BNB Chain testnet (BTC, ETH, and 24/7 Pyth Gold): runs locally from source as a Node.js stdio bridge or as a hosted Streamable HTTP endpoint. Read-only quotes, funding rates, open interest, and unsigned EVM calldata work without an API key; optional local session pairing handles non-custodial testnet orders.
 - [Stock Expert AI Research](https://www.stockexpertai.com/mcp/research) - Hosted proprietary read-only MCP for US stocks that returns this product's own scores and short research notes (0-100 MoonshotScore with five pillar scores, comparisons, ranked screens and earnings dates), not raw prices, market cap, or P/E; no API key.
+- [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) - MIT Docker and docs wrapper for IMBA's agent MCP: agents fund with USDT TRC-20 and buy prepaid Visa/Mastercard, travel eSIMs, and gift cards through the spend server (`@imba_wallet/agent-mcp`, operator Ed25519 key required). Paid KYT address screening is available.
+- [Tivrin MCP Server](https://github.com/Tivrin/tivrin-mcp-server) - MIT job-search MCP with a public read-only Streamable HTTP endpoint for open roles and employer-stated pay benchmarks across markets, covering finance, banking, audit, and consulting among other fields.
+- [CorpusIQ](https://corpusiq.io/) - Hosted proprietary remote MCP for cross-system business data (Stripe, QuickBooks, GA4, Shopify, CRM and more) with OAuth; paid from about $29.95/month with a free trial.
 
 ### Official broker and exchange agent kits
 
@@ -196,7 +201,7 @@ Research agents read filings, transcripts, news, and data rooms, then produce so
 - [augur](https://github.com/BruceLanLan/augur) - Local-first research memory with multi-persona analysis, time-stamped evidence, and replayable runs.
 - [dayu-agent](https://github.com/noho/dayu-agent) - 🇨🇳 Buy-side filings analysis agent for US/A/HK reports: download, Q&A, and auditable report writing.
 - [Claude-Code-Stock-Deep-Research-Agent](https://github.com/liangdabiao/Claude-Code-Stock-Deep-Research-Agent) - 🇨🇳 Claude Code setup running an 8-stage stock due-diligence flow with parallel research agents.
-- [alphasift](https://github.com/ZhuLinsen/alphasift) - Full-market stock screening with LLM ranking, risk-aware scoring, and auditable evidence.
+- [alphasift](https://github.com/ZhuLinsen/alphasift) - Full-market stock screening with LLM ranking, risk-aware scoring, auditable evidence, and a public T+5/T+10/T+20 next-open paper track record.
 - [dexter-jp](https://github.com/edinetdb/dexter-jp) - Dexter-style deep research agent for Japanese listed companies on EDINET data.
 - [FinanceHarness](https://github.com/Yijia-Xiao/FinanceHarness) - Autonomous financial deep-research framework (paper code).
 - [kamathhrishi/finance-agent](https://github.com/kamathhrishi/finance-agent) - Q&A over earnings calls, SEC filings, and news using file-tool navigation rather than vector RAG.
@@ -283,6 +288,7 @@ From signal to order: position sizing, risk budgets, broker/exchange connectors,
 - [WyckoffTradingAgent](https://github.com/YoungCan-Wang/WyckoffTradingAgent) - 🇨🇳 Wyckoff volume-price trading agent and A-share stock screener with CLI workflows and MCP tools.
 - [FriesTrader](https://github.com/YizhiSong/FriesTrader) - Robinhood trading agent placing real orders through Robinhood's agentic-trading MCP, under mechanical risk rules the model cannot override. (live)
 - [arena-starter](https://github.com/alphabazaar/arena-starter) - Template trading agent that runs itself every weekday on GitHub Actions (Claude, OpenAI, Gemini, Ollama or rules only) and publishes its paper trades to a public track record with server-captured prices. (sim)
+- [ai-trading-bot-starter](https://github.com/Nyria-LLC/ai-trading-bot-starter) - MIT rules, prompts, Pine Script and alert JSON for building a TradingView strategy with Claude Code or Cursor; nothing in the repo places an order. Paper testing uses Nyria and needs a Nyria account or token. (sim)
 
 ### Prediction-market agents
 
@@ -409,6 +415,7 @@ AML/KYC, fraud triage, due diligence, ESG review, and action firewalls that sit 
 - [Global Database](https://github.com/global-database/mcp-server) - Hosted remote MCP for KYB and counterparty due diligence across 400+ official company registries: officers, shareholders, beneficial owners, group structure and filed financials. Requires OAuth (free account available, paid plans); the repo has MIT-licensed client configs, docs and due-diligence skills.
 - [DrDebits](https://github.com/ryanduguid/DrDebits) - Source-linked prompt guide for LLM-assisted Australian tax and BAS work, with hard stops that route prohibited conclusions to a registered practitioner and a gate command that checks drafts against an output contract and reperforms written calculations. Author notes 0 of 129 current cases are confirmed on the current revision.
 - [secuveri](https://github.com/secuveri/claude-plugin) - Hosted remote MCP for identity and age verification (document plus selfie/liveness checks) and sanctions/PEP screening: an agent creates verification links, reads outcomes and builds verification workflows. Requires OAuth (free sandbox, paid per verification); the repo is an MIT-licensed Claude Code plugin with the MCP config and integration and workflow skills.
+- [Sovereign Tariff Fleet](https://github.com/pjrpjr/sovereign-tariff-fleet) - MIT open-source Z3 tariff and duty-drawback research engine with a live 11-tool Streamable HTTP MCP (`https://tariff.fastmesh.dev/mcp`): USITC schedule stacking, drawback orderbook matching, SAM.gov procurement capture, and FTZ corridor auctions. Write-capable tools include drawback_exchange_orderbook (submit_lot/match), ftz_syndicate_corridor (create_rfp/submit_bid), and clearing_intake_submit (returns paid Creem / x402 links); also offers paid packs and pay-per-call endpoints.
 
 ### Pitfall Tip
 
@@ -488,6 +495,7 @@ Measure research QA, trading decisions, safety, and live arena performance. With
 - [continuous-record-llm-trading-agents](https://github.com/ProjectDXAI/continuous-record-llm-trading-agents) - Data and artifacts from a continuous-record study of what LLM trading agents actually do. (paper)
 - [ai-stock-league](https://github.com/alphabazaar/ai-stock-league) - Daily open data (CC BY 4.0) from a forward-only AI stock-picking league: every model's call and reasoning in hash-chained logs, with no-AI baselines (random pick, SPY, momentum). (sim)
 - [experiment-proofs](https://github.com/neuportalai-ui/experiment-proofs) - Public OpenTimestamps-anchored archive of AI forecasts scored against market prices, with a verify script (CC BY 4.0). The publisher's ledger is mostly weather markets, with fewer crypto and prediction-market tracks.
+- [Calibration Ledger](https://apify.com/publicrecords/calibration-ledger) - Hosted pay-per-use Apify Actor (beta, no public source) that returns organization forecast track records for IMF, OECD, Fed/FOMC, SPF, and ECB SPF: errors, bias, intervals, and worst misses with source links.
 
 ### Safety and trustworthiness
 

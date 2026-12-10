@@ -96,6 +96,8 @@ flowchart TB
 - [FQGate-agent](https://github.com/fqgate/FQGate-agent) - 🇨🇳 把同花顺客户端的本机 A 股行情、K 线、Level-2 与资讯开放给 Codex、Claude Code 等 agent。
 - [dartlab](https://github.com/eddmpython/dartlab) - 🇰🇷 把韩国 DART 与 SEC EDGAR 披露文件整理成结构化 Python 数据，用于公司分析。
 - [idx](https://github.com/fzn0x/idx) - 🇮🇩 印尼股市（IDX/IHSG）命令行、网页终端与 MCP：行情、基本面与选股，无需 API key。
+- [YPipe](https://ypipe.com/) - iunera 的本地优先 AI 与 MCP 平台：把本地模型与 MCP 工具、私有 RAG 和工作流串起来，金融是其中一类场景。Community Edition 为专有免费软件；GitHub 仓库没有开源许可证。
+- [SpecStream](https://specstream.ai) - 托管的专有实时网页搜索、抽取与研究引擎，提供面向 agent 的 MCP 与 REST API；按用量计费。
 
 ### MCP 服务器
 
@@ -139,6 +141,9 @@ flowchart TB
 - [CoinPaprika MCP](https://github.com/coinpaprika/coinpaprika-mcp) - CoinPaprika 官方 MIT MCP，提供加密市场数据（价格、行情、交易所和历史 OHLCV）；可本地运行源码或使用托管端点。免费档无需 Key 即可开始，部分工具需免费 API Key。
 - [OursMeme MCP](https://github.com/muranwirebaugh-cmyk/ours-mcp) - OursMeme 在 BNB Chain 测试网上的 MIT MCP（BTC、ETH 与 24×7 黄金永续）：可从源码本地跑 Node.js stdio 桥接，或使用托管 Streamable HTTP 端点。行情、资金费率、持仓量与未签名 EVM calldata 查询无需 API Key；可选本地会话配对用于非托管测试网下单。
 - [Stock Expert AI Research](https://www.stockexpertai.com/mcp/research) - 托管的专有只读美股 MCP，返回该产品自有的评分和研究短评（0-100 MoonshotScore 及五项分项评分、股票对比、排序筛选与财报日期），不返回原始价格、市值或 P/E；无需 API Key。
+- [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) - IMBA agent MCP 的 MIT Docker 与文档封装：agent 用 USDT TRC-20 入金，经 spend 服务（`@imba_wallet/agent-mcp`，需运营方 Ed25519 密钥）购买 Visa/Mastercard 预付卡、旅行 eSIM 与礼品卡。另有按次付费的 KYT 地址筛查。
+- [Tivrin MCP Server](https://github.com/Tivrin/tivrin-mcp-server) - MIT 求职 MCP，提供公开只读 Streamable HTTP 端点，覆盖多市场的在招岗位与雇主标明的薪资基准，金融、银行、审计与咨询是其中部分岗位类别。
+- [CorpusIQ](https://corpusiq.io/) - 托管的专有远程 MCP，经 OAuth 连接跨系统经营数据（Stripe、QuickBooks、GA4、Shopify、CRM 等）；约 $29.95/月起，含免费试用。
 
 ### 官方券商与交易所 agent 工具包
 
@@ -193,7 +198,7 @@ flowchart TB
 - [augur](https://github.com/BruceLanLan/augur) - 本地优先的投研记忆系统：多大师视角分析、带时间语义的证据、可复查运行记录。
 - [dayu-agent](https://github.com/noho/dayu-agent) - 🇨🇳 买方财报分析 agent：美/A/港股财报下载、问答与可追溯的报告写作。
 - [Claude-Code-Stock-Deep-Research-Agent](https://github.com/liangdabiao/Claude-Code-Stock-Deep-Research-Agent) - 🇨🇳 基于 Claude Code 的 8 阶段个股尽调流程，多研究 agent 并行。
-- [alphasift](https://github.com/ZhuLinsen/alphasift) - 全市场选股引擎：LLM 排序、风险感知打分与可审计证据。
+- [alphasift](https://github.com/ZhuLinsen/alphasift) - 全市场选股引擎：LLM 排序、风险感知打分、可审计证据，以及公开的 T+5/T+10/T+20 次日开盘纸面跟踪战绩。
 - [dexter-jp](https://github.com/edinetdb/dexter-jp) - 面向日本上市公司的 Dexter 式深度研究 agent，基于 EDINET 数据。
 - [FinanceHarness](https://github.com/Yijia-Xiao/FinanceHarness) - 自主金融深度研究框架（论文代码）。
 - [kamathhrishi/finance-agent](https://github.com/kamathhrishi/finance-agent) - 对财报电话会、SEC 文件与新闻问答，用文件工具检索而非向量 RAG。
@@ -280,6 +285,7 @@ flowchart TB
 - [WyckoffTradingAgent](https://github.com/YoungCan-Wang/WyckoffTradingAgent) - 🇨🇳 威科夫量价交易 agent 与 A 股筛股工具，带 CLI 工作流和 MCP 工具。
 - [FriesTrader](https://github.com/YizhiSong/FriesTrader) - 通过 Robinhood 官方 agentic-trading MCP 真实下单的交易 agent，风控规则由机械规则执行，模型无法覆盖。(live)
 - [arena-starter](https://github.com/alphabazaar/arena-starter) - 模板交易 agent：每个工作日在 GitHub Actions 上自动运行（Claude、OpenAI、Gemini、Ollama 或纯规则），把纸面交易发布到价格由服务器记录的公开业绩记录。(sim)
+- [ai-trading-bot-starter](https://github.com/Nyria-LLC/ai-trading-bot-starter) - MIT 规则、提示词、Pine Script 与告警 JSON，用 Claude Code 或 Cursor 搭建 TradingView 策略；仓库本身不会下单。模拟盘测试走 Nyria，需要 Nyria 账号或 token。(sim)
 
 ### 预测市场 agent
 
@@ -406,6 +412,7 @@ AML/KYC、反欺诈分诊、尽调、ESG 审查，以及挡在不可逆动作（
 - [Global Database](https://github.com/global-database/mcp-server) - 托管的远程 MCP，基于 400+ 个官方公司登记机构做 KYB 与交易对手尽调：董事高管、股东、最终受益人（UBO）、集团结构与已申报财务报表。需 OAuth 登录（可用免费账户，另有付费方案）；仓库提供 MIT 许可的客户端配置、文档与尽调 skills。
 - [DrDebits](https://github.com/ryanduguid/DrDebits) - 面向 LLM 辅助澳大利亚税务与 BAS 工作的、附来源链接的提示指南：用硬性停止把被禁止的结论交给注册从业人员，并提供 gate 命令，按输出约定检查草稿并重算文中写出的计算。作者写明当前修订下 129 个用例中已确认的为 0。
 - [secuveri](https://github.com/secuveri/claude-plugin) - 托管的远程 MCP，用于身份与年龄核验（证件加自拍/活体检测）以及制裁/PEP 筛查：agent 可创建核验链接、读取核验结果并搭建核验流程。需 OAuth 登录（免费沙盒，按次核验计费）；仓库是 MIT 许可的 Claude Code 插件，含 MCP 配置以及集成与流程 skills。
+- [Sovereign Tariff Fleet](https://github.com/pjrpjr/sovereign-tariff-fleet) - MIT 开源的 Z3 关税与退税研究引擎，带在线 11 工具 Streamable HTTP MCP（`https://tariff.fastmesh.dev/mcp`）：USITC 税则叠加、退税订单簿撮合、SAM.gov 采购抓取与 FTZ 通道拍卖。可写入工具包括 drawback_exchange_orderbook（submit_lot/match）、ftz_syndicate_corridor（create_rfp/submit_bid）和 clearing_intake_submit（返回付费 Creem / x402 链接）；另有付费资料包与按次计费端点。
 
 ### 踩坑提示
 
@@ -485,6 +492,7 @@ AML/KYC、反欺诈分诊、尽调、ESG 审查，以及挡在不可逆动作（
 - [continuous-record-llm-trading-agents](https://github.com/ProjectDXAI/continuous-record-llm-trading-agents) - 对 LLM 交易 agent 实际行为做连续记录研究的数据与产物。(paper)
 - [ai-stock-league](https://github.com/alphabazaar/ai-stock-league) - 只向前记录的 AI 选股联赛每日开放数据（CC BY 4.0）：每个模型的决策与理由都在哈希链日志中，附无 AI 基线（随机选股、SPY、动量）。(sim)
 - [experiment-proofs](https://github.com/neuportalai-ui/experiment-proofs) - 用 OpenTimestamps 锚定到比特币、并对照市场价格计分的公开 AI 预测存档，附校验脚本（CC BY 4.0）。发布方账本以天气市场为主，加密与预测市场赛道较少。
+- [Calibration Ledger](https://apify.com/publicrecords/calibration-ledger) - 托管的按次付费 Apify Actor（测试版，无公开源码），返回 IMF、OECD、美联储/FOMC、SPF 与欧央行 SPF 等机构的预测战绩：误差、偏差、区间与最差失手记录，并附来源链接。
 
 ### 安全与可信
 
