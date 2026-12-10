@@ -144,6 +144,7 @@ flowchart TB
 - [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) - IMBA agent MCP 的 MIT Docker 与文档封装：agent 用 USDT TRC-20 入金，经 spend 服务（`@imba_wallet/agent-mcp`，需运营方 Ed25519 密钥）购买 Visa/Mastercard 预付卡、旅行 eSIM 与礼品卡。另有按次付费的 KYT 地址筛查。
 - [Tivrin MCP Server](https://github.com/Tivrin/tivrin-mcp-server) - MIT 求职 MCP，提供公开只读 Streamable HTTP 端点，覆盖多市场的在招岗位与雇主标明的薪资基准，金融、银行、审计与咨询是其中部分岗位类别。
 - [CorpusIQ](https://corpusiq.io/) - 托管的专有远程 MCP，经 OAuth 连接跨系统经营数据（Stripe、QuickBooks、GA4、Shopify、CRM 等）；约 $29.95/月起，含免费试用。
+- [Macroeconomic Research MCP](https://github.com/siopenany/just-mcps/tree/main/packages/macro-economic-research-mcp) - 开源本地 MCP 服务器，为 agent 提供宏观经济指标数据用于研究，powered by OpenAny, The B2A Gateway (https://openany.si)；数据调用需要 OpenAny API key。
 
 ### 官方券商与交易所 agent 工具包
 
