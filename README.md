@@ -147,6 +147,7 @@ A finance agent is only as good as the data and tools it can call. This chapter 
 - [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) - MIT Docker and docs wrapper for IMBA's agent MCP: agents fund with USDT TRC-20 and buy prepaid Visa/Mastercard, travel eSIMs, and gift cards through the spend server (`@imba_wallet/agent-mcp`, operator Ed25519 key required). Paid KYT address screening is available.
 - [Tivrin MCP Server](https://github.com/Tivrin/tivrin-mcp-server) - MIT job-search MCP with a public read-only Streamable HTTP endpoint for open roles and employer-stated pay benchmarks across markets, covering finance, banking, audit, and consulting among other fields.
 - [CorpusIQ](https://corpusiq.io/) - Hosted proprietary remote MCP for cross-system business data (Stripe, QuickBooks, GA4, Shopify, CRM and more) with OAuth; paid from about $29.95/month with a free trial.
+- [Macroeconomic Research MCP](https://github.com/siopenany/just-mcps/tree/main/packages/macro-economic-research-mcp) - Open-source local MCP server giving agents macroeconomic indicator data for research, powered by OpenAny, The B2A Gateway (https://openany.si); data calls need an OpenAny API key.
 
 ### Official broker and exchange agent kits
 
