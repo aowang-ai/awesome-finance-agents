@@ -501,6 +501,7 @@ Measure research QA, trading decisions, safety, and live arena performance. With
 
 - [awesome-financial-llm-trustworthiness-benchmarks](https://github.com/FDU-INS/awesome-financial-llm-trustworthiness-benchmarks) - Curated benchmarks for financial LLM trustworthiness.
 - [TradeTrap](https://github.com/Yanlewen/TradeTrap) - Tests whether LLM trading agents stay reliable and faithful under perturbation. (paper)
+- [MortgageEval](https://github.com/XBitcoinBytes/mortgageeval-open-questions) - Benchmark of borrower-facing mortgage advice and safety for mortgage chatbots, LLMs and agents, with 1,000 questions (78 open sample questions published under CC BY 4.0, 922 held out); an answer passes only if both graders, Grok 4.7 and gpt-6.1-sol, pass it ([leaderboard](https://mortgageeval.com/leaderboard), [DOI](https://doi.org/10.5281/zenodo.25074350)).
 
 ### Pitfall Tip
 

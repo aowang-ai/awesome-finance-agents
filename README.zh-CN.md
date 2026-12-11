@@ -498,6 +498,7 @@ AML/KYC、反欺诈分诊、尽调、ESG 审查，以及挡在不可逆动作（
 
 - [awesome-financial-llm-trustworthiness-benchmarks](https://github.com/FDU-INS/awesome-financial-llm-trustworthiness-benchmarks) - 金融 LLM 可信度相关基准的精选清单。
 - [TradeTrap](https://github.com/Yanlewen/TradeTrap) - 检验 LLM 交易 agent 在扰动下是否可靠、忠实。(paper)
+- [MortgageEval](https://github.com/XBitcoinBytes/mortgageeval-open-questions) - 面向借款人的抵押贷款建议与安全评测基准，适用于抵押贷款聊天机器人、LLM 与 agent，共 1,000 道题（公开 78 道开放样本题，CC BY 4.0；其余 922 道保留不公开）；只有 Grok 4.7 与 gpt-6.1-sol 两个评分者都判定通过，答案才算通过（[排行榜](https://mortgageeval.com/leaderboard)，[DOI](https://doi.org/10.5281/zenodo.25074350)）。
 
 ### 踩坑提示
 
