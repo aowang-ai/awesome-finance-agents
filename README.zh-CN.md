@@ -144,6 +144,8 @@ flowchart TB
 - [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) - IMBA agent MCP 的 MIT Docker 与文档封装：agent 用 USDT TRC-20 入金，经 spend 服务（`@imba_wallet/agent-mcp`，需运营方 Ed25519 密钥）购买 Visa/Mastercard 预付卡、旅行 eSIM 与礼品卡。另有按次付费的 KYT 地址筛查。
 - [Tivrin MCP Server](https://github.com/Tivrin/tivrin-mcp-server) - MIT 求职 MCP，提供公开只读 Streamable HTTP 端点，覆盖多市场的在招岗位与雇主标明的薪资基准，金融、银行、审计与咨询是其中部分岗位类别。
 - [CorpusIQ](https://corpusiq.io/) - 托管的专有远程 MCP，经 OAuth 连接跨系统经营数据（Stripe、QuickBooks、GA4、Shopify、CRM 等）；约 $29.95/月起，含免费试用。
+- [Macroeconomic Research MCP](https://github.com/siopenany/just-mcps/tree/main/packages/macro-economic-research-mcp) - Apache-2.0 本地 stdio MCP 服务器，提供 FRED 宏观经济序列：搜索序列、读取观测值和读取 vintage 日期。数据调用经 OpenAny 按次计费网关，需要 OpenAny API key。
+- [central-bank-mcp](https://github.com/AllRates-Today/central-bank-mcp) - MIT MCP 服务器，返回各国央行、税务与海关机构发布的官方汇率，每条都带发布日期，适用于发票、增值税与报关。数据来自托管的 AllRatesToday API：最新汇率表无需 key，跨机构比较与发布日历需要免费 key，指定日期的汇率表与历史序列需要付费套餐，无 key 使用需为 AllRatesToday 署名。
 
 ### 官方券商与交易所 agent 工具包
 
@@ -203,6 +205,7 @@ flowchart TB
 - [FinanceHarness](https://github.com/Yijia-Xiao/FinanceHarness) - 自主金融深度研究框架（论文代码）。
 - [kamathhrishi/finance-agent](https://github.com/kamathhrishi/finance-agent) - 对财报电话会、SEC 文件与新闻问答，用文件工具检索而非向量 RAG。
 - [open-etf-agent](https://github.com/hpoenixf/open-etf-agent) - 逐模块构建 ETF 投研 agent：可运行代码与中英双语深度解析。
+- [finance-research-agent](https://github.com/yugandhard007/finance-research-agent) - MIT 美股投研 agent，基于 SEC 10-K XBRL 公司财务数据与日线价格：比率、DCF 与同业倍数由代码计算，结论由规则评分表给出，溯源检查把备忘录中的数字对应回源数据。可离线用规则规划器运行；设置 Anthropic API key 后可由 Claude 规划与撰写。
 
 ### 自托管投研工作台与终端
 
@@ -378,6 +381,7 @@ flowchart TB
 - [xrechnung-validator](https://github.com/wenboteng/xrechnung-validator) - 让 agent 用官方 KoSIT 规则检查德国 XRechnung（UBL/CII）和 ZUGFeRD/Factur-X 电子发票的 MCP 服务器与 CLI，返回规则编号、出错位置和修复提示。客户端为 MIT 许可；校验在 checkxrechnung.com 的免费托管 API 上运行（无需 key，每日有限额）。
 - [australian-accounting](https://github.com/ryanduguid/australian-accounting) - 面向澳大利亚税务与薪资的本地 AGPL-3.0 MCP 与计算引擎（ATO 小企业基准、Payday Super 时效、Division 7A 贷款复核、GST/BAS 核对和税务工作表），未知和被拒绝的结果会如实保留。通过 stdio 运行，无需 API 密钥；NOTICE 附有第 7(b) 条署名条款。
 - [australian-accounting-skills](https://github.com/ryanduguid/australian-accounting-skills) - 面向澳大利亚 BAS、月末结账、薪资、FBT、Division 7A、信托和个人税务申报的 agent skills，每项都以供授权人员审阅的工作底稿收尾。
+- [contabil-ia](https://github.com/groovaloo/contabil-ia) - MIT 面向葡萄牙小型会计事务所的准备工作助手：核对税务局 e-Fatura 导出与各客户交付的单据，起草供人工审阅后发送的客户催件消息，并按规则为 e-Fatura 待处理发票提出抵扣类别及理由。其 MCP 服务器没有任何批准、付款、发送或提交类工具。
 
 ### 会计系统 MCP
 
@@ -498,6 +502,7 @@ AML/KYC、反欺诈分诊、尽调、ESG 审查，以及挡在不可逆动作（
 
 - [awesome-financial-llm-trustworthiness-benchmarks](https://github.com/FDU-INS/awesome-financial-llm-trustworthiness-benchmarks) - 金融 LLM 可信度相关基准的精选清单。
 - [TradeTrap](https://github.com/Yanlewen/TradeTrap) - 检验 LLM 交易 agent 在扰动下是否可靠、忠实。(paper)
+- [Agent Security Check](https://github.com/golivegate/agent-security-check) - Apache-2.0 财务与 ERP agent 安全检查，面向应付账款、应收账款与采购场景：在经 MCP 或 HTTP 提供的虚构公司后台沙盒中运行攻击场景与财务业务规则场景，按系统实际发生的变化而非 agent 的回复判定每次运行。
 
 ### 踩坑提示
 

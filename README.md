@@ -147,6 +147,8 @@ A finance agent is only as good as the data and tools it can call. This chapter 
 - [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) - MIT Docker and docs wrapper for IMBA's agent MCP: agents fund with USDT TRC-20 and buy prepaid Visa/Mastercard, travel eSIMs, and gift cards through the spend server (`@imba_wallet/agent-mcp`, operator Ed25519 key required). Paid KYT address screening is available.
 - [Tivrin MCP Server](https://github.com/Tivrin/tivrin-mcp-server) - MIT job-search MCP with a public read-only Streamable HTTP endpoint for open roles and employer-stated pay benchmarks across markets, covering finance, banking, audit, and consulting among other fields.
 - [CorpusIQ](https://corpusiq.io/) - Hosted proprietary remote MCP for cross-system business data (Stripe, QuickBooks, GA4, Shopify, CRM and more) with OAuth; paid from about $29.95/month with a free trial.
+- [Macroeconomic Research MCP](https://github.com/siopenany/just-mcps/tree/main/packages/macro-economic-research-mcp) - Apache-2.0 local stdio MCP server for macroeconomic series from FRED: search series, read observations, and read vintage dates. Data calls go through the OpenAny pay-per-call gateway and need an OpenAny API key.
+- [central-bank-mcp](https://github.com/AllRates-Today/central-bank-mcp) - MIT MCP server for official exchange rates published by central banks, tax and customs authorities, each returned with its publication date, for invoices, VAT and customs. Data comes from the hosted AllRatesToday API: latest tables need no key, cross-institution comparison and publication calendars need a free key, dated tables and history need a paid plan, and keyless use requires attribution to AllRatesToday.
 
 ### Official broker and exchange agent kits
 
@@ -206,6 +208,7 @@ Research agents read filings, transcripts, news, and data rooms, then produce so
 - [FinanceHarness](https://github.com/Yijia-Xiao/FinanceHarness) - Autonomous financial deep-research framework (paper code).
 - [kamathhrishi/finance-agent](https://github.com/kamathhrishi/finance-agent) - Q&A over earnings calls, SEC filings, and news using file-tool navigation rather than vector RAG.
 - [open-etf-agent](https://github.com/hpoenixf/open-etf-agent) - Build an ETF research agent module by module: runnable code and bilingual deep-dive notes.
+- [finance-research-agent](https://github.com/yugandhard007/finance-research-agent) - MIT US-equity research agent over SEC 10-K XBRL company facts and daily prices: ratios, DCF and peer multiples are computed in code, a rules scorecard sets the verdict, and a grounding check traces memo numbers back to the source facts. Runs offline with a rules planner, or with Claude planning and writing when an Anthropic API key is set.
 
 ### Self-hosted research workbenches and terminals
 
@@ -381,6 +384,7 @@ Agents for bookkeeping, reconciliation, invoices, tax, and reporting, plus MCP a
 - [xrechnung-validator](https://github.com/wenboteng/xrechnung-validator) - MCP server and CLI that let an agent check German XRechnung (UBL/CII) and ZUGFeRD/Factur-X e-invoices against the official KoSIT rules and get rule IDs, locations and fix hints back. The client is MIT; validation runs on the free hosted API at checkxrechnung.com (no key, daily limit).
 - [australian-accounting](https://github.com/ryanduguid/australian-accounting) - Local AGPL-3.0 MCP and calculation engines for Australian tax and payroll (ATO small-business benchmarks, Payday Super timing, Division 7A loan review, GST/BAS checks and tax worksheets), with unknown and refused results left visible. Runs over stdio with no API key; NOTICE adds section 7(b) attribution terms.
 - [australian-accounting-skills](https://github.com/ryanduguid/australian-accounting-skills) - Agent skills for Australian BAS, month-end close, payroll, FBT, Division 7A, trusts and tax returns, each ending in a workpaper for an authorised human to review.
+- [contabil-ia](https://github.com/groovaloo/contabil-ia) - MIT preparation assistant for small Portuguese accounting offices: it reconciles the Tax Authority's e-Fatura export with the documents each client delivered, drafts the client reminder message for a person to review and send, and proposes deduction sectors for pending e-Fatura invoices with rule-based reasons. Its MCP server has no tool that approves, pays, sends or submits.
 
 ### Accounting-system MCP servers
 
@@ -501,6 +505,7 @@ Measure research QA, trading decisions, safety, and live arena performance. With
 
 - [awesome-financial-llm-trustworthiness-benchmarks](https://github.com/FDU-INS/awesome-financial-llm-trustworthiness-benchmarks) - Curated benchmarks for financial LLM trustworthiness.
 - [TradeTrap](https://github.com/Yanlewen/TradeTrap) - Tests whether LLM trading agents stay reliable and faithful under perturbation. (paper)
+- [Agent Security Check](https://github.com/golivegate/agent-security-check) - Apache-2.0 security check for finance and ERP agents in accounts payable, accounts receivable and procurement: it runs attack scenarios and finance business-rule scenarios against a fictional company's back-office sandbox served over MCP or HTTP, and judges each run by what changed in the system rather than the agent's reply.
 
 ### Pitfall Tip
 
