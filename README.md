@@ -226,6 +226,7 @@ Research agents read filings, transcripts, news, and data rooms, then produce so
 - [hunter-community](https://github.com/agentpit-io/hunter-community) - 🇨🇳 Self-hosted multi-agent research terminal for A/HK/US equities: screener, stock deep dives, watchlists, and holdings, with your own model key.
 - [folio](https://github.com/helsome/folio) - Local-first AI investment research workbench with evidence-backed theses, portfolio risk, and a Pi agent copilot.
 - [OpenAlpha](https://github.com/alex2loop/openalpha) - Self-hosted AI investment research assistant for US and Vietnam stocks, ETFs, gold, and crypto: a bull/bear council debates each suggestion, every figure cites its source, a forward track record grades past calls, and nothing trades without approval.
+- [Gloom](https://github.com/gloom-sh/gloomberb) - MIT-licensed research terminal (terminal, desktop or browser) with Bloomberg-style function codes, an AI assistant, and an MCP surface that lets Claude Code, Codex or Cursor query its quotes, filings, transcripts and options data; market data comes from a hosted service with a free tier, and the MCP tools need a paid plan.
 
 ### Pitfall Tip
 
