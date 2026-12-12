@@ -149,6 +149,7 @@ A finance agent is only as good as the data and tools it can call. This chapter 
 - [CorpusIQ](https://corpusiq.io/) - Hosted proprietary remote MCP for cross-system business data (Stripe, QuickBooks, GA4, Shopify, CRM and more) with OAuth; paid from about $29.95/month with a free trial.
 - [Macroeconomic Research MCP](https://github.com/siopenany/just-mcps/tree/main/packages/macro-economic-research-mcp) - Apache-2.0 local stdio MCP server for macroeconomic series from FRED: search series, read observations, and read vintage dates. Data calls go through the OpenAny pay-per-call gateway and need an OpenAny API key.
 - [central-bank-mcp](https://github.com/AllRates-Today/central-bank-mcp) - MIT MCP server for official exchange rates published by central banks, tax and customs authorities, each returned with its publication date, for invoices, VAT and customs. Data comes from the hosted AllRatesToday API: latest tables need no key, cross-institution comparison and publication calendars need a free key, dated tables and history need a paid plan, and keyless use requires attribution to AllRatesToday.
+- [DexTrading MCP](https://dextrading.com/mcp) - Hosted read-only MCP server with 5 tools for on-chain trader research: rankings by realised profit, wallet report cards, comparisons, copy squads and smart-money buys.
 
 ### Official broker and exchange agent kits
 
