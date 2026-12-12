@@ -223,6 +223,7 @@ flowchart TB
 - [hunter-community](https://github.com/agentpit-io/hunter-community) - 🇨🇳 自托管多 agent 投研终端，覆盖 A/港/美股：选股器、个股深度分析、自选与持仓管理，使用自己的模型 key。
 - [folio](https://github.com/helsome/folio) - 本地优先的 AI 投研工作台：证据化投资论点、组合风险分析与 Pi agent 副驾驶。
 - [OpenAlpha](https://github.com/alex2loop/openalpha) - 自托管 AI 投研助手，覆盖美股、越南股票、ETF、黄金与加密货币：多空委员会在每条建议前辩论，每个数字标注来源，前瞻战绩记录评估历史判断，未经批准绝不下单。
+- [Gloom](https://github.com/gloom-sh/gloomberb) - MIT 许可的投研终端（命令行、桌面或浏览器），提供类 Bloomberg 功能代码、AI 助手，以及可供 Claude Code、Codex、Cursor 查询行情、公告、电话会纪要与期权数据的 MCP 接口；行情数据来自托管服务，提供免费档，MCP 工具需付费方案。
 
 ### 踩坑提示
 
