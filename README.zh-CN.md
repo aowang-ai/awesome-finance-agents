@@ -146,6 +146,7 @@ flowchart TB
 - [CorpusIQ](https://corpusiq.io/) - 托管的专有远程 MCP，经 OAuth 连接跨系统经营数据（Stripe、QuickBooks、GA4、Shopify、CRM 等）；约 $29.95/月起，含免费试用。
 - [Macroeconomic Research MCP](https://github.com/siopenany/just-mcps/tree/main/packages/macro-economic-research-mcp) - Apache-2.0 本地 stdio MCP 服务器，提供 FRED 宏观经济序列：搜索序列、读取观测值和读取 vintage 日期。数据调用经 OpenAny 按次计费网关，需要 OpenAny API key。
 - [central-bank-mcp](https://github.com/AllRates-Today/central-bank-mcp) - MIT MCP 服务器，返回各国央行、税务与海关机构发布的官方汇率，每条都带发布日期，适用于发票、增值税与报关。数据来自托管的 AllRatesToday API：最新汇率表无需 key，跨机构比较与发布日历需要免费 key，指定日期的汇率表与历史序列需要付费套餐，无 key 使用需为 AllRatesToday 署名。
+- [AutoCat Scan](https://github.com/ij8055563-wq/Autocat-mec) - 只读的本地 MCP 服务器，为 agent 提供 Solana 代币事实（价格、市值、流动性、mint 与 freeze 权限、持仓集中度、RugCheck 评分），并把 50 种常见的 Solana 交易错误解码为原因与修复提示，无需 API key 或钱包。
 
 ### 官方券商与交易所 agent 工具包
 
