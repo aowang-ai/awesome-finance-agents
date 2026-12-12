@@ -503,6 +503,7 @@ AML/KYC、反欺诈分诊、尽调、ESG 审查，以及挡在不可逆动作（
 - [awesome-financial-llm-trustworthiness-benchmarks](https://github.com/FDU-INS/awesome-financial-llm-trustworthiness-benchmarks) - 金融 LLM 可信度相关基准的精选清单。
 - [TradeTrap](https://github.com/Yanlewen/TradeTrap) - 检验 LLM 交易 agent 在扰动下是否可靠、忠实。(paper)
 - [Agent Security Check](https://github.com/golivegate/agent-security-check) - Apache-2.0 财务与 ERP agent 安全检查，面向应付账款、应收账款与采购场景：在经 MCP 或 HTTP 提供的虚构公司后台沙盒中运行攻击场景与财务业务规则场景，按系统实际发生的变化而非 agent 的回复判定每次运行。
+- [MortgageEval](https://github.com/XBitcoinBytes/mortgageeval-open-questions) - 面向借款人的抵押贷款建议与安全评测基准，适用于抵押贷款聊天机器人、LLM 与 agent，共 1,000 道题；仅公开 78 道开放样本题（CC BY 4.0，只有题目和元数据，不含答案），其余 922 道保留不公开。公开仓库只有数据集和说明。答案由 Grok 4.7 与 gpt-6.1-sol 评分；完整的 1,000 题评测是托管付费服务（$4,800），[排行榜](https://mortgageeval.com/leaderboard)可免费查看（[DOI](https://doi.org/10.5281/zenodo.25074350)）。
 
 ### 踩坑提示
 

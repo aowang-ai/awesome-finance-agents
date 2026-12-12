@@ -506,6 +506,7 @@ Measure research QA, trading decisions, safety, and live arena performance. With
 - [awesome-financial-llm-trustworthiness-benchmarks](https://github.com/FDU-INS/awesome-financial-llm-trustworthiness-benchmarks) - Curated benchmarks for financial LLM trustworthiness.
 - [TradeTrap](https://github.com/Yanlewen/TradeTrap) - Tests whether LLM trading agents stay reliable and faithful under perturbation. (paper)
 - [Agent Security Check](https://github.com/golivegate/agent-security-check) - Apache-2.0 security check for finance and ERP agents in accounts payable, accounts receivable and procurement: it runs attack scenarios and finance business-rule scenarios against a fictional company's back-office sandbox served over MCP or HTTP, and judges each run by what changed in the system rather than the agent's reply.
+- [MortgageEval](https://github.com/XBitcoinBytes/mortgageeval-open-questions) - Benchmark of borrower-facing mortgage advice and safety for mortgage chatbots, LLMs and agents, with 1,000 questions; only 78 open sample questions are public (CC BY 4.0, question text and metadata, no answer keys), and the other 922 are held out. The public repo holds the dataset and docs only. Answers are graded by Grok 4.7 and gpt-6.1-sol; the full 1,000-question evaluation is a paid hosted service ($4,800), and the [leaderboard](https://mortgageeval.com/leaderboard) is free ([DOI](https://doi.org/10.5281/zenodo.25074350)).
 
 ### Pitfall Tip
 
