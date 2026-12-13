@@ -149,6 +149,7 @@ flowchart TB
 - [FXpeek](https://fxpeek.com/en/api) - 托管的 ECB/Frankfurter 参考汇率服务，提供 JSON、CSV 和远程 MCP 服务器，CSV 下载中注明来源；匿名每天可请求 100 次，更长历史或更高用量需要 API key，付费套餐每月 5 美元起。
 - [AutoCat Scan](https://github.com/ij8055563-wq/Autocat-mec) - 只读的本地 MCP 服务器，为 agent 提供 Solana 代币事实（价格、市值、流动性、mint 与 freeze 权限、持仓集中度、RugCheck 评分），并把 50 种常见的 Solana 交易错误解码为原因与修复提示，无需 API key 或钱包。
 - [DexTrading MCP](https://dextrading.com/mcp) - 托管的专有只读远程 MCP 服务器，提供 5 个链上跟单研究工具（按已实现利润的交易者排名、钱包成绩单、钱包对比、跟单组合和聪明钱买入）；免费，无需 API key。
+- [Holosol SuperRPC & FTL MCP](https://github.com/staccDOTsol/holosol-adapters) - MIT 开源智能体适配器与托管 Streamable HTTP 远程 MCP 服务（`https://holosol.xyz/mcp`，8 个工具，覆盖 Solana 与 13 条 EVM 链 JSON-RPC；`https://ftl.holosol.xyz/mcp`，78 个 Solana DeFi 流动性池分析、代币安全检查与原子组合端点；已收录于 Official MCP Registry `xyz.holosol/superrpc` 与 `xyz.holosol/ftl-composer`）。发现、报价与清单查询无需 Key，链上执行通过 x402 USDC 按次微支付结算，无需注册账号或 API Key。
 
 ### 官方券商与交易所 agent 工具包
 

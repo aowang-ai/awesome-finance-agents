@@ -152,6 +152,7 @@ A finance agent is only as good as the data and tools it can call. This chapter 
 - [FXpeek](https://fxpeek.com/en/api) - Hosted ECB/Frankfurter reference exchange rates as JSON, CSV and a remote MCP server, with the source named in CSV downloads; anonymous use allows 100 requests per day, longer history or higher volume needs an API key, and paid plans start at $5/month.
 - [AutoCat Scan](https://github.com/ij8055563-wq/Autocat-mec) - Read-only local MCP server that gives an agent Solana token facts (price, market cap, liquidity, mint and freeze authority, holder concentration, RugCheck score) and turns 50 common Solana transaction errors into a decoded cause and a fix hint, with no API key or wallet.
 - [DexTrading MCP](https://dextrading.com/mcp) - Hosted proprietary read-only remote MCP server with 5 tools for on-chain copy-trading research (trader rankings by realised profit, wallet report cards, comparisons, copy squads and smart-money buys); free, no API key.
+- [Holosol SuperRPC & FTL MCP](https://github.com/staccDOTsol/holosol-adapters) - MIT open-source agent adapters and hosted Streamable HTTP MCP servers (`https://holosol.xyz/mcp`, 8 tools; `https://ftl.holosol.xyz/mcp`, 78 Solana DeFi LP, pool-analytics, token-safety, and atomic composer endpoints; Official MCP Registry `xyz.holosol/superrpc` and `xyz.holosol/ftl-composer`). Discovery, quotes, and manifests work without a key; execution settles per call via x402 USDC with no accounts or API keys.
 
 ### Official broker and exchange agent kits
 
