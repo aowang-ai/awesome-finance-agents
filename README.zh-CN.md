@@ -146,7 +146,9 @@ flowchart TB
 - [CorpusIQ](https://corpusiq.io/) - 托管的专有远程 MCP，经 OAuth 连接跨系统经营数据（Stripe、QuickBooks、GA4、Shopify、CRM 等）；约 $29.95/月起，含免费试用。
 - [Macroeconomic Research MCP](https://github.com/siopenany/just-mcps/tree/main/packages/macro-economic-research-mcp) - Apache-2.0 本地 stdio MCP 服务器，提供 FRED 宏观经济序列：搜索序列、读取观测值和读取 vintage 日期。数据调用经 OpenAny 按次计费网关，需要 OpenAny API key。
 - [central-bank-mcp](https://github.com/AllRates-Today/central-bank-mcp) - MIT MCP 服务器，返回各国央行、税务与海关机构发布的官方汇率，每条都带发布日期，适用于发票、增值税与报关。数据来自托管的 AllRatesToday API：最新汇率表无需 key，跨机构比较与发布日历需要免费 key，指定日期的汇率表与历史序列需要付费套餐，无 key 使用需为 AllRatesToday 署名。
+- [FXpeek](https://fxpeek.com/en/api) - 托管的 ECB/Frankfurter 参考汇率服务，提供 JSON、CSV 和远程 MCP 服务器，CSV 下载中注明来源；匿名每天可请求 100 次，更长历史或更高用量需要 API key，付费套餐每月 5 美元起。
 - [AutoCat Scan](https://github.com/ij8055563-wq/Autocat-mec) - 只读的本地 MCP 服务器，为 agent 提供 Solana 代币事实（价格、市值、流动性、mint 与 freeze 权限、持仓集中度、RugCheck 评分），并把 50 种常见的 Solana 交易错误解码为原因与修复提示，无需 API key 或钱包。
+- [DexTrading MCP](https://dextrading.com/mcp) - 托管的专有只读远程 MCP 服务器，提供 5 个链上跟单研究工具（按已实现利润的交易者排名、钱包成绩单、钱包对比、跟单组合和聪明钱买入）；免费，无需 API key。
 
 ### 官方券商与交易所 agent 工具包
 
