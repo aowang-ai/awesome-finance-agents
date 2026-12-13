@@ -533,6 +533,7 @@ Finance-specific reliability layer: point-in-time data, look-ahead bias control,
 - [Lean](https://github.com/QuantConnect/Lean) - QuantConnect's open-source event-driven engine for backtests and live trading.
 - [llm-agent-trader](https://github.com/jason8745/llm-agent-trader) - Backtesting system where an LLM makes the trade decisions, with FastAPI and Next.js UI.
 - [vectorbt-backtesting-skills](https://github.com/marketcalls/vectorbt-backtesting-skills) - Agent skills for writing and running VectorBT backtests (India, US, crypto).
+- [thuztra-checks](https://github.com/thuztra/thuztra-checks) - Overfitting checks (Probabilistic and Deflated Sharpe Ratio, PBO, White's Reality Check) that coding agents call over MCP, each reported on its own.
 
 ### Pitfall Tip
 

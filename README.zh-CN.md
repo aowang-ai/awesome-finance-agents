@@ -530,6 +530,7 @@ AML/KYC、反欺诈分诊、尽调、ESG 审查，以及挡在不可逆动作（
 - [Lean](https://github.com/QuantConnect/Lean) - QuantConnect 开源事件驱动引擎，用于回测与实盘。
 - [llm-agent-trader](https://github.com/jason8745/llm-agent-trader) - 由 LLM 做交易决策的回测系统，FastAPI + Next.js 界面。
 - [vectorbt-backtesting-skills](https://github.com/marketcalls/vectorbt-backtesting-skills) - 编写和运行 VectorBT 回测的 agent skills（印度、美股、加密）。
+- [thuztra-checks](https://github.com/thuztra/thuztra-checks) - 回测过拟合检验（概率夏普比率、去偏夏普比率、PBO、White 现实检验），智能体可通过 MCP 调用，每项检验单独报告。
 
 ### 踩坑提示
 
