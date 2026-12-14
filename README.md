@@ -153,6 +153,7 @@ A finance agent is only as good as the data and tools it can call. This chapter 
 - [AutoCat Scan](https://github.com/ij8055563-wq/Autocat-mec) - Read-only local MCP server that gives an agent Solana token facts (price, market cap, liquidity, mint and freeze authority, holder concentration, RugCheck score) and turns 50 common Solana transaction errors into a decoded cause and a fix hint, with no API key or wallet.
 - [DexTrading MCP](https://dextrading.com/mcp) - Hosted proprietary read-only remote MCP server with 5 tools for on-chain copy-trading research (trader rankings by realised profit, wallet report cards, comparisons, copy squads and smart-money buys); free, no API key.
 - [Holosol SuperRPC & FTL MCP](https://github.com/staccDOTsol/holosol-adapters) - MIT adapters for hosted MCP servers on holosol.xyz that give agents Solana and EVM RPC and Solana DeFi liquidity-pool analysis, paid per call in x402 USDC.
+- [Goat Lighthouse Market News](https://github.com/takashidoyle/crypto-news-x402-examples) - Python, TypeScript, and zero-dependency backtest examples for the Glama Grade A remote MCP server (`https://goat-lighthouse.site/mcp`) and market news API delivering AI-scored crypto and macro news, exchange listing catalysts, and SHA-256 Merkle-verified point-in-time archives via x402 USDC on Base/Solana or RapidAPI.
 
 ### Official broker and exchange agent kits
 
