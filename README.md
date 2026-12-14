@@ -389,6 +389,7 @@ Agents for bookkeeping, reconciliation, invoices, tax, and reporting, plus MCP a
 - [australian-accounting](https://github.com/ryanduguid/australian-accounting) - Local AGPL-3.0 MCP and calculation engines for Australian tax and payroll (ATO small-business benchmarks, Payday Super timing, Division 7A loan review, GST/BAS checks and tax worksheets), with unknown and refused results left visible. Runs over stdio with no API key; NOTICE adds section 7(b) attribution terms.
 - [australian-accounting-skills](https://github.com/ryanduguid/australian-accounting-skills) - Agent skills for Australian BAS, month-end close, payroll, FBT, Division 7A, trusts and tax returns, each ending in a workpaper for an authorised human to review.
 - [contabil-ia](https://github.com/groovaloo/contabil-ia) - MIT preparation assistant for small Portuguese accounting offices: it reconciles the Tax Authority's e-Fatura export with the documents each client delivered, drafts the client reminder message for a person to review and send, and proposes deduction sectors for pending e-Fatura invoices with rule-based reasons. Its MCP server has no tool that approves, pays, sends or submits.
+- [au-gst-invoice-validator](https://github.com/jeremy665/au-gst-invoice-validator) - Zero-dependency MIT CLI and Node.js ES module for deterministic Australian ATO Modulus-89 ABN validation, GST Act s 29-70 tax-invoice checks, mixed GST vs GST-free math, GSTR 2000/17 rounding tolerances, and Xero/MYOB/Cin7 guardrails, with a 24-fixture benchmark.
 
 ### Accounting-system MCP servers
 
