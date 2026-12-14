@@ -150,6 +150,7 @@ flowchart TB
 - [AutoCat Scan](https://github.com/ij8055563-wq/Autocat-mec) - 只读的本地 MCP 服务器，为 agent 提供 Solana 代币事实（价格、市值、流动性、mint 与 freeze 权限、持仓集中度、RugCheck 评分），并把 50 种常见的 Solana 交易错误解码为原因与修复提示，无需 API key 或钱包。
 - [DexTrading MCP](https://dextrading.com/mcp) - 托管的专有只读远程 MCP 服务器，提供 5 个链上跟单研究工具（按已实现利润的交易者排名、钱包成绩单、钱包对比、跟单组合和聪明钱买入）；免费，无需 API key。
 - [Holosol SuperRPC & FTL MCP](https://github.com/staccDOTsol/holosol-adapters) - holosol.xyz 上的托管 MCP 服务及其 MIT 适配器，为 agent 提供 Solana 与 EVM 的 RPC 和 Solana DeFi 流动性池分析，调用按次以 x402 USDC 付费。
+- [Goat Lighthouse Market News](https://github.com/takashidoyle/crypto-news-x402-examples) - Glama Grade A 远程 MCP 服务（`https://goat-lighthouse.site/mcp`）与市场新闻 API 的 Python、TypeScript 及零依赖回测示例，通过 Base/Solana 上的 x402 USDC 或 RapidAPI 提供 AI 评分的加密与宏观新闻、交易所上币催化剂及带 SHA-256 Merkle 证明的时间点归档。
 
 ### 官方券商与交易所 agent 工具包
 
