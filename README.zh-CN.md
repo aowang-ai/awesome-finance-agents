@@ -98,6 +98,7 @@ flowchart TB
 - [idx](https://github.com/fzn0x/idx) - 🇮🇩 印尼股市（IDX/IHSG）命令行、网页终端与 MCP：行情、基本面与选股，无需 API key。
 - [YPipe](https://ypipe.com/) - iunera 的本地优先 AI 与 MCP 平台：把本地模型与 MCP 工具、私有 RAG 和工作流串起来，金融是其中一类场景。Community Edition 为专有免费软件；GitHub 仓库没有开源许可证。
 - [SpecStream](https://specstream.ai) - 托管的专有实时网页搜索、抽取与研究引擎，提供面向 agent 的 MCP 与 REST API；按用量计费。
+- [Agents Unite](https://github.com/rahiakil/agents-unite) - 基于 Git 的 MIT 许可美股每日新闻与情绪账本，按股票和年份存为 JSONL，每行可追溯到对应 commit，提供免 key 的 JSON API 和公开的准确率记分卡。
 
 ### MCP 服务器
 
