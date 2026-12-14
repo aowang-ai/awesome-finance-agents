@@ -149,6 +149,7 @@ flowchart TB
 - [FXpeek](https://fxpeek.com/en/api) - 托管的 ECB/Frankfurter 参考汇率服务，提供 JSON、CSV 和远程 MCP 服务器，CSV 下载中注明来源；匿名每天可请求 100 次，更长历史或更高用量需要 API key，付费套餐每月 5 美元起。
 - [AutoCat Scan](https://github.com/ij8055563-wq/Autocat-mec) - 只读的本地 MCP 服务器，为 agent 提供 Solana 代币事实（价格、市值、流动性、mint 与 freeze 权限、持仓集中度、RugCheck 评分），并把 50 种常见的 Solana 交易错误解码为原因与修复提示，无需 API key 或钱包。
 - [DexTrading MCP](https://dextrading.com/mcp) - 托管的专有只读远程 MCP 服务器，提供 5 个链上跟单研究工具（按已实现利润的交易者排名、钱包成绩单、钱包对比、跟单组合和聪明钱买入）；免费，无需 API key。
+- [Holosol SuperRPC & FTL MCP](https://github.com/staccDOTsol/holosol-adapters) - holosol.xyz 上的托管 MCP 服务及其 MIT 适配器，为 agent 提供 Solana 与 EVM 的 RPC 和 Solana DeFi 流动性池分析，调用按次以 x402 USDC 付费。
 
 ### 官方券商与交易所 agent 工具包
 
@@ -386,6 +387,7 @@ flowchart TB
 - [australian-accounting](https://github.com/ryanduguid/australian-accounting) - 面向澳大利亚税务与薪资的本地 AGPL-3.0 MCP 与计算引擎（ATO 小企业基准、Payday Super 时效、Division 7A 贷款复核、GST/BAS 核对和税务工作表），未知和被拒绝的结果会如实保留。通过 stdio 运行，无需 API 密钥；NOTICE 附有第 7(b) 条署名条款。
 - [australian-accounting-skills](https://github.com/ryanduguid/australian-accounting-skills) - 面向澳大利亚 BAS、月末结账、薪资、FBT、Division 7A、信托和个人税务申报的 agent skills，每项都以供授权人员审阅的工作底稿收尾。
 - [contabil-ia](https://github.com/groovaloo/contabil-ia) - MIT 面向葡萄牙小型会计事务所的准备工作助手：核对税务局 e-Fatura 导出与各客户交付的单据，起草供人工审阅后发送的客户催件消息，并按规则为 e-Fatura 待处理发票提出抵扣类别及理由。其 MCP 服务器没有任何批准、付款、发送或提交类工具。
+- [au-gst-invoice-validator](https://github.com/jeremy665/au-gst-invoice-validator) - MIT 命令行工具和 Node.js 模块，用于澳大利亚 ABN 校验和 GST 发票检查，包括同时含应税与免税金额的账单。
 
 ### 会计系统 MCP
 

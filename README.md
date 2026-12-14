@@ -152,6 +152,7 @@ A finance agent is only as good as the data and tools it can call. This chapter 
 - [FXpeek](https://fxpeek.com/en/api) - Hosted ECB/Frankfurter reference exchange rates as JSON, CSV and a remote MCP server, with the source named in CSV downloads; anonymous use allows 100 requests per day, longer history or higher volume needs an API key, and paid plans start at $5/month.
 - [AutoCat Scan](https://github.com/ij8055563-wq/Autocat-mec) - Read-only local MCP server that gives an agent Solana token facts (price, market cap, liquidity, mint and freeze authority, holder concentration, RugCheck score) and turns 50 common Solana transaction errors into a decoded cause and a fix hint, with no API key or wallet.
 - [DexTrading MCP](https://dextrading.com/mcp) - Hosted proprietary read-only remote MCP server with 5 tools for on-chain copy-trading research (trader rankings by realised profit, wallet report cards, comparisons, copy squads and smart-money buys); free, no API key.
+- [Holosol SuperRPC & FTL MCP](https://github.com/staccDOTsol/holosol-adapters) - MIT adapters for hosted MCP servers on holosol.xyz that give agents Solana and EVM RPC and Solana DeFi liquidity-pool analysis, paid per call in x402 USDC.
 
 ### Official broker and exchange agent kits
 
@@ -389,6 +390,7 @@ Agents for bookkeeping, reconciliation, invoices, tax, and reporting, plus MCP a
 - [australian-accounting](https://github.com/ryanduguid/australian-accounting) - Local AGPL-3.0 MCP and calculation engines for Australian tax and payroll (ATO small-business benchmarks, Payday Super timing, Division 7A loan review, GST/BAS checks and tax worksheets), with unknown and refused results left visible. Runs over stdio with no API key; NOTICE adds section 7(b) attribution terms.
 - [australian-accounting-skills](https://github.com/ryanduguid/australian-accounting-skills) - Agent skills for Australian BAS, month-end close, payroll, FBT, Division 7A, trusts and tax returns, each ending in a workpaper for an authorised human to review.
 - [contabil-ia](https://github.com/groovaloo/contabil-ia) - MIT preparation assistant for small Portuguese accounting offices: it reconciles the Tax Authority's e-Fatura export with the documents each client delivered, drafts the client reminder message for a person to review and send, and proposes deduction sectors for pending e-Fatura invoices with rule-based reasons. Its MCP server has no tool that approves, pays, sends or submits.
+- [au-gst-invoice-validator](https://github.com/jeremy665/au-gst-invoice-validator) - MIT command-line tool and Node.js module that checks Australian ABNs and GST invoices, including bills that mix taxable and GST-free amounts.
 
 ### Accounting-system MCP servers
 
