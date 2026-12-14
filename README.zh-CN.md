@@ -386,6 +386,7 @@ flowchart TB
 - [australian-accounting](https://github.com/ryanduguid/australian-accounting) - 面向澳大利亚税务与薪资的本地 AGPL-3.0 MCP 与计算引擎（ATO 小企业基准、Payday Super 时效、Division 7A 贷款复核、GST/BAS 核对和税务工作表），未知和被拒绝的结果会如实保留。通过 stdio 运行，无需 API 密钥；NOTICE 附有第 7(b) 条署名条款。
 - [australian-accounting-skills](https://github.com/ryanduguid/australian-accounting-skills) - 面向澳大利亚 BAS、月末结账、薪资、FBT、Division 7A、信托和个人税务申报的 agent skills，每项都以供授权人员审阅的工作底稿收尾。
 - [contabil-ia](https://github.com/groovaloo/contabil-ia) - MIT 面向葡萄牙小型会计事务所的准备工作助手：核对税务局 e-Fatura 导出与各客户交付的单据，起草供人工审阅后发送的客户催件消息，并按规则为 e-Fatura 待处理发票提出抵扣类别及理由。其 MCP 服务器没有任何批准、付款、发送或提交类工具。
+- [au-gst-invoice-validator](https://github.com/jeremy665/au-gst-invoice-validator) - 零依赖 MIT 许可 CLI 与 Node.js ES 模块，提供澳大利亚 ATO Modulus-89 ABN 校验、GST Act s 29-70 税务发票核查、混合 GST 与免税额计算、GSTR 2000/17 舍入容差及 Xero/MYOB/Cin7 入账护栏，附 24 组可复现测试基准。
 
 ### 会计系统 MCP
 
