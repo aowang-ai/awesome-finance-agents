@@ -101,6 +101,7 @@ A finance agent is only as good as the data and tools it can call. This chapter 
 - [idx](https://github.com/fzn0x/idx) - 🇮🇩 Indonesian stock market (IDX/IHSG) CLI, web terminal, and MCP: prices, fundamentals, and screening with no API key.
 - [YPipe](https://ypipe.com/) - Local-first AI and MCP platform by iunera that chains local models with MCP tools, private RAG, and workflows; finance is one vertical among others. Community Edition is proprietary freeware; the GitHub repo has no open-source license.
 - [SpecStream](https://specstream.ai) - Hosted proprietary live-web search, extract, and research engine with MCP and REST APIs for agents; metered usage.
+- [Agents Unite](https://github.com/rahiakil/agents-unite) - Git-native MIT ledger of daily US equity news and sentiment, one JSONL file per ticker and year with commit-pinned rows, a keyless JSON API, and a public accuracy scorecard.
 
 ### MCP servers
 
