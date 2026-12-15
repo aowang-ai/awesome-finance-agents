@@ -153,6 +153,7 @@ flowchart TB
 - [Holosol SuperRPC & FTL MCP](https://github.com/staccDOTsol/holosol-adapters) - holosol.xyz 上的托管 MCP 服务及其 MIT 适配器，为 agent 提供 Solana 与 EVM 的 RPC 和 Solana DeFi 流动性池分析，调用按次以 x402 USDC 付费。
 - [FlashAlpha MCP](https://github.com/FlashAlpha-lab/flashalpha-mcp) - 托管的专有 MCP 服务器，提供美股与 ETF 期权分析：做市商敞口（GEX、DEX、VEX、CHEX）、关键价位、波动率曲面和希腊值；MIT 仓库只含接入文档与示例，每次调用都需要 FlashAlpha API key 或 OAuth，免费套餐为延迟数据且可用工具有限，付费套餐每月 79 美元起。
 - [Goat Lighthouse Market News](https://goat-lighthouse.site/) - 托管的远程 MCP 服务器与 API，提供带 AI 评分的加密、股票、外汇和宏观新闻以及 Binance 上币公告，并有按日的时间点归档；提供免费的延迟样例，数据按次以 x402 USDC 在 Base 或 Solana 上付费，也可购买通行证或经 RapidAPI 订阅。MIT 示例与本地 stdio 桥接见 [crypto-news-x402-examples](https://github.com/takashidoyle/crypto-news-x402-examples)。
+- [BlazePhoenix MCP](https://github.com/blazephoenixxyz-crypto/blazephoenix-mcp) - 面向链上 DEX 聚合器的 MIT MCP 服务器：报价、未签名的兑换 calldata 与模拟均通过用户自己的 RPC 读取，另提供免 Key 的托管端点，用于准备报价调用。
 
 ### 官方券商与交易所 agent 工具包
 

@@ -156,6 +156,7 @@ A finance agent is only as good as the data and tools it can call. This chapter 
 - [Holosol SuperRPC & FTL MCP](https://github.com/staccDOTsol/holosol-adapters) - MIT adapters for hosted MCP servers on holosol.xyz that give agents Solana and EVM RPC and Solana DeFi liquidity-pool analysis, paid per call in x402 USDC.
 - [FlashAlpha MCP](https://github.com/FlashAlpha-lab/flashalpha-mcp) - Hosted proprietary MCP server for US stock and ETF options analytics: dealer exposure (GEX, DEX, VEX, CHEX), key levels, volatility surfaces and Greeks; the MIT repo holds setup docs and examples, every call needs a FlashAlpha API key or OAuth, and the free plan gives delayed data with a limited tool set, with paid tiers from $79/month.
 - [Goat Lighthouse Market News](https://goat-lighthouse.site/) - Hosted remote MCP server and API for AI-scored crypto, stock, forex and macro news and Binance listing announcements, with daily point-in-time archives; free delayed samples, paid per call in x402 USDC on Base or Solana, by pass, or via RapidAPI. MIT examples and a local stdio bridge are in [crypto-news-x402-examples](https://github.com/takashidoyle/crypto-news-x402-examples).
+- [BlazePhoenix MCP](https://github.com/blazephoenixxyz-crypto/blazephoenix-mcp) - MIT MCP server for an on-chain DEX aggregator: quotes, unsigned swap calldata and simulation read on the user's own RPC, plus a keyless hosted endpoint that prepares the quote call.
 
 ### Official broker and exchange agent kits
 
