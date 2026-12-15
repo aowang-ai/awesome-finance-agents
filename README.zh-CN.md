@@ -153,6 +153,7 @@ flowchart TB
 - [Holosol SuperRPC & FTL MCP](https://github.com/staccDOTsol/holosol-adapters) - holosol.xyz 上的托管 MCP 服务及其 MIT 适配器，为 agent 提供 Solana 与 EVM 的 RPC 和 Solana DeFi 流动性池分析，调用按次以 x402 USDC 付费。
 - [FlashAlpha MCP](https://github.com/FlashAlpha-lab/flashalpha-mcp) - 托管的专有 MCP 服务器，提供美股与 ETF 期权分析：做市商敞口（GEX、DEX、VEX、CHEX）、关键价位、波动率曲面和希腊值；MIT 仓库只含接入文档与示例，每次调用都需要 FlashAlpha API key 或 OAuth，免费套餐为延迟数据且可用工具有限，付费套餐每月 79 美元起。
 - [Goat Lighthouse Market News](https://goat-lighthouse.site/) - 托管的远程 MCP 服务器与 API，提供带 AI 评分的加密、股票、外汇和宏观新闻以及 Binance 上币公告，并有按日的时间点归档；提供免费的延迟样例，数据按次以 x402 USDC 在 Base 或 Solana 上付费，也可购买通行证或经 RapidAPI 订阅。MIT 示例与本地 stdio 桥接见 [crypto-news-x402-examples](https://github.com/takashidoyle/crypto-news-x402-examples)。
+- [axivault-mcp-toolkit](https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit) - 零依赖 MIT 本地（`stdio`）与远程 Streamable-HTTP MCP 服务器（`https://x402.0xyyf.com/mcp`），包含 4 个免 Key 本地 Web3/MCP 安全审计工具（Cancun/EIP-7702 字节码反汇编、OSV+EPSS 漏洞门禁、x402 报价预检、MCP 投毒扫描）与 14 类 DeFi 收益及市场微观结构源（SparkLend/Kamino/Morpho/Aave 借贷利用率拐点与存借套利、Solana Sanctum LST 赎回净值贴水套利、GMX V2 永续资金费率基差、美债 RWA 与 sUSDe/syrupUSDC 息差脱锚监控、Pendle V2 固收 PT/YT、CoW Swap 防夹报价与 Polymarket 盘口套利；内置免费 `preview_x402_sample` 预览工具，完整查询按次以 `$0.05`–`$0.09` x402 Base USDC 结算）。
 
 ### 官方券商与交易所 agent 工具包
 
