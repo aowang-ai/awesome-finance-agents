@@ -484,6 +484,7 @@ AML/KYC、反欺诈分诊、尽调、ESG 审查，以及挡在不可逆动作（
 - [CNFinBench](https://github.com/open-compass/CNFinBench) - 🇨🇳 OpenCompass 出品的高风险金融 agent 任务基准。
 - [LevelBench-100](https://github.com/levelcfo/levelbench-100) - 面向中小企业月末结账的实操会计基准，采用非商业评估许可（商用需另获许可；[benchmark hub](https://levelcfo.com/benchmarks/agentic-accounting/))。
 - [FinanceBenchmark](https://github.com/microsoft/FinanceBenchmark) - 微软 M365 Copilot 财务 agent 基准（约 300 个任务，含 ERP 与网页工具）。
+- [Workgrade Finance](https://github.com/WorkgradeAI/workgrade-benchmarks) - 用 18 个模拟财务任务评测智能体，包括根据收货记录核对发票和在付款前等待审批。
 
 ### 决策与交易基准
 

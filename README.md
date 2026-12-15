@@ -487,6 +487,7 @@ Measure research QA, trading decisions, safety, and live arena performance. With
 - [CNFinBench](https://github.com/open-compass/CNFinBench) - 🇨🇳 OpenCompass benchmark for high-stakes financial agent tasks.
 - [LevelBench-100](https://github.com/levelcfo/levelbench-100) - Real-world SMB month-end accounting close benchmark under a non-commercial evaluation license (commercial use needs a license; [benchmark hub](https://levelcfo.com/benchmarks/agentic-accounting/)).
 - [FinanceBenchmark](https://github.com/microsoft/FinanceBenchmark) - Microsoft benchmark for finance agents in M365 Copilot (~300 tasks with ERP and web tools).
+- [Workgrade Finance](https://github.com/WorkgradeAI/workgrade-benchmarks) - Tests agents on 18 simulated finance tasks, including matching invoices to deliveries and holding payments for approval.
 
 ### Decision and trading benchmarks
 
