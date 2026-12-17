@@ -160,6 +160,7 @@ A finance agent is only as good as the data and tools it can call. This chapter 
 - [axivault-mcp-toolkit](https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit) - MIT MCP toolkit with local security checks and a hosted x402 endpoint for DeFi data such as lending rates and BTCfi prices and peg deviations; local use can fetch free samples, and full hosted queries are $0.05 Base USDC per call.
 - [Signal Brief](https://github.com/ChengTang1205/signal-brief) - Read-only MCP server for searching Chinese and English market news and tracing an entity’s coverage over seven days.
 - [Stax Labs](https://github.com/Stax-app/stax-skill) - MIT MCP server, CLI and agent skills for stock screening on a specified date and historical tests of portfolio rules; running the tools requires a Stax API key, and the MCP server does not place orders.
+- [SODAX MCP](https://github.com/gosodax/sodax-mcp) - Official MIT MCP server from SODAX with a hosted endpoint that gives agents stats and docs to build with SODAX, such as supported networks, trade tokens, money market assets and trade volume, with no API key needed for the data and docs tools.
 
 ### Official broker and exchange agent kits
 

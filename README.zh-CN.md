@@ -157,6 +157,7 @@ flowchart TB
 - [axivault-mcp-toolkit](https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit) - MIT MCP 工具包，包含本地安全检查，以及托管的 x402 端点，提供借贷利率、BTCfi 价格和锚定偏离等 DeFi 数据；本地可取免费 sample，完整的托管查询每次 0.05 Base USDC。
 - [Signal Brief](https://github.com/ChengTang1205/signal-brief) - 只读 MCP 服务，可搜索中英文财经新闻，按公司或主题回看近七天的报道。
 - [Stax Labs](https://github.com/Stax-app/stax-skill) - MIT 许可的 MCP 服务器、CLI 和 agent skills，可按指定日期筛选股票，并对组合规则做历史回测；执行工具需要 Stax API key，MCP 服务器本身不能下单。
+- [SODAX MCP](https://github.com/gosodax/sodax-mcp) - SODAX 官方 MIT MCP 服务器，提供托管端点，为智能体提供基于 SODAX 开发所需的统计数据与文档，包括支持的网络、交易代币、货币市场资产和交易量；数据与文档工具无需 API Key。
 
 ### 官方券商与交易所 agent 工具包
 
