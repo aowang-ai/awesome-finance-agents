@@ -430,6 +430,7 @@ AML/KYC、反欺诈分诊、尽调、ESG 审查，以及挡在不可逆动作（
 - [DrDebits](https://github.com/ryanduguid/DrDebits) - 面向 LLM 辅助澳大利亚税务与 BAS 工作的、附来源链接的提示指南：用硬性停止把被禁止的结论交给注册从业人员，并提供 gate 命令，按输出约定检查草稿并重算文中写出的计算。作者写明当前修订下 129 个用例中已确认的为 0。
 - [secuveri](https://github.com/secuveri/claude-plugin) - 托管的远程 MCP，用于身份与年龄核验（证件加自拍/活体检测）以及制裁/PEP 筛查：agent 可创建核验链接、读取核验结果并搭建核验流程。需 OAuth 登录（免费沙盒，按次核验计费）；仓库是 MIT 许可的 Claude Code 插件，含 MCP 配置以及集成与流程 skills。
 - [Sovereign Tariff Fleet](https://github.com/pjrpjr/sovereign-tariff-fleet) - MIT 开源的 Z3 关税与退税研究引擎，带在线 11 工具 Streamable HTTP MCP（`https://tariff.fastmesh.dev/mcp`）：USITC 税则叠加、退税订单簿撮合、SAM.gov 采购抓取与 FTZ 通道拍卖。可写入工具包括 drawback_exchange_orderbook（submit_lot/match）、ftz_syndicate_corridor（create_rfp/submit_bid）和 clearing_intake_submit（返回付费 Creem / x402 链接）；另有付费资料包与按次计费端点。
+- [eu-dora-roi-xbrl-csv-validator-mcp](https://github.com/xiaomo945/eu-dora-roi-xbrl-csv-validator-mcp) - MIT 开源的确定性 Node.js stdio 与 Streamable HTTP MCP 服务器（`node src/main.mjs --mcp-stdio`，本地运行无需 API key），在提交欧洲监管机构（EBA / NCA）前对欧盟 DORA 信息登记表（`xBRL-CSV`）报告包做预检，拦截结构与跨表外键错误码（`103`、`701`、`702`、`714`、`805`、`807`、`808`、`809`）；另提供零上传浏览器端预览与可选付费离线套件。
 
 ### 踩坑提示
 
