@@ -395,6 +395,7 @@ flowchart TB
 - [australian-accounting-skills](https://github.com/ryanduguid/australian-accounting-skills) - 面向澳大利亚 BAS、月末结账、薪资、FBT、Division 7A、信托和个人税务申报的 agent skills，每项都以供授权人员审阅的工作底稿收尾。
 - [contabil-ia](https://github.com/groovaloo/contabil-ia) - MIT 面向葡萄牙小型会计事务所的准备工作助手：核对税务局 e-Fatura 导出与各客户交付的单据，起草供人工审阅后发送的客户催件消息，并按规则为 e-Fatura 待处理发票提出抵扣类别及理由。其 MCP 服务器没有任何批准、付款、发送或提交类工具。
 - [au-gst-invoice-validator](https://github.com/jeremy665/au-gst-invoice-validator) - MIT 命令行工具和 Node.js 模块，用于澳大利亚 ABN 校验和 GST 发票检查，包括同时含应税与免税金额的账单。
+- [setsuzei](https://github.com/ozko00/setsuzei) - MIT MCP 服务器、CLI 和 agent skill，为自由职业者和有副业收入的人估算日本所得税和住民税，包括故乡税（ふるさと納税）上限以及 iDeCo、青色申报扣除的减税效果，税率引用日本国税厅页面。本地 stdio 运行，无需 API key，不联网。
 
 ### 会计系统 MCP
 

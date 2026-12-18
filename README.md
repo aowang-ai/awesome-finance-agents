@@ -398,6 +398,7 @@ Agents for bookkeeping, reconciliation, invoices, tax, and reporting, plus MCP a
 - [australian-accounting-skills](https://github.com/ryanduguid/australian-accounting-skills) - Agent skills for Australian BAS, month-end close, payroll, FBT, Division 7A, trusts and tax returns, each ending in a workpaper for an authorised human to review.
 - [contabil-ia](https://github.com/groovaloo/contabil-ia) - MIT preparation assistant for small Portuguese accounting offices: it reconciles the Tax Authority's e-Fatura export with the documents each client delivered, drafts the client reminder message for a person to review and send, and proposes deduction sectors for pending e-Fatura invoices with rule-based reasons. Its MCP server has no tool that approves, pays, sends or submits.
 - [au-gst-invoice-validator](https://github.com/jeremy665/au-gst-invoice-validator) - MIT command-line tool and Node.js module that checks Australian ABNs and GST invoices, including bills that mix taxable and GST-free amounts.
+- [setsuzei](https://github.com/ozko00/setsuzei) - MIT MCP server, CLI and agent skill that estimates Japanese income and resident tax for freelancers and people with side income, including the furusato nozei limit and the effect of iDeCo and the blue-return deduction, with rates cited from National Tax Agency pages. Runs locally over stdio with no API key or network access.
 
 ### Accounting-system MCP servers
 
