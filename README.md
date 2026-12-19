@@ -189,6 +189,7 @@ A finance agent is only as good as the data and tools it can call. This chapter 
 - [JoelLewis/finance_skills](https://github.com/JoelLewis/finance_skills) - 81 Claude Code skills across 7 financial-services plugins (wealth, compliance, operations, and more).
 - [quant-buddy-skills](https://github.com/pseudo-longinus/quant-buddy-skills) - 🇨🇳 Quant analysis skills across A/HK/US equities, futures, macro, and ETFs.
 - [Siebly Agent Skills](https://github.com/sieblyio/agent-skills) - Agent skill that teaches coding agents to build Node.js and TypeScript integrations with crypto exchange REST and WebSocket APIs (Binance, Bybit, OKX, Kraken, Hyperliquid and more) using Siebly's MIT-licensed SDKs.
+- [poly-edge](https://github.com/bgdnkor/poly-edge) - Zero-dependency Python CLI, stdio MCP server, and client-side dashboard for read-only Polymarket multi-outcome `negRisk` arbitrage, wide bid-ask spread, and CLOB orderbook imbalance scanning (no API keys required).
 
 ### Pitfall Tip
 
