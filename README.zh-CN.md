@@ -158,6 +158,7 @@ flowchart TB
 - [Signal Brief](https://github.com/ChengTang1205/signal-brief) - 只读 MCP 服务，可搜索中英文财经新闻，按公司或主题回看近七天的报道。
 - [Stax Labs](https://github.com/Stax-app/stax-skill) - MIT 许可的 MCP 服务器、CLI 和 agent skills，可按指定日期筛选股票，并对组合规则做历史回测；执行工具需要 Stax API key，MCP 服务器本身不能下单。
 - [SODAX MCP](https://github.com/gosodax/sodax-mcp) - SODAX 官方 MIT MCP 服务器，提供托管端点，为智能体提供基于 SODAX 开发所需的统计数据与文档，包括支持的网络、交易代币、货币市场资产和交易量，另有准备兑换、跨链桥、杠杆收益金库和货币市场交易的工具。统计与文档工具无需 API Key；准备交易的工具需要 SODAX API Key，服务器本身从不签名，交易由用户自己的钱包签名。
+- [fundedthisweek-open-data](https://github.com/DPWonder/fundedthisweek-open-data) - CC BY 4.0 零依赖 Python stdio MCP 服务器（支持 `uvx git+https://github.com/DPWonder/fundedthisweek-open-data` 一键运行）及每日美国 SEC EDGAR Form D 运营创业公司融资数据预览（剔除基金/SPV 噪音，附企业域名校验、Form D/A 增量与 ATS 招聘计数）。
 
 ### 官方券商与交易所 agent 工具包
 

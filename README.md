@@ -123,6 +123,7 @@ A finance agent is only as good as the data and tools it can call. This chapter 
 - [borsa-mcp](https://github.com/saidsurucu/borsa-mcp) - 🇹🇷 MCP for Borsa Istanbul, US equities, and Turkish fund data.
 - [investor-agent](https://github.com/ferdousbhai/investor-agent) - MCP server bundling market data, fundamentals, options, and sentiment for building an investor agent.
 - [interactive-brokers-mcp](https://github.com/code-rabi/interactive-brokers-mcp) - Interactive Brokers MCP server for account, market data, and order tools. (sim/live)
+- [fundedthisweek-open-data](https://github.com/DPWonder/fundedthisweek-open-data) - CC BY 4.0 zero-dependency Python stdio MCP server (`uvx git+https://github.com/DPWonder/fundedthisweek-open-data`) and daily JSON/CSV preview feeds of verified U.S. SEC EDGAR Form D operating startup raises with pooled fund/SPV noise stripped, verified company domains, Form D/A deltas, and live ATS hiring counts.
 - [alpha_vantage_mcp](https://github.com/alphavantage/alpha_vantage_mcp) - Official Alpha Vantage MCP server for equities, FX, crypto, and economic indicators.
 - [Financial-Modeling-Prep-MCP-Server](https://github.com/imbenrabi/Financial-Modeling-Prep-MCP-Server) - MCP implementation of the Financial Modeling Prep API (statements, ratios, estimates, filings).
 - [fred-mcp-server](https://github.com/stefanoamorelli/fred-mcp-server) - MCP server for FRED (Federal Reserve Economic Data) macro series.
