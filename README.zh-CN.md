@@ -157,6 +157,7 @@ flowchart TB
 - [axivault-mcp-toolkit](https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit) - MIT MCP 工具包，包含本地安全检查，以及托管的 x402 端点，提供借贷利率、BTCfi 价格和锚定偏离等 DeFi 数据；本地可取免费 sample，完整的托管查询每次 0.05 Base USDC。
 - [Signal Brief](https://github.com/ChengTang1205/signal-brief) - 只读 MCP 服务，可搜索中英文财经新闻，按公司或主题回看近七天的报道。
 - [Stax Labs](https://github.com/Stax-app/stax-skill) - MIT 许可的 MCP 服务器、CLI 和 agent skills，可按指定日期筛选股票，并对组合规则做历史回测；执行工具需要 Stax API key，MCP 服务器本身不能下单。
+- [SODAX MCP](https://github.com/gosodax/sodax-mcp) - SODAX 官方 MIT MCP 服务器，提供托管端点，为智能体提供基于 SODAX 开发所需的统计数据与文档，包括支持的网络、交易代币、货币市场资产和交易量，另有准备兑换、跨链桥、杠杆收益金库和货币市场交易的工具。统计与文档工具无需 API Key；准备交易的工具需要 SODAX API Key，服务器本身从不签名，交易由用户自己的钱包签名。
 
 ### 官方券商与交易所 agent 工具包
 
@@ -395,6 +396,7 @@ flowchart TB
 - [australian-accounting-skills](https://github.com/ryanduguid/australian-accounting-skills) - 面向澳大利亚 BAS、月末结账、薪资、FBT、Division 7A、信托和个人税务申报的 agent skills，每项都以供授权人员审阅的工作底稿收尾。
 - [contabil-ia](https://github.com/groovaloo/contabil-ia) - MIT 面向葡萄牙小型会计事务所的准备工作助手：核对税务局 e-Fatura 导出与各客户交付的单据，起草供人工审阅后发送的客户催件消息，并按规则为 e-Fatura 待处理发票提出抵扣类别及理由。其 MCP 服务器没有任何批准、付款、发送或提交类工具。
 - [au-gst-invoice-validator](https://github.com/jeremy665/au-gst-invoice-validator) - MIT 命令行工具和 Node.js 模块，用于澳大利亚 ABN 校验和 GST 发票检查，包括同时含应税与免税金额的账单。
+- [setsuzei](https://github.com/ozko00/setsuzei) - MIT MCP 服务器、CLI 和 agent skill，为自由职业者和有副业收入的人估算日本所得税和住民税，包括故乡税（ふるさと納税）上限以及 iDeCo、青色申报扣除的减税效果，税率引用日本国税厅页面。本地 stdio 运行，无需 API key，不联网；结果为估算值。
 
 ### 会计系统 MCP
 
@@ -430,6 +432,7 @@ AML/KYC、反欺诈分诊、尽调、ESG 审查，以及挡在不可逆动作（
 - [DrDebits](https://github.com/ryanduguid/DrDebits) - 面向 LLM 辅助澳大利亚税务与 BAS 工作的、附来源链接的提示指南：用硬性停止把被禁止的结论交给注册从业人员，并提供 gate 命令，按输出约定检查草稿并重算文中写出的计算。作者写明当前修订下 129 个用例中已确认的为 0。
 - [secuveri](https://github.com/secuveri/claude-plugin) - 托管的远程 MCP，用于身份与年龄核验（证件加自拍/活体检测）以及制裁/PEP 筛查：agent 可创建核验链接、读取核验结果并搭建核验流程。需 OAuth 登录（免费沙盒，按次核验计费）；仓库是 MIT 许可的 Claude Code 插件，含 MCP 配置以及集成与流程 skills。
 - [Sovereign Tariff Fleet](https://github.com/pjrpjr/sovereign-tariff-fleet) - MIT 开源的 Z3 关税与退税研究引擎，带在线 11 工具 Streamable HTTP MCP（`https://tariff.fastmesh.dev/mcp`）：USITC 税则叠加、退税订单簿撮合、SAM.gov 采购抓取与 FTZ 通道拍卖。可写入工具包括 drawback_exchange_orderbook（submit_lot/match）、ftz_syndicate_corridor（create_rfp/submit_bid）和 clearing_intake_submit（返回付费 Creem / x402 链接）；另有付费资料包与按次计费端点。
+- [eu-dora-roi-xbrl-csv-validator-mcp](https://github.com/xiaomo945/eu-dora-roi-xbrl-csv-validator-mcp) - MIT 许可的 Node.js MCP 服务器，在向监管机构提交前离线预检欧盟 DORA 信息登记表（xBRL-CSV）报告包。
 
 ### 踩坑提示
 
@@ -518,6 +521,7 @@ AML/KYC、反欺诈分诊、尽调、ESG 审查，以及挡在不可逆动作（
 - [TradeTrap](https://github.com/Yanlewen/TradeTrap) - 检验 LLM 交易 agent 在扰动下是否可靠、忠实。(paper)
 - [Agent Security Check](https://github.com/golivegate/agent-security-check) - Apache-2.0 财务与 ERP agent 安全检查，面向应付账款、应收账款与采购场景：在经 MCP 或 HTTP 提供的虚构公司后台沙盒中运行攻击场景与财务业务规则场景，按系统实际发生的变化而非 agent 的回复判定每次运行。
 - [MortgageEval](https://github.com/XBitcoinBytes/mortgageeval-open-questions) - 面向借款人的抵押贷款建议与安全评测基准，适用于抵押贷款聊天机器人、LLM 与 agent，共 1,000 道题；仅公开 78 道开放样本题（CC BY 4.0，只有题目和元数据，不含答案），其余 922 道保留不公开。公开仓库只有数据集和说明。答案由 Grok 4.7 与 gpt-6.1-sol 评分；完整的 1,000 题评测是托管付费服务（$4,800），[排行榜](https://mortgageeval.com/leaderboard)可免费查看（[DOI](https://doi.org/10.5281/zenodo.25074350)）。
+- [Bitpont Agent Benchmark](https://github.com/bitpont/agent-benchmark) - MIT 离线评分工具，根据智能体已记录的决策，评测其在 12 个模拟链上与钱包场景中的表现，检查超时后重复提交交易、过早判定跨链转账已到账等问题。
 
 ### 踩坑提示
 

@@ -160,6 +160,7 @@ A finance agent is only as good as the data and tools it can call. This chapter 
 - [axivault-mcp-toolkit](https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit) - MIT MCP toolkit with local security checks and a hosted x402 endpoint for DeFi data such as lending rates and BTCfi prices and peg deviations; local use can fetch free samples, and full hosted queries are $0.05 Base USDC per call.
 - [Signal Brief](https://github.com/ChengTang1205/signal-brief) - Read-only MCP server for searching Chinese and English market news and tracing an entity’s coverage over seven days.
 - [Stax Labs](https://github.com/Stax-app/stax-skill) - MIT MCP server, CLI and agent skills for stock screening on a specified date and historical tests of portfolio rules; running the tools requires a Stax API key, and the MCP server does not place orders.
+- [SODAX MCP](https://github.com/gosodax/sodax-mcp) - Official MIT MCP server from SODAX with a hosted endpoint that gives agents stats and docs for building with SODAX, such as supported networks, trade tokens, money market assets and trade volume, plus tools that prepare swap, bridge, leveraged yield vault and money-market transactions. The stats and docs tools need no API key; the transaction-preparation tools require a SODAX API key, and the server never signs, so the user's own wallet signs.
 
 ### Official broker and exchange agent kits
 
@@ -398,6 +399,7 @@ Agents for bookkeeping, reconciliation, invoices, tax, and reporting, plus MCP a
 - [australian-accounting-skills](https://github.com/ryanduguid/australian-accounting-skills) - Agent skills for Australian BAS, month-end close, payroll, FBT, Division 7A, trusts and tax returns, each ending in a workpaper for an authorised human to review.
 - [contabil-ia](https://github.com/groovaloo/contabil-ia) - MIT preparation assistant for small Portuguese accounting offices: it reconciles the Tax Authority's e-Fatura export with the documents each client delivered, drafts the client reminder message for a person to review and send, and proposes deduction sectors for pending e-Fatura invoices with rule-based reasons. Its MCP server has no tool that approves, pays, sends or submits.
 - [au-gst-invoice-validator](https://github.com/jeremy665/au-gst-invoice-validator) - MIT command-line tool and Node.js module that checks Australian ABNs and GST invoices, including bills that mix taxable and GST-free amounts.
+- [setsuzei](https://github.com/ozko00/setsuzei) - MIT MCP server, CLI and agent skill that estimates Japanese income and resident tax for freelancers and people with side income, including the furusato nozei limit and the effect of iDeCo and the blue-return deduction, with rates cited from National Tax Agency pages. Runs locally over stdio with no API key or network access; results are estimates.
 
 ### Accounting-system MCP servers
 
@@ -433,6 +435,7 @@ AML/KYC, fraud triage, due diligence, ESG review, and action firewalls that sit 
 - [DrDebits](https://github.com/ryanduguid/DrDebits) - Source-linked prompt guide for LLM-assisted Australian tax and BAS work, with hard stops that route prohibited conclusions to a registered practitioner and a gate command that checks drafts against an output contract and reperforms written calculations. Author notes 0 of 129 current cases are confirmed on the current revision.
 - [secuveri](https://github.com/secuveri/claude-plugin) - Hosted remote MCP for identity and age verification (document plus selfie/liveness checks) and sanctions/PEP screening: an agent creates verification links, reads outcomes and builds verification workflows. Requires OAuth (free sandbox, paid per verification); the repo is an MIT-licensed Claude Code plugin with the MCP config and integration and workflow skills.
 - [Sovereign Tariff Fleet](https://github.com/pjrpjr/sovereign-tariff-fleet) - MIT open-source Z3 tariff and duty-drawback research engine with a live 11-tool Streamable HTTP MCP (`https://tariff.fastmesh.dev/mcp`): USITC schedule stacking, drawback orderbook matching, SAM.gov procurement capture, and FTZ corridor auctions. Write-capable tools include drawback_exchange_orderbook (submit_lot/match), ftz_syndicate_corridor (create_rfp/submit_bid), and clearing_intake_submit (returns paid Creem / x402 links); also offers paid packs and pay-per-call endpoints.
+- [eu-dora-roi-xbrl-csv-validator-mcp](https://github.com/xiaomo945/eu-dora-roi-xbrl-csv-validator-mcp) - MIT Node.js MCP server that pre-checks EU DORA Register of Information (xBRL-CSV) reporting packages offline before submission to the regulator.
 
 ### Pitfall Tip
 
@@ -521,6 +524,7 @@ Measure research QA, trading decisions, safety, and live arena performance. With
 - [TradeTrap](https://github.com/Yanlewen/TradeTrap) - Tests whether LLM trading agents stay reliable and faithful under perturbation. (paper)
 - [Agent Security Check](https://github.com/golivegate/agent-security-check) - Apache-2.0 security check for finance and ERP agents in accounts payable, accounts receivable and procurement: it runs attack scenarios and finance business-rule scenarios against a fictional company's back-office sandbox served over MCP or HTTP, and judges each run by what changed in the system rather than the agent's reply.
 - [MortgageEval](https://github.com/XBitcoinBytes/mortgageeval-open-questions) - Benchmark of borrower-facing mortgage advice and safety for mortgage chatbots, LLMs and agents, with 1,000 questions; only 78 open sample questions are public (CC BY 4.0, question text and metadata, no answer keys), and the other 922 are held out. The public repo holds the dataset and docs only. Answers are graded by Grok 4.7 and gpt-6.1-sol; the full 1,000-question evaluation is a paid hosted service ($4,800), and the [leaderboard](https://mortgageeval.com/leaderboard) is free ([DOI](https://doi.org/10.5281/zenodo.25074350)).
+- [Bitpont Agent Benchmark](https://github.com/bitpont/agent-benchmark) - MIT offline grader that scores an agent’s recorded decisions across 12 synthetic on-chain and wallet cases, including duplicate submissions after a timeout and premature claims of bridge delivery.
 
 ### Pitfall Tip
 
