@@ -91,6 +91,7 @@ A finance agent is only as good as the data and tools it can call. This chapter 
 - [akshare](https://github.com/akfamily/akshare) - 🇨🇳 China A-share and multi-market data toolkit widely used as an agent data backend.
 - [a-stock-data](https://github.com/simonlin1212/a-stock-data) - 🇨🇳 High-coverage A-share data endpoints designed for agent and research workflows.
 - [edgartools](https://github.com/dgunning/edgartools) - Typed Python API for SEC EDGAR: 10-K/8-K, XBRL, 13F, Form 3/4/5.
+- [chiefindex-open-panel](https://github.com/amosWeiskopf/chiefindex-open-panel) - Open CC BY 4.0 SEC EDGAR dataset of 37,784 public-company CEO tenures and 45,722 issuers (2003 to 2026), paired with agent-ready Markdown endpoints (`/llms.txt`, `/ceo/{slug}.md`, `/company/{slug}.md`) at [Chief Index](https://chiefindex.com).
 - [MarS](https://github.com/microsoft/MarS) - Microsoft financial market simulation engine powered by a generative foundation model.
 - [global-stock-data](https://github.com/simonlin1212/global-stock-data) - Zero-auth US market data skill for coding agents: CBOE options Greeks, FINRA short volume, SEC filings, screener.
 - [stock-screener](https://github.com/xang1234/stock-screener) - CANSLIM/Minervini screener across 12 markets with AI research chat and an MCP server.
