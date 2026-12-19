@@ -433,6 +433,7 @@ AML/KYC、反欺诈分诊、尽调、ESG 审查，以及挡在不可逆动作（
 - [secuveri](https://github.com/secuveri/claude-plugin) - 托管的远程 MCP，用于身份与年龄核验（证件加自拍/活体检测）以及制裁/PEP 筛查：agent 可创建核验链接、读取核验结果并搭建核验流程。需 OAuth 登录（免费沙盒，按次核验计费）；仓库是 MIT 许可的 Claude Code 插件，含 MCP 配置以及集成与流程 skills。
 - [Sovereign Tariff Fleet](https://github.com/pjrpjr/sovereign-tariff-fleet) - MIT 开源的 Z3 关税与退税研究引擎，带在线 11 工具 Streamable HTTP MCP（`https://tariff.fastmesh.dev/mcp`）：USITC 税则叠加、退税订单簿撮合、SAM.gov 采购抓取与 FTZ 通道拍卖。可写入工具包括 drawback_exchange_orderbook（submit_lot/match）、ftz_syndicate_corridor（create_rfp/submit_bid）和 clearing_intake_submit（返回付费 Creem / x402 链接）；另有付费资料包与按次计费端点。
 - [eu-dora-roi-xbrl-csv-validator-mcp](https://github.com/xiaomo945/eu-dora-roi-xbrl-csv-validator-mcp) - MIT 许可的 Node.js MCP 服务器，在向监管机构提交前离线预检欧盟 DORA 信息登记表（xBRL-CSV）报告包。
+- [Viper402](https://github.com/viper402dev/viper402) - MIT 许可的 Solana 与 Base 交易 agent 交易前安全闸门：返回 SAFE/CAUTION/BLOCK 判定的代币预检、持仓风险检查、可识别资产盗取与权限接管指令的签名前交易模拟，以及在判定为 BLOCK 时拒绝构建的安全兑换构建器；提供 REST API、stdio MCP 服务器（`viper402-mcp`）、托管 MCP 端点与 TypeScript SDK，按次以 x402 USDC 付费，并有可选免费额度。
 
 ### 踩坑提示
 
