@@ -397,6 +397,7 @@ flowchart TB
 - [contabil-ia](https://github.com/groovaloo/contabil-ia) - MIT 面向葡萄牙小型会计事务所的准备工作助手：核对税务局 e-Fatura 导出与各客户交付的单据，起草供人工审阅后发送的客户催件消息，并按规则为 e-Fatura 待处理发票提出抵扣类别及理由。其 MCP 服务器没有任何批准、付款、发送或提交类工具。
 - [au-gst-invoice-validator](https://github.com/jeremy665/au-gst-invoice-validator) - MIT 命令行工具和 Node.js 模块，用于澳大利亚 ABN 校验和 GST 发票检查，包括同时含应税与免税金额的账单。
 - [setsuzei](https://github.com/ozko00/setsuzei) - MIT MCP 服务器、CLI 和 agent skill，为自由职业者和有副业收入的人估算日本所得税和住民税，包括故乡税（ふるさと納税）上限以及 iDeCo、青色申报扣除的减税效果，税率引用日本国税厅页面。本地 stdio 运行，无需 API key，不联网；结果为估算值。
+- [levelpdf-mcp](https://github.com/francis-lhj1994/levelpdf-mcp) - MIT 许可的欧盟 EN 16931 电子发票与财资合规 MCP 服务器、CLI 及 agent skill，覆盖 XRechnung、Factur-X PDF/A-3b、Peppol UBL、KSeF、FatturaPA、Facturae 校验转换、红字冲销发票、欧盟增值税与 GoBD 审计清单、DATEV/FEC 分录、SEPA pain.001/pain.008 收付款批次、camt.053 银行对账及欧盟逾期利息计算，其中欧盟税号、IBAN 与 Leitweg 校验在本地离线运行，其余通过免密钥零留存端点执行。
 
 ### 会计系统 MCP
 
