@@ -161,6 +161,7 @@ A finance agent is only as good as the data and tools it can call. This chapter 
 - [Signal Brief](https://github.com/ChengTang1205/signal-brief) - Read-only MCP server for searching Chinese and English market news and tracing an entity’s coverage over seven days.
 - [Stax Labs](https://github.com/Stax-app/stax-skill) - MIT MCP server, CLI and agent skills for stock screening on a specified date and historical tests of portfolio rules; running the tools requires a Stax API key, and the MCP server does not place orders.
 - [SODAX MCP](https://github.com/gosodax/sodax-mcp) - Official MIT MCP server from SODAX with a hosted endpoint that gives agents stats and docs for building with SODAX, such as supported networks, trade tokens, money market assets and trade volume, plus tools that prepare swap, bridge, leveraged yield vault and money-market transactions. The stats and docs tools need no API key; the transaction-preparation tools require a SODAX API key, and the server never signs, so the user's own wallet signs.
+- [AI K-Stock Data](https://github.com/na77tech-creator/aikstockdata) - 🇰🇷 Free hosted remote MCP server (12 tools, no API key) for Korean equities: KOSPI/KOSDAQ/KONEX confirmed closes, DART disclosures and earnings.
 
 ### Official broker and exchange agent kits
 
