@@ -402,6 +402,7 @@ flowchart TB
 - [au-gst-invoice-validator](https://github.com/jeremy665/au-gst-invoice-validator) - MIT 命令行工具和 Node.js 模块，用于澳大利亚 ABN 校验和 GST 发票检查，包括同时含应税与免税金额的账单。
 - [setsuzei](https://github.com/ozko00/setsuzei) - MIT MCP 服务器、CLI 和 agent skill，为自由职业者和有副业收入的人估算日本所得税和住民税，包括故乡税（ふるさと納税）上限以及 iDeCo、青色申报扣除的减税效果，税率引用日本国税厅页面。本地 stdio 运行，无需 API key，不联网；结果为估算值。
 - [levelpdf-mcp](https://github.com/francis-lhj1994/levelpdf-mcp) - MIT 许可的 MCP 服务器，覆盖欧盟 EN 16931 电子发票（XRechnung、Factur-X PDF/A-3b、Peppol UBL、KSeF、FatturaPA、Facturae）、红字冲销发票、欧盟增值税与 GoBD 审计清单、DATEV/FEC 分录、SEPA pain.001/pain.008 批次、camt.053 银行对账及欧盟逾期利息计算。部分校验工具在本地运行，其余调用远程 levelpdf.com 端点。
+- [Nano Currency MCP Server](https://github.com/kilkelly/nano-currency-mcp-server) - MIT 许可的 stdio MCP 服务器，让 agent 从一个配置好的账户发送 Nano (XNO)（一种免手续费的加密货币），通过任意 Nano 节点 RPC 读取账户和区块信息，并生成 x402 支付请求头；单笔发送上限默认 0.01 XNO。
 
 ### 会计系统 MCP
 

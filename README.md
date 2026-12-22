@@ -405,6 +405,7 @@ Agents for bookkeeping, reconciliation, invoices, tax, and reporting, plus MCP a
 - [au-gst-invoice-validator](https://github.com/jeremy665/au-gst-invoice-validator) - MIT command-line tool and Node.js module that checks Australian ABNs and GST invoices, including bills that mix taxable and GST-free amounts.
 - [setsuzei](https://github.com/ozko00/setsuzei) - MIT MCP server, CLI and agent skill that estimates Japanese income and resident tax for freelancers and people with side income, including the furusato nozei limit and the effect of iDeCo and the blue-return deduction, with rates cited from National Tax Agency pages. Runs locally over stdio with no API key or network access; results are estimates.
 - [levelpdf-mcp](https://github.com/francis-lhj1994/levelpdf-mcp) - MIT MCP server for European EN 16931 e-invoicing (XRechnung, Factur-X PDF/A-3b, Peppol UBL, KSeF, FatturaPA, Facturae), credit notes, EU VAT and GoBD audit manifests, DATEV/FEC journals, SEPA pain.001/pain.008 batches, camt.053 reconciliation, and EU late-payment dunning. Some validation tools run locally, while others call remote levelpdf.com endpoints.
+- [Nano Currency MCP Server](https://github.com/kilkelly/nano-currency-mcp-server) - MIT stdio MCP server that lets an agent send Nano (XNO), a feeless cryptocurrency, from one configured account, read account and block info over any Nano node RPC, and build x402 payment headers, with a per-transaction send cap that defaults to 0.01 XNO.
 
 ### Accounting-system MCP servers
 
