@@ -162,6 +162,7 @@ flowchart TB
 - [QuantEdge Labs MCP](https://github.com/Tomsabay/polymarket-quant-x402) - 托管的按次付费 MCP（x402，Base USDC），客户端为 MIT 开源，服务端代码不公开。金融能力包括 SEC XBRL 基本面、Form 4 内部人买入、CME FedWatch 与 Deribit 相对 Polymarket 的价差、Kalshi 与 Polymarket 跨所套利，以及永续合约资金费率。
 - [fundedthisweek-open-data](https://github.com/DPWonder/fundedthisweek-open-data) - 零依赖的 Python stdio MCP 服务器，提供经核验的美国 SEC EDGAR Form D 运营创业公司融资数据，剔除基金与 SPV 申报，并附企业域名校验、Form D/A 增量和 ATS 招聘计数。MCP 读取 fundedthisweek.com 上的每周预览数据，完整 CSV 需要付费。代码为 MIT 许可，数据集为 CC BY 4.0。
 - [AI K-Stock Data](https://github.com/na77tech-creator/aikstockdata) - 🇰🇷 免费的托管远程 MCP 服务器（无需 API key），提供韩国股票数据：KOSPI、KOSDAQ 与 KONEX 收盘后确认的数据（非实时行情），以及 DART 披露和财报。代码为 MIT 许可；公开数据采用需署名的非商业许可（aiksd-public-1.1）。
+- [Moon Catcher Wire](https://github.com/TEA-Core/mooncatcherwire-mcp) - 免费的托管远程 MCP 服务器（无需 API key），提供加密货币新闻：按 AI 市场影响评分排序的新闻、搜索、主题、AI 市场摘要和比特币信号。
 
 ### 官方券商与交易所 agent 工具包
 
