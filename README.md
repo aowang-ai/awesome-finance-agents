@@ -165,6 +165,7 @@ A finance agent is only as good as the data and tools it can call. This chapter 
 - [QuantEdge Labs MCP](https://github.com/Tomsabay/polymarket-quant-x402) - Hosted pay-per-call MCP (x402, Base USDC) with an MIT open-source client; the server code is proprietary. Its finance capabilities include SEC XBRL fundamentals, Form 4 insider buying, CME FedWatch and Deribit spreads versus Polymarket, Kalshi and Polymarket cross-venue arbitrage, and perpetual funding rates.
 - [fundedthisweek-open-data](https://github.com/DPWonder/fundedthisweek-open-data) - Zero-dependency Python stdio MCP server for verified U.S. SEC EDGAR Form D operating startup raises, with pooled fund and SPV filings stripped, verified company domains, Form D/A deltas, and ATS hiring counts. The MCP reads the weekly preview data from fundedthisweek.com; the full CSV requires payment. The code is MIT and the datasets are CC BY 4.0.
 - [AI K-Stock Data](https://github.com/na77tech-creator/aikstockdata) - 🇰🇷 Free hosted remote MCP server (no API key) for Korean equities: confirmed post-close data for KOSPI, KOSDAQ and KONEX, not real-time quotes, plus DART disclosures and earnings. The code is MIT; the public data uses a non-commercial attribution license (aiksd-public-1.1).
+- [Moon Catcher Wire](https://github.com/TEA-Core/mooncatcherwire-mcp) - Free hosted remote MCP server (no API key) for crypto news: stories ranked by AI market-impact score, search, topics, an AI market digest and Bitcoin signals.
 
 ### Official broker and exchange agent kits
 
