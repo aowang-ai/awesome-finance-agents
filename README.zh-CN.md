@@ -560,6 +560,7 @@ AML/KYC、反欺诈分诊、尽调、ESG 审查，以及挡在不可逆动作（
 - [llm-agent-trader](https://github.com/jason8745/llm-agent-trader) - 由 LLM 做交易决策的回测系统，FastAPI + Next.js 界面。
 - [vectorbt-backtesting-skills](https://github.com/marketcalls/vectorbt-backtesting-skills) - 编写和运行 VectorBT 回测的 agent skills（印度、美股、加密）。
 - [thuztra-checks](https://github.com/thuztra/thuztra-checks) - 回测过拟合检验（概率夏普比率、去偏夏普比率、PBO、White 现实检验），智能体可通过 MCP 调用，每项检验单独报告。
+- [PhotonTest](https://github.com/photon-research/photontest) - 带 MCP 服务器的本地组合回测工具；拒绝直接引用未来价格的规则，多个策略在同一账户中运行。
 
 ### 踩坑提示
 
