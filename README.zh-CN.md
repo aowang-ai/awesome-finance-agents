@@ -162,6 +162,12 @@ flowchart TB
 - [QuantEdge Labs MCP](https://github.com/Tomsabay/polymarket-quant-x402) - 托管的按次付费 MCP（x402，Base USDC），客户端为 MIT 开源，服务端代码不公开。金融能力包括 SEC XBRL 基本面、Form 4 内部人买入、CME FedWatch 与 Deribit 相对 Polymarket 的价差、Kalshi 与 Polymarket 跨所套利，以及永续合约资金费率。
 - [fundedthisweek-open-data](https://github.com/DPWonder/fundedthisweek-open-data) - 零依赖的 Python stdio MCP 服务器，提供经核验的美国 SEC EDGAR Form D 运营创业公司融资数据，剔除基金与 SPV 申报，并附企业域名校验、Form D/A 增量和 ATS 招聘计数。MCP 读取 fundedthisweek.com 上的每周预览数据，完整 CSV 需要付费。代码为 MIT 许可，数据集为 CC BY 4.0。
 - [AI K-Stock Data](https://github.com/na77tech-creator/aikstockdata) - 🇰🇷 免费的托管远程 MCP 服务器（无需 API key），提供韩国股票数据：KOSPI、KOSDAQ 与 KONEX 收盘后确认的数据（非实时行情），以及 DART 披露和财报。代码为 MIT 许可；公开数据采用需署名的非商业许可（aiksd-public-1.1）。
+- [Moon Catcher Wire](https://github.com/TEA-Core/mooncatcherwire-mcp) - 免费的托管远程 MCP 服务器（无需 API key），提供加密货币新闻：按 AI 市场影响评分排序的新闻、搜索、主题和 AI 市场摘要。该仓库是托管服务器的说明页，没有许可证。
+- [us-stock-mcp](https://github.com/finquest-kr/us-stock-mcp) - 免费托管的只读 MCP 服务器（无需 API key），覆盖美股与 ETF 的 SEC 财务报表、分部收入、估值历史和 N-PORT 持仓，并附 MIT 许可的 Skill 与 CLI，用于反推股价所隐含的增长率；服务器代码为专有，返回结果为韩文。
+- [korea-stock-mcp](https://github.com/finquest-kr/korea-stock-mcp) - 🇰🇷 免费托管的只读 MCP 服务器（无需 API key），覆盖 KOSPI 与 KOSDAQ 公司，可引用公司在 DART 公告中对业绩变动给出的原因，并附 MIT 许可的 Skill 与 CLI，用于反推市场隐含增长率；服务器代码为专有，返回结果为韩文。
+- [PNL trader kit](https://github.com/0motionguy/pnl-trader-kit) - 面向 PNL 托管 MCP 服务器的 MIT 示例、插件与技能，让智能体知道哪些具名交易者在 Hyperliquid 某个市场做多或做空、memecoin 交易者的排名，以及仓位大小与盈亏；读取类工具无需 API key，服务端代码不公开，交易类工具只返回由用户自己钱包签名的交易。
+- [GovFiling x402](https://github.com/jimmyhype/govfiling-mcp-client) - MIT 许可的 stdio 桥接、CLI 与 SDK，对接 GovFiling 托管的远程 MCP 服务器，覆盖 SEC EDGAR 申报与 XBRL 数据、USAspending 联邦拨款与合同、联邦公报规则、openFDA 召回、欧盟 TED 招标，以及基于 OFAC SDN 名单的供应商筛查；健康检查、样例与工具发现调用免费，查询按次以 x402 USDC 付费或使用预付密钥。
+- [Nano Currency MCP Server](https://github.com/kilkelly/nano-currency-mcp-server) - MIT 许可的 stdio MCP 服务器，让 agent 从一个配置好的账户发送 Nano (XNO)（一种免手续费的加密货币），通过 Nano 节点 RPC 读取账户和区块信息，并生成 x402 支付请求头；单笔发送上限默认 0.01 XNO。
 
 ### 官方券商与交易所 agent 工具包
 
@@ -402,6 +408,7 @@ flowchart TB
 - [au-gst-invoice-validator](https://github.com/jeremy665/au-gst-invoice-validator) - MIT 命令行工具和 Node.js 模块，用于澳大利亚 ABN 校验和 GST 发票检查，包括同时含应税与免税金额的账单。
 - [setsuzei](https://github.com/ozko00/setsuzei) - MIT MCP 服务器、CLI 和 agent skill，为自由职业者和有副业收入的人估算日本所得税和住民税，包括故乡税（ふるさと納税）上限以及 iDeCo、青色申报扣除的减税效果，税率引用日本国税厅页面。本地 stdio 运行，无需 API key，不联网；结果为估算值。
 - [levelpdf-mcp](https://github.com/francis-lhj1994/levelpdf-mcp) - MIT 许可的 MCP 服务器，覆盖欧盟 EN 16931 电子发票（XRechnung、Factur-X PDF/A-3b、Peppol UBL、KSeF、FatturaPA、Facturae）、红字冲销发票、欧盟增值税与 GoBD 审计清单、DATEV/FEC 分录、SEPA pain.001/pain.008 批次、camt.053 银行对账及欧盟逾期利息计算。部分校验工具在本地运行，其余调用远程 levelpdf.com 端点。
+- [PolyHype Tax Checker](https://github.com/jimmyhype/polyhype-tax-checker) - MIT 许可、零依赖的本地 Node.js CLI 与库，用于 Polymarket 与 Hyperliquid 的加密税务准备：核验 Polymarket 的 SPLIT、MERGE、REDEEM 事件与以 0 美元到期的亏损仓位，并按日或按月把 Hyperliquid 每小时资金费汇总为分开的收入总额与支出总额，同时保留原始逐小时记录以备审计。另有可选的托管 CSV 导出服务，需付费解锁。
 
 ### 会计系统 MCP
 
@@ -440,6 +447,8 @@ AML/KYC、反欺诈分诊、尽调、ESG 审查，以及挡在不可逆动作（
 - [eu-dora-roi-xbrl-csv-validator-mcp](https://github.com/xiaomo945/eu-dora-roi-xbrl-csv-validator-mcp) - MIT 许可的 Node.js MCP 服务器，在向监管机构提交前离线预检欧盟 DORA 信息登记表（xBRL-CSV）报告包。
 - [Viper402](https://github.com/viper402dev/viper402) - MIT 许可的 Solana 与 Base 交易 agent 交易前安全闸门：返回 SAFE/CAUTION/BLOCK 判定的代币预检、持仓风险检查、可识别资产盗取与权限接管指令的签名前交易模拟，以及在判定为 BLOCK 时拒绝构建的安全兑换构建器；提供 REST API、stdio MCP 服务器（`viper402-mcp`）、托管 MCP 端点与 TypeScript SDK，按次以 x402 USDC 付费，并有可选免费额度。
 - [Bitpont Agent Benchmark](https://github.com/bitpont/agent-benchmark) - MIT 示例仓库，演示通过 Bitpont MCP 进行托管的工作流输入 schema 校验。它检查提议的工具输入，不执行步骤，也不给 agent 打分，并把提议的输入发送给 Bitpont。
+- [us-compliance-validator-mcp](https://github.com/xiaomo945/us-compliance-validator-mcp) - MIT 许可的 Node.js MCP 服务器，可在本地通过 stdio 运行或使用托管端点，用于校验美国 IFTA 燃油税、OSHA 工伤上报和 W-2 薪酬税务文件格式；托管端点有每日免费额度，并提供可选的月度付费档位。
+- [ExitShield x402](https://github.com/jimmyhype/exitshield-agent-guardrails) - MIT 许可的 Solana 与 Base 交易前代币退出风险检查，提供 ElizaOS、Solana Agent Kit 与 Coinbase AgentKit 插件，以及 stdio 桥接和托管远程 MCP 端点，检查链上代币扩展、代理与所有权设置和流动性池储备，并返回 Ed25519 签名的证明；审计有每日免费额度，超出后以 x402 USDC 按次付费或使用预付额度。
 
 ### 踩坑提示
 
