@@ -440,6 +440,7 @@ AML/KYC、反欺诈分诊、尽调、ESG 审查，以及挡在不可逆动作（
 - [eu-dora-roi-xbrl-csv-validator-mcp](https://github.com/xiaomo945/eu-dora-roi-xbrl-csv-validator-mcp) - MIT 许可的 Node.js MCP 服务器，在向监管机构提交前离线预检欧盟 DORA 信息登记表（xBRL-CSV）报告包。
 - [Viper402](https://github.com/viper402dev/viper402) - MIT 许可的 Solana 与 Base 交易 agent 交易前安全闸门：返回 SAFE/CAUTION/BLOCK 判定的代币预检、持仓风险检查、可识别资产盗取与权限接管指令的签名前交易模拟，以及在判定为 BLOCK 时拒绝构建的安全兑换构建器；提供 REST API、stdio MCP 服务器（`viper402-mcp`）、托管 MCP 端点与 TypeScript SDK，按次以 x402 USDC 付费，并有可选免费额度。
 - [Bitpont Agent Benchmark](https://github.com/bitpont/agent-benchmark) - MIT 示例仓库，演示通过 Bitpont MCP 进行托管的工作流输入 schema 校验。它检查提议的工具输入，不执行步骤，也不给 agent 打分，并把提议的输入发送给 Bitpont。
+- [ExitShield x402](https://github.com/jimmyhype/exitshield-agent-guardrails) - MIT 许可的交易前代币退出风险护栏（含 ElizaOS、Solana Agent Kit 与 Coinbase AgentKit 插件），配套托管 Streamable HTTP MCP 与 x402 审计端点（`exitshield-x402.hype-support.workers.dev/mcp`），通过确定性链上 RPC 检查 Solana SPL/Token-2022 扩展权限与 Base ERC-1967 代理、所有权及 Uniswap V2/Aerodrome 池流动性，返回 Ed25519 签名证明；提供每日免费沙盒，付费审计支持 Base/Polygon/Solana x402 USDC。
 
 ### 踩坑提示
 
