@@ -186,6 +186,7 @@ A finance agent is only as good as the data and tools it can call. This chapter 
 - [longbridge-terminal](https://github.com/longbridge/longbridge-terminal) - Official Longbridge CLI covering every Longbridge OpenAPI endpoint for HK/US quotes, options, positions, and orders, built for agent tool calls, with a TUI. (live)
 - [longbridge-mcp](https://github.com/longbridge/longbridge-mcp) - Official Longbridge MCP with 164 tools for HK/US quotes, options, orders, fundamentals, analyst ratings, and calendars over a hosted OAuth 2.1 endpoint. (live)
 - [longbridge/skills](https://github.com/longbridge/skills) - Official Longbridge agent skills (13) for market data, technical analysis, fundamentals, portfolio, and earnings, for Claude Code and Codex.
+- [Quantplay](https://github.com/quantplay/skills) - 🇮🇳 Official Quantplay skill and hosted MCP server for reading accounts at 10+ Indian brokers, including Zerodha, Upstox, Angel One, and Kotak: positions, holdings, orders, margins, P&L, and option chains behind one OAuth sign-in.
 
 ### Skills packs
 

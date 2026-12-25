@@ -183,6 +183,7 @@ flowchart TB
 - [longbridge-terminal](https://github.com/longbridge/longbridge-terminal) - 长桥官方 CLI，覆盖全部 Longbridge OpenAPI：港美股行情、期权、持仓与下单，面向 agent 工具调用，附 TUI。(live)
 - [longbridge-mcp](https://github.com/longbridge/longbridge-mcp) - 长桥官方 MCP，164 个工具，经 OAuth 2.1 托管端点提供港美股行情、期权、下单、基本面、分析师评级与日历。(live)
 - [longbridge/skills](https://github.com/longbridge/skills) - 长桥官方 agent skills（13 个）：行情、技术分析、基本面、持仓与财报等，支持 Claude Code 与 Codex。
+- [Quantplay](https://github.com/quantplay/skills) - 🇮🇳 Quantplay 官方 skill 与托管 MCP：一次 OAuth 登录，即可读取 Zerodha、Upstox、Angel One、Kotak 等 10 多家印度券商账户的持仓、订单、保证金、盈亏与期权链。
 
 ### Skills 包
 
