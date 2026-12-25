@@ -323,6 +323,7 @@ flowchart TB
 - [kalshi-trading-bot-cli](https://github.com/OctagonAI/kalshi-trading-bot-cli) - Kalshi 交易 CLI：研究市场、估算概率并下单。(sim/live)
 - [rizonmarkets/claude-trading-bot](https://github.com/rizonmarkets/claude-trading-bot) - 面向 Claude Code 的 MIT 纸面做市入门项目，自动开通 Rizon 预测交易所模拟账户、无需注册，并在 50/50 订单簿上双边报价；远程 MCP 位于 rizon.markets。(sim)
 - [vutantai95/polyedge-cli](https://github.com/vutantai95/polyedge-cli) - 零依赖 Python CLI 与 Agent Skill，用于 Polymarket/Kalshi 二元 EV、含滑点分数凯利仓位、多结果荷兰账本核对与跨平台价差分析。(sim)
+- [sharp-poly-cli](https://github.com/adityawirawan002/sharp-poly-cli) - 零依赖 MIT Node.js CLI 与 stdio MCP 服务器，用于 Polymarket 鲸鱼成交扫描、多钱包共振识别、UMA 乐观预言机争议监控、订单簿 VWAP/凯利仓位计算与本地 EIP-712 CLOB V2 签名下单（默认 dry-run）。(sim/live)
 
 ### 券商桥与执行底座
 
