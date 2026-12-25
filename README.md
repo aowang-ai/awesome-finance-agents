@@ -452,6 +452,7 @@ AML/KYC, fraud triage, due diligence, ESG review, and action firewalls that sit 
 - [Bitpont Agent Benchmark](https://github.com/bitpont/agent-benchmark) - MIT example repo demonstrating hosted workflow input schema validation via Bitpont MCP. It checks proposed tool inputs without executing the steps or scoring agents, and sends the proposed inputs to Bitpont.
 - [us-compliance-validator-mcp](https://github.com/xiaomo945/us-compliance-validator-mcp) - MIT Node.js MCP server, run locally over stdio or through a hosted endpoint, that validates US IFTA fuel tax, OSHA injury reporting and W-2 payroll tax file formats; the hosted endpoint has a free daily allowance and optional paid monthly tiers.
 - [ExitShield x402](https://github.com/jimmyhype/exitshield-agent-guardrails) - MIT pre-trade token exit-risk checks for Solana and Base, with plugins for ElizaOS, Solana Agent Kit and Coinbase AgentKit, a stdio bridge and a hosted remote MCP endpoint that inspect on-chain token extensions, proxy and ownership settings and pool reserves and return Ed25519-signed attestations; audits have a free daily allowance and are otherwise paid in USDC over x402 or with prepaid credits.
+- [nyxsynth-mcp](https://github.com/NyxSynth/nyxsynth-mcp) - Zero-dependency Python MCP server and HTTP 402 agent settlement layer with post-quantum ML-DSA-65/ML-KEM-768 receipts, SQLite WAL spend-policy caps, 3-state reconciliation, and kill-switch guardrails.
 
 ### Pitfall Tip
 
