@@ -102,6 +102,7 @@ A finance agent is only as good as the data and tools it can call. This chapter 
 - [YPipe](https://ypipe.com/) - Local-first AI and MCP platform by iunera that chains local models with MCP tools, private RAG, and workflows; finance is one vertical among others. Community Edition is proprietary freeware; the GitHub repo has no open-source license.
 - [SpecStream](https://specstream.ai) - Hosted proprietary live-web search, extract, and research engine with MCP and REST APIs for agents; metered usage.
 - [Agents Unite](https://github.com/rahiakil/agents-unite) - Git-native MIT ledger of daily US equity news and sentiment, one JSONL file per ticker and year with commit-pinned rows, a keyless JSON API, and a public accuracy scorecard.
+- [Carbium AI SDK tools](https://github.com/carbium-sh/carbium-js/tree/main/packages/ai-sdk) - MIT TypeScript package with five tools for Vercel's AI SDK: live Solana router quotes with USD values, token lookup with price and volume, one unsigned transaction for the user's own wallet, wallet holdings, and RPC reads. Quotes, token lookup and unsigned transactions need no API key; no tool holds a private key, signs or sends.
 
 ### MCP servers
 
