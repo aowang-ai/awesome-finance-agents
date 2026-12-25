@@ -171,6 +171,7 @@ A finance agent is only as good as the data and tools it can call. This chapter 
 - [PNL trader kit](https://github.com/0motionguy/pnl-trader-kit) - MIT examples, plugin and skill for PNL's hosted MCP server, which tells an agent which named traders are long or short a Hyperliquid market and how memecoin traders rank, with position sizes and profit; the read tools need no API key, the server code is proprietary, and trade tools only return transactions for the user's own wallet to sign.
 - [GovFiling x402](https://github.com/jimmyhype/govfiling-mcp-client) - MIT stdio bridge, CLI and SDK for GovFiling's hosted remote MCP server covering SEC EDGAR filings and XBRL facts, USAspending federal awards, Federal Register rules, openFDA recalls, EU TED tenders and OFAC SDN vendor screening; health, sample and tool discovery calls are free, and queries are paid per call in USDC over x402 or with a prepaid key.
 - [Nano Currency MCP Server](https://github.com/kilkelly/nano-currency-mcp-server) - MIT stdio MCP server that lets an agent send Nano (XNO), a feeless cryptocurrency, from one configured account, read account and block info over a Nano node RPC, and build x402 payment headers, with a per-transaction send cap that defaults to 0.01 XNO.
+- [martllm-claude-plugin](https://github.com/AL-Global-Org/martllm-claude-plugin) - MCP server and MIT plugin for paid media models that quotes the maximum cost of a call before running it, so a chart-render or narration batch is priced before it spends.
 
 ### Official broker and exchange agent kits
 
