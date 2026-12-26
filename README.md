@@ -524,6 +524,7 @@ Measure research QA, trading decisions, safety, and live arena performance. With
 - [DeepFund](https://github.com/HKUSTDial/DeepFund) - NeurIPS'25 pilot for fund-investment style agent evaluation.
 - [QuantCode-Bench](https://github.com/LimexAILab/QuantCode-Bench) - Benchmark for executable algorithmic trading code generation.
 - [TwinMarket](https://github.com/FreedomIntelligence/TwinMarket) - LLM-driven market simulation for agent interaction studies.
+- [Tronergy agent-fee-cases](https://github.com/Tronergy/tronergy-packages/tree/main/examples/agent-fee-cases) - Offline MIT test set with a scorer: a wallet agent must choose to burn, rent, relay or buy nothing for a TRON fee. Published by an energy seller, [Tronergy](https://tronergy.io).
 
 ### Live arenas and public track records
 

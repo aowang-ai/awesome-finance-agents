@@ -521,6 +521,7 @@ AML/KYC、反欺诈分诊、尽调、ESG 审查，以及挡在不可逆动作（
 - [DeepFund](https://github.com/HKUSTDial/DeepFund) - NeurIPS'25 基金投资风格的 agent 评测试点。
 - [QuantCode-Bench](https://github.com/LimexAILab/QuantCode-Bench) - 可执行算法交易代码生成基准。
 - [TwinMarket](https://github.com/FreedomIntelligence/TwinMarket) - 用于研究 agent 交互的 LLM 驱动市场仿真。
+- [Tronergy agent-fee-cases](https://github.com/Tronergy/tronergy-packages/tree/main/examples/agent-fee-cases) - 面向钱包智能体的离线测试集（MIT，附评分脚本）：支付 TRON 手续费时，智能体须判断应燃烧 TRX、租用能量、使用代付中继，还是什么都不买。由能量销售方 [Tronergy](https://tronergy.io) 发布。
 
 ### 实盘竞技场与公开战绩
 
