@@ -169,6 +169,7 @@ flowchart TB
 - [PNL trader kit](https://github.com/0motionguy/pnl-trader-kit) - 面向 PNL 托管 MCP 服务器的 MIT 示例、插件与技能，让智能体知道哪些具名交易者在 Hyperliquid 某个市场做多或做空、memecoin 交易者的排名，以及仓位大小与盈亏；读取类工具无需 API key，服务端代码不公开，交易类工具只返回由用户自己钱包签名的交易。
 - [GovFiling x402](https://github.com/jimmyhype/govfiling-mcp-client) - MIT 许可的 stdio 桥接、CLI 与 SDK，对接 GovFiling 托管的远程 MCP 服务器，覆盖 SEC EDGAR 申报与 XBRL 数据、USAspending 联邦拨款与合同、联邦公报规则、openFDA 召回、欧盟 TED 招标，以及基于 OFAC SDN 名单的供应商筛查；健康检查、样例与工具发现调用免费，查询按次以 x402 USDC 付费或使用预付密钥。
 - [Nano Currency MCP Server](https://github.com/kilkelly/nano-currency-mcp-server) - MIT 许可的 stdio MCP 服务器，让 agent 从一个配置好的账户发送 Nano (XNO)（一种免手续费的加密货币），通过 Nano 节点 RPC 读取账户和区块信息，并生成 x402 支付请求头；单笔发送上限默认 0.01 XNO。
+- [TxGuard](https://github.com/idioma/txguard) - MIT 许可的远程 Streamable HTTP MCP 服务器及 REST/A2A 链上安全防火墙，覆盖 6 条 EVM 链与 Solana，在智能体签名前执行交易模拟、EIP-712 签名筛查与代币蜜罐/授权风险检测并返回 EIP-191 签名判定；基础检测免费且无需 API key，完整取证与批量报告通过 x402 在 Base 链上按次以 USDC 付费。
 
 ### 官方券商与交易所 agent 工具包
 
