@@ -99,6 +99,7 @@ flowchart TB
 - [YPipe](https://ypipe.com/) - iunera 的本地优先 AI 与 MCP 平台：把本地模型与 MCP 工具、私有 RAG 和工作流串起来，金融是其中一类场景。Community Edition 为专有免费软件；GitHub 仓库没有开源许可证。
 - [SpecStream](https://specstream.ai) - 托管的专有实时网页搜索、抽取与研究引擎，提供面向 agent 的 MCP 与 REST API；按用量计费。
 - [Agents Unite](https://github.com/rahiakil/agents-unite) - 基于 Git 的 MIT 许可美股每日新闻与情绪账本，按股票和年份存为 JSONL，每行可追溯到对应 commit，提供免 key 的 JSON API 和公开的准确率记分卡。
+- [Carbium AI SDK tools](https://github.com/carbium-sh/carbium-js/tree/main/packages/ai-sdk) - MIT 许可的 TypeScript 包，为 Vercel AI SDK 提供工具：带美元价值的 Solana 实时路由报价、代币查询（价格与成交量）、为用户自己的钱包生成一笔未签名交易、钱包持仓，以及 RPC 读取。报价、代币查询和未签名交易无需 API key；所有工具都不持有私钥，不签名，也不发送交易。
 
 ### MCP 服务器
 
@@ -183,6 +184,7 @@ flowchart TB
 - [longbridge-terminal](https://github.com/longbridge/longbridge-terminal) - 长桥官方 CLI，覆盖全部 Longbridge OpenAPI：港美股行情、期权、持仓与下单，面向 agent 工具调用，附 TUI。(live)
 - [longbridge-mcp](https://github.com/longbridge/longbridge-mcp) - 长桥官方 MCP，164 个工具，经 OAuth 2.1 托管端点提供港美股行情、期权、下单、基本面、分析师评级与日历。(live)
 - [longbridge/skills](https://github.com/longbridge/skills) - 长桥官方 agent skills（13 个）：行情、技术分析、基本面、持仓与财报等，支持 Claude Code 与 Codex。
+- [Quantplay](https://github.com/quantplay/skills) - 🇮🇳 Quantplay 官方 skill 与托管只读 MCP：一次 OAuth 登录，即可读取 Zerodha、Upstox、Angel One、Kotak 等 10 多家印度券商账户的持仓、持有证券、订单、保证金、盈亏与期权链，不能下单。
 
 ### Skills 包
 
@@ -245,7 +247,7 @@ flowchart TB
 - [hunter-community](https://github.com/agentpit-io/hunter-community) - 🇨🇳 自托管多 agent 投研终端，覆盖 A/港/美股：选股器、个股深度分析、自选与持仓管理，使用自己的模型 key。
 - [folio](https://github.com/helsome/folio) - 本地优先的 AI 投研工作台：证据化投资论点、组合风险分析与 Pi agent 副驾驶。
 - [OpenAlpha](https://github.com/alex2loop/openalpha) - 自托管 AI 投研助手，覆盖美股、越南股票、ETF、黄金与加密货币：多空委员会在每条建议前辩论，每个数字标注来源，前瞻战绩记录评估历史判断，未经批准绝不下单。
-- [Gloom](https://github.com/gloom-sh/gloomberb) - MIT 许可的投研终端（命令行、桌面或浏览器），提供类 Bloomberg 功能代码、AI 助手，以及可供 Claude Code、Codex、Cursor 查询行情、公告、电话会纪要与期权数据的 MCP 接口；行情数据来自托管服务，提供免费档，MCP 工具需付费方案。
+- [Gloom](https://github.com/gloom-sh/gloomberb) - MIT 许可的投研应用（命令行、桌面或浏览器），提供键盘功能代码、AI 助手，以及可供 Claude Code、Codex、Cursor 查询行情、公告、电话会纪要与期权数据的 MCP 接口；行情数据来自托管服务；免费账户每天可调用 MCP 50 次（延迟数据），付费方案提供实时数据和更多工具。
 
 ### 踩坑提示
 
@@ -323,6 +325,7 @@ flowchart TB
 - [kalshi-trading-bot-cli](https://github.com/OctagonAI/kalshi-trading-bot-cli) - Kalshi 交易 CLI：研究市场、估算概率并下单。(sim/live)
 - [rizonmarkets/claude-trading-bot](https://github.com/rizonmarkets/claude-trading-bot) - 面向 Claude Code 的 MIT 纸面做市入门项目，自动开通 Rizon 预测交易所模拟账户、无需注册，并在 50/50 订单簿上双边报价；远程 MCP 位于 rizon.markets。(sim)
 - [vutantai95/polyedge-cli](https://github.com/vutantai95/polyedge-cli) - 零依赖 Python CLI 与 Agent Skill，用于 Polymarket/Kalshi 二元 EV、含滑点分数凯利仓位、多结果荷兰账本核对与跨平台价差分析。(sim)
+- [sharp-poly-cli](https://github.com/adityawirawan002/sharp-poly-cli) - 零依赖 MIT Node.js CLI 与 stdio MCP 服务器，用于 Polymarket 鲸鱼成交扫描、多钱包共振识别、UMA 乐观预言机争议监控、订单簿 VWAP/凯利仓位计算与本地 EIP-712 CLOB V2 签名下单（默认 dry-run）。
 
 ### 券商桥与执行底座
 
@@ -560,6 +563,7 @@ AML/KYC、反欺诈分诊、尽调、ESG 审查，以及挡在不可逆动作（
 - [llm-agent-trader](https://github.com/jason8745/llm-agent-trader) - 由 LLM 做交易决策的回测系统，FastAPI + Next.js 界面。
 - [vectorbt-backtesting-skills](https://github.com/marketcalls/vectorbt-backtesting-skills) - 编写和运行 VectorBT 回测的 agent skills（印度、美股、加密）。
 - [thuztra-checks](https://github.com/thuztra/thuztra-checks) - 回测过拟合检验（概率夏普比率、去偏夏普比率、PBO、White 现实检验），智能体可通过 MCP 调用，每项检验单独报告。
+- [PhotonTest](https://github.com/photon-research/photontest) - 带 MCP 服务器的本地组合回测工具；拒绝直接引用未来价格的规则，多个策略在同一账户中运行。
 
 ### 踩坑提示
 

@@ -102,6 +102,7 @@ A finance agent is only as good as the data and tools it can call. This chapter 
 - [YPipe](https://ypipe.com/) - Local-first AI and MCP platform by iunera that chains local models with MCP tools, private RAG, and workflows; finance is one vertical among others. Community Edition is proprietary freeware; the GitHub repo has no open-source license.
 - [SpecStream](https://specstream.ai) - Hosted proprietary live-web search, extract, and research engine with MCP and REST APIs for agents; metered usage.
 - [Agents Unite](https://github.com/rahiakil/agents-unite) - Git-native MIT ledger of daily US equity news and sentiment, one JSONL file per ticker and year with commit-pinned rows, a keyless JSON API, and a public accuracy scorecard.
+- [Carbium AI SDK tools](https://github.com/carbium-sh/carbium-js/tree/main/packages/ai-sdk) - MIT TypeScript package with tools for Vercel's AI SDK: live Solana router quotes with USD values, token lookup with price and volume, one unsigned transaction for the user's own wallet, wallet holdings, and RPC reads. Quotes, token lookup and unsigned transactions need no API key; no tool holds a private key, signs or sends.
 
 ### MCP servers
 
@@ -186,6 +187,7 @@ A finance agent is only as good as the data and tools it can call. This chapter 
 - [longbridge-terminal](https://github.com/longbridge/longbridge-terminal) - Official Longbridge CLI covering every Longbridge OpenAPI endpoint for HK/US quotes, options, positions, and orders, built for agent tool calls, with a TUI. (live)
 - [longbridge-mcp](https://github.com/longbridge/longbridge-mcp) - Official Longbridge MCP with 164 tools for HK/US quotes, options, orders, fundamentals, analyst ratings, and calendars over a hosted OAuth 2.1 endpoint. (live)
 - [longbridge/skills](https://github.com/longbridge/skills) - Official Longbridge agent skills (13) for market data, technical analysis, fundamentals, portfolio, and earnings, for Claude Code and Codex.
+- [Quantplay](https://github.com/quantplay/skills) - 🇮🇳 Official Quantplay skill and hosted read-only MCP server for reading accounts at 10+ Indian brokers, including Zerodha, Upstox, Angel One, and Kotak: positions, holdings, orders, margins, P&L, and option chains behind one OAuth sign-in. It cannot place orders.
 
 ### Skills packs
 
@@ -248,7 +250,7 @@ Research agents read filings, transcripts, news, and data rooms, then produce so
 - [hunter-community](https://github.com/agentpit-io/hunter-community) - 🇨🇳 Self-hosted multi-agent research terminal for A/HK/US equities: screener, stock deep dives, watchlists, and holdings, with your own model key.
 - [folio](https://github.com/helsome/folio) - Local-first AI investment research workbench with evidence-backed theses, portfolio risk, and a Pi agent copilot.
 - [OpenAlpha](https://github.com/alex2loop/openalpha) - Self-hosted AI investment research assistant for US and Vietnam stocks, ETFs, gold, and crypto: a bull/bear council debates each suggestion, every figure cites its source, a forward track record grades past calls, and nothing trades without approval.
-- [Gloom](https://github.com/gloom-sh/gloomberb) - MIT-licensed research terminal (terminal, desktop or browser) with Bloomberg-style function codes, an AI assistant, and an MCP surface that lets Claude Code, Codex or Cursor query its quotes, filings, transcripts and options data; market data comes from a hosted service with a free tier, and the MCP tools need a paid plan.
+- [Gloom](https://github.com/gloom-sh/gloomberb) - MIT-licensed market research app (command line, desktop or browser) with keyboard function codes, an AI assistant, and an MCP surface that lets Claude Code, Codex or Cursor query its quotes, filings, transcripts and options data; market data comes from a hosted service, where a free account can call the MCP server 50 times a day on delayed data and paid plans add live data and more tools.
 
 ### Pitfall Tip
 
@@ -326,6 +328,7 @@ From signal to order: position sizing, risk budgets, broker/exchange connectors,
 - [kalshi-trading-bot-cli](https://github.com/OctagonAI/kalshi-trading-bot-cli) - CLI that researches Kalshi markets, estimates probabilities, and places trades. (sim/live)
 - [rizonmarkets/claude-trading-bot](https://github.com/rizonmarkets/claude-trading-bot) - MIT paper market-making starter for Claude Code that auto-opens a simulated Rizon prediction-exchange account with no signup and quotes 50/50 books; the remote MCP lives at rizon.markets. (sim)
 - [vutantai95/polyedge-cli](https://github.com/vutantai95/polyedge-cli) - Zero-dependency Python CLI and Agent Skill for Polymarket/Kalshi binary EV, slippage-adjusted fractional Kelly sizing, multi-outcome Dutch-book checks, and cross-venue spread analysis. (sim)
+- [sharp-poly-cli](https://github.com/adityawirawan002/sharp-poly-cli) - Zero-dependency MIT Node.js CLI and stdio MCP server for Polymarket whale-print scanning, multi-wallet cluster detection, UMA Optimistic Oracle dispute monitoring, orderbook VWAP/Kelly sizing, and local EIP-712 CLOB V2 order signing (dry-run by default).
 
 ### Broker bridges and execution substrates
 
@@ -563,6 +566,7 @@ Finance-specific reliability layer: point-in-time data, look-ahead bias control,
 - [llm-agent-trader](https://github.com/jason8745/llm-agent-trader) - Backtesting system where an LLM makes the trade decisions, with FastAPI and Next.js UI.
 - [vectorbt-backtesting-skills](https://github.com/marketcalls/vectorbt-backtesting-skills) - Agent skills for writing and running VectorBT backtests (India, US, crypto).
 - [thuztra-checks](https://github.com/thuztra/thuztra-checks) - Overfitting checks (Probabilistic and Deflated Sharpe Ratio, PBO, White's Reality Check) that coding agents call over MCP, each reported on its own.
+- [PhotonTest](https://github.com/photon-research/photontest) - Local portfolio backtester with an MCP server; it refuses rules that directly ask for future prices and runs many strategies in one shared account.
 
 ### Pitfall Tip
 
