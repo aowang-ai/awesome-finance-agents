@@ -451,6 +451,7 @@ AML/KYC、反欺诈分诊、尽调、ESG 审查，以及挡在不可逆动作（
 - [Viper402](https://github.com/viper402dev/viper402) - MIT 许可的 Solana 与 Base 交易 agent 交易前安全闸门：返回 SAFE/CAUTION/BLOCK 判定的代币预检、持仓风险检查、可识别资产盗取与权限接管指令的签名前交易模拟，以及在判定为 BLOCK 时拒绝构建的安全兑换构建器；提供 REST API、stdio MCP 服务器（`viper402-mcp`）、托管 MCP 端点与 TypeScript SDK，按次以 x402 USDC 付费，并有可选免费额度。
 - [Bitpont Agent Benchmark](https://github.com/bitpont/agent-benchmark) - MIT 示例仓库，演示通过 Bitpont MCP 进行托管的工作流输入 schema 校验。它检查提议的工具输入，不执行步骤，也不给 agent 打分，并把提议的输入发送给 Bitpont。
 - [us-compliance-validator-mcp](https://github.com/xiaomo945/us-compliance-validator-mcp) - MIT 许可的 Node.js MCP 服务器，可在本地通过 stdio 运行或使用托管端点，用于校验美国 IFTA 燃油税、OSHA 工伤上报和 W-2 薪酬税务文件格式；托管端点有每日免费额度，并提供可选的月度付费档位。
+- [b2b-einvoice-compliance-api-sdk](https://github.com/xiaomo945/b2b-einvoice-compliance-api-sdk) - MIT 开源 Node.js、Python 与 n8n SDK，配套无状态 Cloudflare Workers REST 及 Streamable-HTTP MCP 合规校验边缘 API（`https://b2b-einvoice-compliance-api.f76560453.workers.dev`，`POST /mcp`，免注册每日 20 次免费沙盒），支持零 PII 确定性校验 Peppol BIS 3.0 / EN 16931 / XRechnung 3.0 XML、欧盟 CBAM XML、94 字节 NACHA ACH 文件与 W3C Sec-GPC 隐私头；另提供可选月度付费档位。
 - [ExitShield x402](https://github.com/jimmyhype/exitshield-agent-guardrails) - MIT 许可的 Solana 与 Base 交易前代币退出风险检查，提供 ElizaOS、Solana Agent Kit 与 Coinbase AgentKit 插件，以及 stdio 桥接和托管远程 MCP 端点，检查链上代币扩展、代理与所有权设置和流动性池储备，并返回 Ed25519 签名的证明；审计有每日免费额度，超出后以 x402 USDC 按次付费或使用预付额度。
 
 ### 踩坑提示
