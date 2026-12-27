@@ -614,6 +614,7 @@ AML/KYC、反欺诈分诊、尽调、ESG 审查，以及挡在不可逆动作（
 - [Awesome-FinLLMs](https://github.com/DataArcTech/Awesome-FinLLMs) - 金融大模型论文、模型与数据集清单。
 - [awesome-finance-ai-tools](https://github.com/tradingaihub/awesome-finance-ai-tools) - 每周复核的金融 MCP 服务器、agent skills 与 API 清单。
 - [awesome-quant-competitions](https://github.com/KonstantinRogozhkin/awesome-quant-competitions) - 官方来源的量化交易竞赛、金融机器学习基准、预测锦标赛、学生 Fellowship、面试备考与量化岗位目录。
+- [aiquantnav-guides](https://github.com/tomyin1314/aiquantnav-guides) - 🇨🇳 中英双语开源量化与 AI 金融指南（回测框架维护状态、A 股与全球行情接口、组合优化与金融 LLM Agent 对比），配套每日跟踪 GitHub 活跃度的开源量化目录。
 
 ## 贡献
 

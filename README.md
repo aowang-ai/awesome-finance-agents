@@ -617,6 +617,7 @@ Models, surveys, and neighboring lists that are useful context but not always "a
 - [Awesome-FinLLMs](https://github.com/DataArcTech/Awesome-FinLLMs) - Curated list of financial LLM papers, models, and datasets.
 - [awesome-finance-ai-tools](https://github.com/tradingaihub/awesome-finance-ai-tools) - Weekly re-verified list of finance MCP servers, agent skills and APIs.
 - [awesome-quant-competitions](https://github.com/KonstantinRogozhkin/awesome-quant-competitions) - Official-source directory of quantitative trading competitions, financial ML benchmarks, forecasting tournaments, student fellowships, interview prep, and quant job boards.
+- [aiquantnav-guides](https://github.com/tomyin1314/aiquantnav-guides) - 🇨🇳 Bilingual (EN/ZH) open-source quant & AI finance guides (backtesting maintenance status, China/global market data APIs, portfolio libraries, LLM trading agents) paired with a daily GitHub-tracked directory.
 
 ## Contributing
 
