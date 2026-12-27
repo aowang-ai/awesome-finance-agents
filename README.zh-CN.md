@@ -173,6 +173,7 @@ flowchart TB
 - [SearchApi MCP](https://www.searchapi.io/integrations/mcp) - SearchApi 官方托管的专有远程 MCP 服务器（Streamable HTTP），提供 agent 可调用的实时搜索工具，适合市场研究，例如 Google 网页与新闻、Bing News、Yahoo News、Google Trends、TradingView 代码搜索和 Polymarket 事件等；结果以 Markdown 返回。通过 OAuth 或 SearchApi 账户的 MCP token 连接。
 - [martllm-claude-plugin](https://github.com/AL-Global-Org/martllm-claude-plugin) - 面向付费媒体模型的 MCP 服务器与 MIT 插件，运行前先返回调用成本上限，让图表渲染或旁白批量任务在花钱前先定价。
 - [SwapRail](https://github.com/idioma/swaprail) - MIT 许可的远程 Streamable HTTP 与 stdio MCP 服务器及 REST API，通过 KyberSwap 聚合器为 10 条 EVM 链（Base、Arbitrum、Ethereum、Optimism、Polygon、BSC、Avalanche、Linea、Scroll、zkSync）提供非托管最优价格代币兑换报价、待签名交易 calldata、ERC-20 授权信息与可选 TxGuard 签名前安全预检；无需 API key，仅在链上成交时收取 0.15% 费用。
+- [solana-paper-trading-mcp](https://github.com/aidenrichtwitter-glitch/solana-paper-trading-mcp) - MIT 许可的示例与客户端配置，帮助 agent 接入托管的 OpenGrid MCP 服务器，用于免费的 Solana 模拟盘交易、模拟盘网格机器人和 Jupiter Perps devnet 模拟杠杆；列出工具和三个发现类工具无需密钥。(paper)
 
 ### 官方券商与交易所 agent 工具包
 
