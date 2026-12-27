@@ -176,6 +176,7 @@ A finance agent is only as good as the data and tools it can call. This chapter 
 - [SearchApi MCP](https://www.searchapi.io/integrations/mcp) - Official hosted proprietary remote MCP server (Streamable HTTP) from SearchApi with live search tools agents can call for market research, such as Google web and News, Bing News, Yahoo News, Google Trends, TradingView symbol search and Polymarket events, among other engines; results come back as Markdown. Connect over OAuth or with an MCP token from a SearchApi account.
 - [martllm-claude-plugin](https://github.com/AL-Global-Org/martllm-claude-plugin) - MCP server and MIT plugin for paid media models that quotes the maximum cost of a call before running it, so a chart-render or narration batch is priced before it spends.
 - [SwapRail](https://github.com/idioma/swaprail) - MIT remote Streamable HTTP and stdio MCP server plus REST API for non-custodial best-price EVM token swaps across 10 chains (Base, Arbitrum, Ethereum, Optimism, Polygon, BSC, Avalanche, Linea, Scroll, zkSync) via KyberSwap aggregator; returns quotes, ready-to-sign calldata, ERC-20 approvals, and optional TxGuard pre-sign safety checks with no API key (0.15% on-chain swap fee only on execution).
+- [FilingDelta](https://github.com/Filingdelta/langchain-filingdelta) - LangChain package and remote MCP server for cited cards on what changed in SEC filings, central-bank decisions and macro releases.
 
 ### Official broker and exchange agent kits
 
