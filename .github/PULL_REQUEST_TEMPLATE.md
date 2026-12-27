@@ -24,3 +24,4 @@ Project submissions are welcome! If this list has been useful to you, a Star bef
 - [ ] Not marketing, rebate, paid-signal, or "guaranteed return" content.
 - [ ] I updated both `README.md` and `README.zh-CN.md` (or explained below why not).
 - [ ] No star counts, version numbers, or marketing language.
+- [ ] I starred this repository before submitting. / 提交前已给本仓库点 Star。

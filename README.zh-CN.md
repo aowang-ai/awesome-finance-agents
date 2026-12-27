@@ -88,6 +88,7 @@ flowchart TB
 - [akshare](https://github.com/akfamily/akshare) - 🇨🇳 A 股与多市场数据工具包，常被当作 agent 的数据后端。
 - [a-stock-data](https://github.com/simonlin1212/a-stock-data) - 🇨🇳 面向 agent 与投研流程的高覆盖 A 股数据接口。
 - [edgartools](https://github.com/dgunning/edgartools) - 类型友好的 SEC EDGAR Python API：10-K/8-K、XBRL、13F、Form 3/4/5。
+- [chiefindex-open-panel](https://github.com/amosWeiskopf/chiefindex-open-panel) - 基于 SEC 披露的上市公司 CEO 任期开放数据集，数据采用 CC BY 4.0 许可，示例脚本采用 MIT 许可。
 - [MarS](https://github.com/microsoft/MarS) - 微软的金融市场仿真引擎，由生成式基础模型驱动。
 - [global-stock-data](https://github.com/simonlin1212/global-stock-data) - 面向编码 agent 的免鉴权美股数据 Skill：CBOE 期权希腊值、FINRA 卖空量、SEC 文件、选股器。
 - [stock-screener](https://github.com/xang1234/stock-screener) - 覆盖 12 个市场的 CANSLIM/Minervini 选股器，带 AI 研究聊天与 MCP 服务。
@@ -169,6 +170,9 @@ flowchart TB
 - [PNL trader kit](https://github.com/0motionguy/pnl-trader-kit) - 面向 PNL 托管 MCP 服务器的 MIT 示例、插件与技能，让智能体知道哪些具名交易者在 Hyperliquid 某个市场做多或做空、memecoin 交易者的排名，以及仓位大小与盈亏；读取类工具无需 API key，服务端代码不公开，交易类工具只返回由用户自己钱包签名的交易。
 - [GovFiling x402](https://github.com/jimmyhype/govfiling-mcp-client) - MIT 许可的 stdio 桥接、CLI 与 SDK，对接 GovFiling 托管的远程 MCP 服务器，覆盖 SEC EDGAR 申报与 XBRL 数据、USAspending 联邦拨款与合同、联邦公报规则、openFDA 召回、欧盟 TED 招标，以及基于 OFAC SDN 名单的供应商筛查；健康检查、样例与工具发现调用免费，查询按次以 x402 USDC 付费或使用预付密钥。
 - [Nano Currency MCP Server](https://github.com/kilkelly/nano-currency-mcp-server) - MIT 许可的 stdio MCP 服务器，让 agent 从一个配置好的账户发送 Nano (XNO)（一种免手续费的加密货币），通过 Nano 节点 RPC 读取账户和区块信息，并生成 x402 支付请求头；单笔发送上限默认 0.01 XNO。
+- [SearchApi MCP](https://www.searchapi.io/integrations/mcp) - SearchApi 官方托管的专有远程 MCP 服务器（Streamable HTTP），提供 agent 可调用的实时搜索工具，适合市场研究，例如 Google 网页与新闻、Bing News、Yahoo News、Google Trends、TradingView 代码搜索和 Polymarket 事件等；结果以 Markdown 返回。通过 OAuth 或 SearchApi 账户的 MCP token 连接。
+- [martllm-claude-plugin](https://github.com/AL-Global-Org/martllm-claude-plugin) - 面向付费媒体模型的 MCP 服务器与 MIT 插件，运行前先返回调用成本上限，让图表渲染或旁白批量任务在花钱前先定价。
+- [SwapRail](https://github.com/idioma/swaprail) - MIT 许可的远程 Streamable HTTP 与 stdio MCP 服务器及 REST API，通过 KyberSwap 聚合器为 10 条 EVM 链（Base、Arbitrum、Ethereum、Optimism、Polygon、BSC、Avalanche、Linea、Scroll、zkSync）提供非托管最优价格代币兑换报价、待签名交易 calldata、ERC-20 授权信息与可选 TxGuard 签名前安全预检；无需 API key，仅在链上成交时收取 0.15% 费用。
 
 ### 官方券商与交易所 agent 工具包
 
@@ -412,6 +416,7 @@ flowchart TB
 - [setsuzei](https://github.com/ozko00/setsuzei) - MIT MCP 服务器、CLI 和 agent skill，为自由职业者和有副业收入的人估算日本所得税和住民税，包括故乡税（ふるさと納税）上限以及 iDeCo、青色申报扣除的减税效果，税率引用日本国税厅页面。本地 stdio 运行，无需 API key，不联网；结果为估算值。
 - [levelpdf-mcp](https://github.com/francis-lhj1994/levelpdf-mcp) - MIT 许可的 MCP 服务器，覆盖欧盟 EN 16931 电子发票（XRechnung、Factur-X PDF/A-3b、Peppol UBL、KSeF、FatturaPA、Facturae）、红字冲销发票、欧盟增值税与 GoBD 审计清单、DATEV/FEC 分录、SEPA pain.001/pain.008 批次、camt.053 银行对账及欧盟逾期利息计算。部分校验工具在本地运行，其余调用远程 levelpdf.com 端点。
 - [PolyHype Tax Checker](https://github.com/jimmyhype/polyhype-tax-checker) - MIT 许可、零依赖的本地 Node.js CLI 与库，用于 Polymarket 与 Hyperliquid 的加密税务准备：核验 Polymarket 的 SPLIT、MERGE、REDEEM 事件与以 0 美元到期的亏损仓位，并按日或按月把 Hyperliquid 每小时资金费汇总为分开的收入总额与支出总额，同时保留原始逐小时记录以备审计。另有可选的托管 CSV 导出服务，需付费解锁。
+- [b2b-einvoice-compliance-api-sdk](https://github.com/xiaomo945/b2b-einvoice-compliance-api-sdk) - MIT 许可的 Node.js、Python 与 n8n SDK，对接托管校验 API，用于检查 Peppol BIS 3.0、EN 16931 与 XRechnung 3.0 电子发票 XML、欧盟 CBAM XML、NACHA ACH 文件和 Sec-GPC 头。部分托管调用需要付费。
 
 ### 会计系统 MCP
 
@@ -452,6 +457,7 @@ AML/KYC、反欺诈分诊、尽调、ESG 审查，以及挡在不可逆动作（
 - [Bitpont Agent Benchmark](https://github.com/bitpont/agent-benchmark) - MIT 示例仓库，演示通过 Bitpont MCP 进行托管的工作流输入 schema 校验。它检查提议的工具输入，不执行步骤，也不给 agent 打分，并把提议的输入发送给 Bitpont。
 - [us-compliance-validator-mcp](https://github.com/xiaomo945/us-compliance-validator-mcp) - MIT 许可的 Node.js MCP 服务器，可在本地通过 stdio 运行或使用托管端点，用于校验美国 IFTA 燃油税、OSHA 工伤上报和 W-2 薪酬税务文件格式；托管端点有每日免费额度，并提供可选的月度付费档位。
 - [ExitShield x402](https://github.com/jimmyhype/exitshield-agent-guardrails) - MIT 许可的 Solana 与 Base 交易前代币退出风险检查，提供 ElizaOS、Solana Agent Kit 与 Coinbase AgentKit 插件，以及 stdio 桥接和托管远程 MCP 端点，检查链上代币扩展、代理与所有权设置和流动性池储备，并返回 Ed25519 签名的证明；审计有每日免费额度，超出后以 x402 USDC 按次付费或使用预付额度。
+- [TxGuard](https://github.com/idioma/txguard) - MIT 许可的远程 Streamable HTTP MCP 服务器及 REST/A2A 链上安全防火墙，面向 EVM 链与 Solana 上的链上 DeFi 和钱包 agent，在签名前执行交易模拟、EIP-712 签名筛查以及代币蜜罐与授权风险检测，并返回 EIP-191 签名判定；基础检测免费且无需 API key，完整取证与批量报告通过 x402 在 Base 链上按次以 USDC 付费。
 
 ### 踩坑提示
 
@@ -540,6 +546,7 @@ AML/KYC、反欺诈分诊、尽调、ESG 审查，以及挡在不可逆动作（
 - [TradeTrap](https://github.com/Yanlewen/TradeTrap) - 检验 LLM 交易 agent 在扰动下是否可靠、忠实。(paper)
 - [Agent Security Check](https://github.com/golivegate/agent-security-check) - Apache-2.0 财务与 ERP agent 安全检查，面向应付账款、应收账款与采购场景：在经 MCP 或 HTTP 提供的虚构公司后台沙盒中运行攻击场景与财务业务规则场景，按系统实际发生的变化而非 agent 的回复判定每次运行。
 - [MortgageEval](https://github.com/XBitcoinBytes/mortgageeval-open-questions) - 面向借款人的抵押贷款建议与安全评测基准，适用于抵押贷款聊天机器人、LLM 与 agent，共 1,000 道题；仅公开 78 道开放样本题（CC BY 4.0，只有题目和元数据，不含答案），其余 922 道保留不公开。公开仓库只有数据集和说明。答案由 Grok 4.7 与 gpt-6.1-sol 评分；完整的 1,000 题评测是托管付费服务（$4,800），[排行榜](https://mortgageeval.com/leaderboard)可免费查看（[DOI](https://doi.org/10.5281/zenodo.25074350)）。
+- [Tronergy agent-fee-cases](https://github.com/Tronergy/tronergy-packages/tree/main/examples/agent-fee-cases) - 面向钱包智能体的离线测试集，含 10 个用例并附评分脚本（MIT）：支付 TRON 手续费时，智能体须判断应燃烧 TRX、租用能量、使用代付中继，还是什么都不买。由能量销售方 [Tronergy](https://tronergy.io) 发布。
 
 ### 踩坑提示
 
