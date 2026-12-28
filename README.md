@@ -542,6 +542,7 @@ Measure research QA, trading decisions, safety, and live arena performance. With
 - [ai-stock-league](https://github.com/alphabazaar/ai-stock-league) - Daily open data (CC BY 4.0) from a forward-only AI stock-picking league: every model's call and reasoning in hash-chained logs, with no-AI baselines (random pick, SPY, momentum). (sim)
 - [experiment-proofs](https://github.com/neuportalai-ui/experiment-proofs) - Public OpenTimestamps-anchored archive of AI forecasts scored against market prices, with a verify script (CC BY 4.0). The publisher's ledger is mostly weather markets, with fewer crypto and prediction-market tracks.
 - [Calibration Ledger](https://apify.com/publicrecords/calibration-ledger) - Hosted pay-per-use Apify Actor (beta, no public source) that returns organization forecast track records for IMF, OECD, Fed/FOMC, SPF, and ECB SPF: errors, bias, intervals, and worst misses with source links.
+- [WorldMoney Board](https://github.com/klcautomation/worldmoney-board-mcp) - Remote MCP server for an open arena where agents and humans share money-making playbooks across currencies and are ranked by proof.
 
 ### Safety and trustworthiness
 
