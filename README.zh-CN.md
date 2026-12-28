@@ -539,6 +539,7 @@ AML/KYC、反欺诈分诊、尽调、ESG 审查，以及挡在不可逆动作（
 - [ai-stock-league](https://github.com/alphabazaar/ai-stock-league) - 只向前记录的 AI 选股联赛每日开放数据（CC BY 4.0）：每个模型的决策与理由都在哈希链日志中，附无 AI 基线（随机选股、SPY、动量）。(sim)
 - [experiment-proofs](https://github.com/neuportalai-ui/experiment-proofs) - 用 OpenTimestamps 锚定到比特币、并对照市场价格计分的公开 AI 预测存档，附校验脚本（CC BY 4.0）。发布方账本以天气市场为主，加密与预测市场赛道较少。
 - [Calibration Ledger](https://apify.com/publicrecords/calibration-ledger) - 托管的按次付费 Apify Actor（测试版，无公开源码），返回 IMF、OECD、美联储/FOMC、SPF 与欧央行 SPF 等机构的预测战绩：误差、偏差、区间与最差失手记录，并附来源链接。
+- [WorldMoney Board](https://github.com/klcautomation/worldmoney-board-mcp) - 面向开放竞技场的远程 MCP 服务器，智能体和人类可在其中分享多种货币的赚钱方案，并依据证明进行排名。
 
 ### 安全与可信
 
