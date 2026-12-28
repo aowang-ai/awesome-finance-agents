@@ -173,6 +173,7 @@ flowchart TB
 - [SearchApi MCP](https://www.searchapi.io/integrations/mcp) - SearchApi 官方托管的专有远程 MCP 服务器（Streamable HTTP），提供 agent 可调用的实时搜索工具，适合市场研究，例如 Google 网页与新闻、Bing News、Yahoo News、Google Trends、TradingView 代码搜索和 Polymarket 事件等；结果以 Markdown 返回。通过 OAuth 或 SearchApi 账户的 MCP token 连接。
 - [martllm-claude-plugin](https://github.com/AL-Global-Org/martllm-claude-plugin) - 面向付费媒体模型的 MCP 服务器与 MIT 插件，运行前先返回调用成本上限，让图表渲染或旁白批量任务在花钱前先定价。
 - [SwapRail](https://github.com/idioma/swaprail) - MIT 许可的远程 Streamable HTTP 与 stdio MCP 服务器及 REST API，通过 KyberSwap 聚合器为 10 条 EVM 链（Base、Arbitrum、Ethereum、Optimism、Polygon、BSC、Avalanche、Linea、Scroll、zkSync）提供非托管最优价格代币兑换报价、待签名交易 calldata、ERC-20 授权信息与可选 TxGuard 签名前安全预检；无需 API key，仅在链上成交时收取 0.15% 费用。
+- [quant-signal-mcp](https://github.com/R7lab/quant-signal-mcp) - MIT 许可的零依赖 Python 标准库 MCP 服务器（支持 stdio 与 Streamable HTTP），基于公开的 Yahoo Finance 与 Binance 行情（无需 API key）提供美股、ETF 与加密多因子信号、`t-1` 滞后无前视偏差 walk-forward 回测及 ATR/四分之一凯利仓位风控。仅作量化研究教育用途，不构成投资建议。
 
 ### 官方券商与交易所 agent 工具包
 
