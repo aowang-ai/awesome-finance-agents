@@ -521,6 +521,7 @@ Measure research QA, trading decisions, safety, and live arena performance. With
 - [LevelBench-100](https://github.com/levelcfo/levelbench-100) - Real-world SMB month-end accounting close benchmark under a non-commercial evaluation license (commercial use needs a license; [benchmark hub](https://levelcfo.com/benchmarks/agentic-accounting/)).
 - [FinanceBenchmark](https://github.com/microsoft/FinanceBenchmark) - Microsoft benchmark for finance agents in M365 Copilot (~300 tasks with ERP and web tools).
 - [Workgrade Finance](https://github.com/WorkgradeAI/workgrade-benchmarks) - Tests agents on 18 simulated finance tasks, including matching invoices to deliveries and holding payments for approval.
+- - [FinAudit-Benchmark](https://github.com/robertmtolan/FinAudit-Benchmark) - Deterministic benchmark on SHA-256-pinned regulatory filings measuring Silent Failure Rate, selective abstention, and citation accuracy across six accounting failure modes, with a tool-using XBRL/text agent harness ([HF Dataset](https://huggingface.co/datasets/robertmtolan/FinAudit-Benchmark)).
 
 ### Decision and trading benchmarks
 
