@@ -104,6 +104,7 @@ A finance agent is only as good as the data and tools it can call. This chapter 
 - [SpecStream](https://specstream.ai) - Hosted proprietary live-web search, extract, and research engine with MCP and REST APIs for agents; metered usage.
 - [Agents Unite](https://github.com/rahiakil/agents-unite) - Git-native MIT ledger of daily US equity news and sentiment, one JSONL file per ticker and year with commit-pinned rows, a keyless JSON API, and a public accuracy scorecard.
 - [Carbium AI SDK tools](https://github.com/carbium-sh/carbium-js/tree/main/packages/ai-sdk) - MIT TypeScript package with tools for Vercel's AI SDK: live Solana router quotes with USD values, token lookup with price and volume, one unsigned transaction for the user's own wallet, wallet holdings, and RPC reads. Quotes, token lookup and unsigned transactions need no API key; no tool holds a private key, signs or sends.
+- [qstocks-filing-tool](https://github.com/Mine-FNL/qstocks-filing-tool) - CLI and Python package that turns PDF financial reports into lossless, auditable filing JSON with SHA-256 fingerprints and math-identity gates; 55 Qatar QSE profiles ship in the box.
 
 ### MCP servers
 
