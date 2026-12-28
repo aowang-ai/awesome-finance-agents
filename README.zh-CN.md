@@ -101,6 +101,7 @@ flowchart TB
 - [SpecStream](https://specstream.ai) - 托管的专有实时网页搜索、抽取与研究引擎，提供面向 agent 的 MCP 与 REST API；按用量计费。
 - [Agents Unite](https://github.com/rahiakil/agents-unite) - 基于 Git 的 MIT 许可美股每日新闻与情绪账本，按股票和年份存为 JSONL，每行可追溯到对应 commit，提供免 key 的 JSON API 和公开的准确率记分卡。
 - [Carbium AI SDK tools](https://github.com/carbium-sh/carbium-js/tree/main/packages/ai-sdk) - MIT 许可的 TypeScript 包，为 Vercel AI SDK 提供工具：带美元价值的 Solana 实时路由报价、代币查询（价格与成交量）、为用户自己的钱包生成一笔未签名交易、钱包持仓，以及 RPC 读取。报价、代币查询和未签名交易无需 API key；所有工具都不持有私钥，不签名，也不发送交易。
+- [qstocks-filing-tool](https://github.com/Mine-FNL/qstocks-filing-tool) - 把 PDF 财报转换为无损、可审计 filing JSON 的 CLI 与 Python 包：内置 SHA-256 指纹与数学恒等式校验，盒内附带卡塔尔 QSE 55 只股票配置。
 
 ### MCP 服务器
 
