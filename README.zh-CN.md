@@ -173,6 +173,8 @@ flowchart TB
 - [SearchApi MCP](https://www.searchapi.io/integrations/mcp) - SearchApi 官方托管的专有远程 MCP 服务器（Streamable HTTP），提供 agent 可调用的实时搜索工具，适合市场研究，例如 Google 网页与新闻、Bing News、Yahoo News、Google Trends、TradingView 代码搜索和 Polymarket 事件等；结果以 Markdown 返回。通过 OAuth 或 SearchApi 账户的 MCP token 连接。
 - [martllm-claude-plugin](https://github.com/AL-Global-Org/martllm-claude-plugin) - 面向付费媒体模型的 MCP 服务器与 MIT 插件，运行前先返回调用成本上限，让图表渲染或旁白批量任务在花钱前先定价。
 - [SwapRail](https://github.com/idioma/swaprail) - MIT 许可的远程 Streamable HTTP 与 stdio MCP 服务器及 REST API，通过 KyberSwap 聚合器为 10 条 EVM 链（Base、Arbitrum、Ethereum、Optimism、Polygon、BSC、Avalanche、Linea、Scroll、zkSync）提供非托管最优价格代币兑换报价、待签名交易 calldata、ERC-20 授权信息与可选 TxGuard 签名前安全预检；无需 API key，仅在链上成交时收取 0.15% 费用。
+- [FilingDelta](https://github.com/Filingdelta/langchain-filingdelta) - LangChain 软件包与远程 MCP 服务器，提供附有引用来源的卡片，展示 SEC 文件的变化、央行决议和宏观经济数据发布；远程 MCP 服务器（filingdelta.xyz/mcp）按卡片计费，并提供免费样例。
+- [quant-signal-mcp](https://github.com/R7lab/quant-signal-mcp) - MIT 许可的零依赖 Python 标准库 MCP 服务器（支持 stdio 与 Streamable HTTP），基于公开的 Yahoo Finance 与 Binance 行情（无需 API key）提供股票、ETF 与加密多因子信号、`t-1` 滞后 walk-forward 回测及 ATR/四分之一凯利仓位计算。
 
 ### 官方券商与交易所 agent 工具包
 
@@ -340,6 +342,8 @@ flowchart TB
 - [ccxt](https://github.com/ccxt/ccxt) - 统一 100+ 加密交易所的 API，常作为加密 agent 的执行层。(live)
 - [easytrader](https://github.com/shidenggui/easytrader) - 🇨🇳 同花顺、miniQMT、雪球的 A 股交易自动化，可作 agent 执行层。(live)
 - [fintool](https://github.com/second-state/fintool) - 面向 agent 交易与市场情报的 Rust CLI 套件，每个交易所一个二进制。(live)
+- [solana-paper-trading-mcp](https://github.com/aidenrichtwitter-glitch/solana-paper-trading-mcp) - MIT 许可的示例与客户端配置仓库，帮助 agent 接入托管的 OpenGrid MCP 服务器，用于免费的 Solana 模拟盘交易、模拟盘网格机器人和 Jupiter Perps devnet 模拟杠杆；列出工具和三个发现类工具无需密钥。(paper)
+- [Sato Agent](https://github.com/satohubai/sato-agent) - MIT 许可的本地 CLI 与 MCP 服务器，支持 Python，供 LLM agent 在多条链上进行代币兑换，并可选择交易 Hyperliquid 永续合约；所有者可设置花费上限，交易及网络费用另计。
 
 ### 踩坑提示
 
@@ -518,6 +522,7 @@ AML/KYC、反欺诈分诊、尽调、ESG 审查，以及挡在不可逆动作（
 - [LevelBench-100](https://github.com/levelcfo/levelbench-100) - 面向中小企业月末结账的实操会计基准，采用非商业评估许可（商用需另获许可；[benchmark hub](https://levelcfo.com/benchmarks/agentic-accounting/))。
 - [FinanceBenchmark](https://github.com/microsoft/FinanceBenchmark) - 微软 M365 Copilot 财务 agent 基准（约 300 个任务，含 ERP 与网页工具）。
 - [Workgrade Finance](https://github.com/WorkgradeAI/workgrade-benchmarks) - 用 18 个模拟财务任务评测智能体，包括根据收货记录核对发票和在付款前等待审批。
+- [FinAudit-Benchmark](https://github.com/robertmtolan/FinAudit-Benchmark) - 基于 SHA-256 固定版本监管文件的确定性评测基准，衡量六种会计错误模式下的静默失败率、选择性拒答和引用准确率，并提供可使用工具处理 XBRL 与文本的 agent 测试框架（[HF Dataset](https://huggingface.co/datasets/robertmtolan/FinAudit-Benchmark)）。
 
 ### 决策与交易基准
 
@@ -571,6 +576,7 @@ AML/KYC、反欺诈分诊、尽调、ESG 审查，以及挡在不可逆动作（
 - [vectorbt-backtesting-skills](https://github.com/marketcalls/vectorbt-backtesting-skills) - 编写和运行 VectorBT 回测的 agent skills（印度、美股、加密）。
 - [thuztra-checks](https://github.com/thuztra/thuztra-checks) - 回测过拟合检验（概率夏普比率、去偏夏普比率、PBO、White 现实检验），智能体可通过 MCP 调用，每项检验单独报告。
 - [PhotonTest](https://github.com/photon-research/photontest) - 带 MCP 服务器的本地组合回测工具；拒绝直接引用未来价格的规则，多个策略在同一账户中运行。
+- [Indian Stock Market Strategy Backtesting MCP](https://github.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp) - 🇮🇳 用于回测印度 NSE 与 BSE 期权、期货和股票策略的 MCP 服务器，含费用与逐笔成交明细。回测在 Tapetide 服务器上运行，需要令牌和付费套餐。
 
 ### 踩坑提示
 
@@ -614,6 +620,7 @@ AML/KYC、反欺诈分诊、尽调、ESG 审查，以及挡在不可逆动作（
 - [Awesome-FinLLMs](https://github.com/DataArcTech/Awesome-FinLLMs) - 金融大模型论文、模型与数据集清单。
 - [awesome-finance-ai-tools](https://github.com/tradingaihub/awesome-finance-ai-tools) - 每周复核的金融 MCP 服务器、agent skills 与 API 清单。
 - [awesome-quant-competitions](https://github.com/KonstantinRogozhkin/awesome-quant-competitions) - 官方来源的量化交易竞赛、金融机器学习基准、预测锦标赛、学生 Fellowship、面试备考与量化岗位目录。
+- [aiquantnav-guides](https://github.com/tomyin1314/aiquantnav-guides) - 🇨🇳 中英双语开源量化与 AI 金融指南（回测框架维护状态、A 股与全球行情接口、组合优化与金融 LLM Agent 对比），配套每日跟踪 GitHub 活跃度的开源量化目录。
 
 ## 贡献
 

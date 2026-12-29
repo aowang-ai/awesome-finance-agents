@@ -176,6 +176,8 @@ A finance agent is only as good as the data and tools it can call. This chapter 
 - [SearchApi MCP](https://www.searchapi.io/integrations/mcp) - Official hosted proprietary remote MCP server (Streamable HTTP) from SearchApi with live search tools agents can call for market research, such as Google web and News, Bing News, Yahoo News, Google Trends, TradingView symbol search and Polymarket events, among other engines; results come back as Markdown. Connect over OAuth or with an MCP token from a SearchApi account.
 - [martllm-claude-plugin](https://github.com/AL-Global-Org/martllm-claude-plugin) - MCP server and MIT plugin for paid media models that quotes the maximum cost of a call before running it, so a chart-render or narration batch is priced before it spends.
 - [SwapRail](https://github.com/idioma/swaprail) - MIT remote Streamable HTTP and stdio MCP server plus REST API for non-custodial best-price EVM token swaps across 10 chains (Base, Arbitrum, Ethereum, Optimism, Polygon, BSC, Avalanche, Linea, Scroll, zkSync) via KyberSwap aggregator; returns quotes, ready-to-sign calldata, ERC-20 approvals, and optional TxGuard pre-sign safety checks with no API key (0.15% on-chain swap fee only on execution).
+- [FilingDelta](https://github.com/Filingdelta/langchain-filingdelta) - LangChain package and remote MCP server for cited cards on what changed in SEC filings, central-bank decisions and macro releases; the remote MCP server (filingdelta.xyz/mcp) charges per card and offers free samples.
+- [quant-signal-mcp](https://github.com/R7lab/quant-signal-mcp) - MIT zero-dependency Python stdlib MCP server (stdio and Streamable HTTP) for equities, ETFs, and crypto multi-factor signals, lagged (`t-1`) walk-forward backtests, and ATR/quarter-Kelly position sizing using public Yahoo Finance and Binance data with no API key required.
 
 ### Official broker and exchange agent kits
 
@@ -343,6 +345,8 @@ From signal to order: position sizing, risk budgets, broker/exchange connectors,
 - [ccxt](https://github.com/ccxt/ccxt) - Unified API for 100+ crypto exchanges; a common execution layer for crypto agents. (live)
 - [easytrader](https://github.com/shidenggui/easytrader) - 🇨🇳 A-share broker automation for Tonghuashun, miniQMT, and Xueqiu; used as an agent execution layer. (live)
 - [fintool](https://github.com/second-state/fintool) - Rust CLI suite for agentic trading and market intelligence, one binary per exchange. (live)
+- [solana-paper-trading-mcp](https://github.com/aidenrichtwitter-glitch/solana-paper-trading-mcp) - MIT repository of examples and client configs that connect agents to the hosted OpenGrid MCP server for free Solana paper trading, a paper grid bot, and Jupiter Perps devnet paper leverage; tool listing and three discovery tools need no key. (paper)
+- [Sato Agent](https://github.com/satohubai/sato-agent) - MIT local CLI and MCP server with Python support that lets LLM agents swap tokens across multiple chains and optionally trade Hyperliquid perpetuals, within owner-set spending limits; trading and network fees apply separately.
 
 ### Pitfall Tip
 
@@ -521,6 +525,7 @@ Measure research QA, trading decisions, safety, and live arena performance. With
 - [LevelBench-100](https://github.com/levelcfo/levelbench-100) - Real-world SMB month-end accounting close benchmark under a non-commercial evaluation license (commercial use needs a license; [benchmark hub](https://levelcfo.com/benchmarks/agentic-accounting/)).
 - [FinanceBenchmark](https://github.com/microsoft/FinanceBenchmark) - Microsoft benchmark for finance agents in M365 Copilot (~300 tasks with ERP and web tools).
 - [Workgrade Finance](https://github.com/WorkgradeAI/workgrade-benchmarks) - Tests agents on 18 simulated finance tasks, including matching invoices to deliveries and holding payments for approval.
+- [FinAudit-Benchmark](https://github.com/robertmtolan/FinAudit-Benchmark) - Deterministic benchmark on SHA-256-pinned regulatory filings measuring Silent Failure Rate, selective abstention, and citation accuracy across six accounting failure modes, with a tool-using XBRL/text agent harness ([HF Dataset](https://huggingface.co/datasets/robertmtolan/FinAudit-Benchmark)).
 
 ### Decision and trading benchmarks
 
@@ -574,6 +579,7 @@ Finance-specific reliability layer: point-in-time data, look-ahead bias control,
 - [vectorbt-backtesting-skills](https://github.com/marketcalls/vectorbt-backtesting-skills) - Agent skills for writing and running VectorBT backtests (India, US, crypto).
 - [thuztra-checks](https://github.com/thuztra/thuztra-checks) - Overfitting checks (Probabilistic and Deflated Sharpe Ratio, PBO, White's Reality Check) that coding agents call over MCP, each reported on its own.
 - [PhotonTest](https://github.com/photon-research/photontest) - Local portfolio backtester with an MCP server; it refuses rules that directly ask for future prices and runs many strategies in one shared account.
+- [Indian Stock Market Strategy Backtesting MCP](https://github.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp) - 🇮🇳 MCP server for backtesting NSE and BSE options, futures and stock strategies with fees and a full trade ledger. Runs on Tapetide's servers; requires a token and a paid plan.
 
 ### Pitfall Tip
 
@@ -617,6 +623,7 @@ Models, surveys, and neighboring lists that are useful context but not always "a
 - [Awesome-FinLLMs](https://github.com/DataArcTech/Awesome-FinLLMs) - Curated list of financial LLM papers, models, and datasets.
 - [awesome-finance-ai-tools](https://github.com/tradingaihub/awesome-finance-ai-tools) - Weekly re-verified list of finance MCP servers, agent skills and APIs.
 - [awesome-quant-competitions](https://github.com/KonstantinRogozhkin/awesome-quant-competitions) - Official-source directory of quantitative trading competitions, financial ML benchmarks, forecasting tournaments, student fellowships, interview prep, and quant job boards.
+- [aiquantnav-guides](https://github.com/tomyin1314/aiquantnav-guides) - 🇨🇳 Bilingual (EN/ZH) open-source quant & AI finance guides (backtesting maintenance status, China/global market data APIs, portfolio libraries, LLM trading agents) paired with a daily GitHub-tracked directory.
 
 ## Contributing
 
