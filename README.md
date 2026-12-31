@@ -194,6 +194,7 @@ A finance agent is only as good as the data and tools it can call. This chapter 
 - [longbridge-mcp](https://github.com/longbridge/longbridge-mcp) - Official Longbridge MCP with 164 tools for HK/US quotes, options, orders, fundamentals, analyst ratings, and calendars over a hosted OAuth 2.1 endpoint. (live)
 - [longbridge/skills](https://github.com/longbridge/skills) - Official Longbridge agent skills (13) for market data, technical analysis, fundamentals, portfolio, and earnings, for Claude Code and Codex.
 - [Quantplay](https://github.com/quantplay/skills) - 🇮🇳 Official Quantplay skill and hosted read-only MCP server for reading accounts at 10+ Indian brokers, including Zerodha, Upstox, Angel One, and Kotak: positions, holdings, orders, margins, P&L, and option chains behind one OAuth sign-in. It cannot place orders.
+- [Hithink-Tech-Org/ThsFund-Skill](https://github.com/Hithink-Tech-Org/ThsFund-Skill) - Official Tonghuashun iFund Agent Skill (`SKILL.md` + `aijijin-sdk` CLI) for China OTC mutual fund portfolio inspection, holding-period fee checks, and human-confirmed subscriptions, redemptions, and cancellations. (live)
 
 ### Skills packs
 
