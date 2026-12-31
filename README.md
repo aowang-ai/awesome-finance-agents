@@ -178,6 +178,9 @@ A finance agent is only as good as the data and tools it can call. This chapter 
 - [SwapRail](https://github.com/idioma/swaprail) - MIT remote Streamable HTTP and stdio MCP server plus REST API for non-custodial best-price EVM token swaps across 10 chains (Base, Arbitrum, Ethereum, Optimism, Polygon, BSC, Avalanche, Linea, Scroll, zkSync) via KyberSwap aggregator; returns quotes, ready-to-sign calldata, ERC-20 approvals, and optional TxGuard pre-sign safety checks with no API key (0.15% on-chain swap fee only on execution).
 - [FilingDelta](https://github.com/Filingdelta/langchain-filingdelta) - LangChain package and remote MCP server for cited cards on what changed in SEC filings, central-bank decisions and macro releases; the remote MCP server (filingdelta.xyz/mcp) charges per card and offers free samples.
 - [quant-signal-mcp](https://github.com/R7lab/quant-signal-mcp) - MIT zero-dependency Python stdlib MCP server (stdio and Streamable HTTP) for equities, ETFs, and crypto multi-factor signals, lagged (`t-1`) walk-forward backtests, and ATR/quarter-Kelly position sizing using public Yahoo Finance and Binance data with no API key required.
+- [AiSunStrategy Open MCP](https://github.com/bradsun163/aisunstrategy-mcp-apis) - Zero-dependency MIT Python library and local stdio MCP server (1-line uvx) plus hosted Apify/RapidAPI companions for Polymarket/Kalshi prediction markets, daily US Treasury TGA liquidity and debt, SEC EDGAR Form 4/13F/XBRL, CFTC COT, and SAM.gov federal RFPs.
+
+
 
 ### Official broker and exchange agent kits
 
