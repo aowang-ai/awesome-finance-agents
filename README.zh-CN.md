@@ -523,6 +523,7 @@ AML/KYC、反欺诈分诊、尽调、ESG 审查，以及挡在不可逆动作（
 - [FinanceBenchmark](https://github.com/microsoft/FinanceBenchmark) - 微软 M365 Copilot 财务 agent 基准（约 300 个任务，含 ERP 与网页工具）。
 - [Workgrade Finance](https://github.com/WorkgradeAI/workgrade-benchmarks) - 用 18 个模拟财务任务评测智能体，包括根据收货记录核对发票和在付款前等待审批。
 - [FinAudit-Benchmark](https://github.com/robertmtolan/FinAudit-Benchmark) - 基于 SHA-256 固定版本监管文件的确定性评测基准，衡量六种会计错误模式下的静默失败率、选择性拒答和引用准确率，并提供可使用工具处理 XBRL 与文本的 agent 测试框架（[HF Dataset](https://huggingface.co/datasets/robertmtolan/FinAudit-Benchmark)）。
+- [MandateBench MCP](https://github.com/bellwetherpartners/mandatebench-sample-15) - 确定性评分器与 15 个经核验的 SEC 13F 申报 agent 任务，附标注干扰项；本地 stdio MCP 服务器，代码 MIT、样例数据 CC BY 4.0。
 
 ### 决策与交易基准
 
