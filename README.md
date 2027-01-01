@@ -406,6 +406,7 @@ Agents for bookkeeping, reconciliation, invoices, tax, and reporting, plus MCP a
 - [tracemodel](https://github.com/datayoga-io/tracemodel) - Model layer that agents fill from filings and reports: values are validated, sourced, kept in a versioned log, and gated by tie-out checks and review.
 - [OzFPA](https://github.com/ryanduguid/OzFPA) - Australian cash and three-way forecasting pack (30 June years, GST and BAS timing, payroll on-costs) with a local stdio MCP server that builds 13-week cash forecast workbooks and summarises budget variances.
 - [tallycrisp-csv-mcp-kit](https://github.com/bianhai-111/tallycrisp-csv-mcp-kit) - MIT local Python script that cleans US bank CSVs (Chase, Bank of America, Amex, Wells Fargo) into IRS Schedule C categories; the MCP part is only client config for the hosted TallyCrisp bookkeeping service.
+- [MonthEndgame](https://github.com/ryanduguid/MonthEndgame) - Deterministic month-end close checks on Xero trial-balance exports and exception packs for human sign-off, with a read-only local stdio MCP server (`close-control mcp`, documented in [mcp-server.md](https://github.com/ryanduguid/MonthEndgame/blob/main/packages/monthly-close-control-plane/docs/mcp-server.md)). Licensed AGPL-3.0, with section 7(b) attribution terms in its NOTICE.
 
 ### Tax, invoicing, and payables
 
@@ -431,6 +432,7 @@ Agents for bookkeeping, reconciliation, invoices, tax, and reporting, plus MCP a
 - [quickbooks-online-mcp-server](https://github.com/intuit/quickbooks-online-mcp-server) - Official Intuit MCP server giving AI assistants access to QuickBooks Online data.
 - [xero-mcp-server](https://github.com/XeroAPI/xero-mcp-server) - Official Xero MCP server for contacts, invoices, accounts, and reports.
 - [stripe/ai](https://github.com/stripe/ai) - Stripe's agent toolkit and MCP for payments, billing, and usage-based charging.
+- [aasb-corpus](https://github.com/ryanduguid/aasb-corpus) - Offline Rust CLI, SQLite FTS5 index and local stdio MCP server for Australian Accounting Standards (AASB) PDFs, with source hashes and read-only citation tools under Apache-2.0.
 
 ### Pitfall Tip
 
