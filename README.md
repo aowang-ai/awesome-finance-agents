@@ -431,6 +431,7 @@ Agents for bookkeeping, reconciliation, invoices, tax, and reporting, plus MCP a
 - [quickbooks-online-mcp-server](https://github.com/intuit/quickbooks-online-mcp-server) - Official Intuit MCP server giving AI assistants access to QuickBooks Online data.
 - [xero-mcp-server](https://github.com/XeroAPI/xero-mcp-server) - Official Xero MCP server for contacts, invoices, accounts, and reports.
 - [stripe/ai](https://github.com/stripe/ai) - Stripe's agent toolkit and MCP for payments, billing, and usage-based charging.
+- [siferex-mcp](https://github.com/aurabt-official/siferex-mcp) - MIT client configs and TypeScript/Python/n8n examples for the hosted Siferex OAuth 2.1 PKCE Streamable HTTP MCP server covering multi-currency accounting, FX desks, invoicing, OCR reconciliation, and approval workflows.
 
 ### Pitfall Tip
 
