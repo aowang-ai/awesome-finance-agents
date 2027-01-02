@@ -428,6 +428,7 @@ flowchart TB
 - [quickbooks-online-mcp-server](https://github.com/intuit/quickbooks-online-mcp-server) - Intuit 官方 MCP，让 AI 助手访问 QuickBooks Online 账务数据。
 - [xero-mcp-server](https://github.com/XeroAPI/xero-mcp-server) - Xero 官方 MCP，覆盖联系人、发票、科目与报表。
 - [stripe/ai](https://github.com/stripe/ai) - Stripe 官方 agent 工具包与 MCP，覆盖支付、账单与按量计费。
+  - [siferex-mcp](https://github.com/aurabt-official/siferex-mcp) - MIT 许可的客户端配置与 TypeScript/Python/n8n 示例，对接托管的 Siferex OAuth 2.1 PKCE Streamable HTTP MCP 服务器，覆盖多币种会计、外汇兑换、发票、OCR 银行对账与审批中心工作流。
 
 ### 踩坑提示
 
