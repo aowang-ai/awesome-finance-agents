@@ -175,6 +175,7 @@ flowchart TB
 - [SwapRail](https://github.com/idioma/swaprail) - MIT 许可的远程 Streamable HTTP 与 stdio MCP 服务器及 REST API，通过 KyberSwap 聚合器为 10 条 EVM 链（Base、Arbitrum、Ethereum、Optimism、Polygon、BSC、Avalanche、Linea、Scroll、zkSync）提供非托管最优价格代币兑换报价、待签名交易 calldata、ERC-20 授权信息与可选 TxGuard 签名前安全预检；无需 API key，仅在链上成交时收取 0.15% 费用。
 - [FilingDelta](https://github.com/Filingdelta/langchain-filingdelta) - LangChain 软件包与远程 MCP 服务器，提供附有引用来源的卡片，展示 SEC 文件的变化、央行决议和宏观经济数据发布；远程 MCP 服务器（filingdelta.xyz/mcp）按卡片计费，并提供免费样例。
 - [quant-signal-mcp](https://github.com/R7lab/quant-signal-mcp) - MIT 许可的零依赖 Python 标准库 MCP 服务器（支持 stdio 与 Streamable HTTP），基于公开的 Yahoo Finance 与 Binance 行情（无需 API key）提供股票、ETF 与加密多因子信号、`t-1` 滞后 walk-forward 回测及 ATR/四分之一凯利仓位计算。
+- [tickstream MCP](https://github.com/Alx90s/tickstream-mcp) - MIT 许可的只读服务器，为智能体提供 CME 期货报价与逐笔成交、Level 2 订单簿快照和美国期权链；需要商业服务的 API key，其免费套餐延迟 15 分钟，且不含订单簿和期权数据。
 
 ### 官方券商与交易所 agent 工具包
 
